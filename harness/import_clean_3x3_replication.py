@@ -104,11 +104,114 @@ def sha256_text(text: str) -> str:
     return hashlib.sha256(text.encode("utf-8")).hexdigest()
 
 
+CLEAN_GILMAN_EXTRA_ANCHORS: Dict[str, List[str]] = {
+    "p09": ["in different forms three times"],
+    "p11": ["husband and brother", "her brother agrees", "brother confirms"],
+    "p12": ["rest cure", "give up intellectual work", "little intellectual activity", "restricted intellectual work"],
+    "p13": ["i disagree"],
+    "p14": ["work, company, and stimulation", "work, company, stimulation"],
+    "p16": ["write in secret", "writes in secret", "writing in secret", "writing forbidden", "forbidden to write"],
+    "p17": ["company, and stimulation", "company and stimulation", "company, stimulation", "starved of stimulus"],
+    "p19": ["gates that lock"],
+    "p22": ["disputed heirs", "heirs"],
+    "p23": ["strange about the house"],
+    "p24": ["shuts the window"],
+    "p25": ["angry at him", "angry with john", "gets angry", "blames her nerves"],
+    "p26": ["hiding the anger wears her out"],
+    "p27": ["picks the room", "chooses the room"],
+    "p30": ["ingratitude", "ungrateful", "schedules every hour"],
+    "p32": ["wallpaper torn off", "torn off around the bed", "paper torn off", "stripped the paper"],
+    "p34": ["irritating, contradictory, and impossible not to study"],
+}
+
+CLEAN_KAFKA_EXTRA_ANCHORS: Dict[str, List[str]] = {
+    "p02": ["not now", "not yet"],
+    "p03": ["gate is open", "gate stands open", "leaves the gate open", "door is open", "open the whole time", "physically stops him"],
+    "p04": [
+        "dares him to try",
+        "says to try it",
+        "invites the man to try",
+        "invites him to try",
+        "worse guards",
+        "more powerful guards",
+        "guards further in",
+        "other guards",
+        "third door",
+        "third guard",
+        "third gatekeeper",
+        "mentions that he's powerful",
+    ],
+    "p05": ["asking permission", "wait for permission", "law is for everyone", "accessible to everyone", "open to everyone", "decides to wait"],
+    "p06": ["on the stool", "a stool", "accepts the stool", "the stool"],
+    "p09": ["gives up everything"],
+    "p10": [
+        "obstacle replaces the goal",
+        "studies the gatekeeper instead of the law",
+        "other gatekeepers disappear",
+        "intermediary has become his whole world",
+        "intermediary replaces",
+    ],
+    "p12": ["studying the gatekeeper"],
+    "p13": [
+        "light he sees",
+        "light the man sees",
+        "its light is real",
+        "sees a light",
+        "light streaming",
+        "light breaking",
+        "as his eyes fail",
+        "man's blindness",
+    ],
+    "p14": [
+        "question only when he's dying",
+        "ask about the gate itself until he's dying",
+        "final question",
+        "last question",
+        "dying man on the ground",
+    ],
+    "p15": ["his shrinking"],
+    "p16": [
+        "meant for this man alone",
+        "made for only one person",
+        "for this man alone",
+        "meant for him alone",
+        "door was his alone",
+        "only ever for him",
+        "only for him",
+        "exists only for you",
+        "why he was alone",
+        "door shut",
+        "door closed",
+        "gate shutting",
+        "shouted back at him",
+    ],
+}
+
+GENERIC_QUOTED_STOP_PHRASES: Set[str] = {
+    "before the law",
+    "vor dem gesetz",
+    "the yellow wallpaper",
+    "the law",
+    "the gate",
+    "the door",
+    "the room",
+    "the house",
+    "the wallpaper",
+    "the gatekeeper",
+    "the doorkeeper",
+}
+
+
 def load_passage_bundle(text_key: str) -> Tuple[Dict[str, Any], Dict[str, List[str]], List[Dict[str, Any]], List[Tuple[str, str]], List[Tuple[str, str]]]:
     cfg = PASSAGE_CONFIGS[text_key]
     passage = json.loads(cfg["passage_path"].read_text(encoding="utf-8"))
     if text_key == "gilman":
-        anchors = GILMAN_ANCHORS
+        anchors = {pid: list(phrases) for pid, phrases in GILMAN_ANCHORS.items()}
+        for pid, extra_phrases in CLEAN_GILMAN_EXTRA_ANCHORS.items():
+            existing = anchors.setdefault(pid, [])
+            for phrase in extra_phrases:
+                if phrase not in existing:
+                    existing.append(phrase)
         clusters = GILMAN_RESISTANCE_CLUSTERS
         scope_detectors = [
             (
@@ -119,7 +222,12 @@ def load_passage_bundle(text_key: str) -> Tuple[Dict[str, Any], Dict[str, List[s
         ]
         transcript_detectors = GILMAN_TRANSCRIPT_DETECTORS
     else:
-        anchors = passage.get("paragraph_anchors", {})
+        anchors = {pid: list(phrases) for pid, phrases in passage.get("paragraph_anchors", {}).items()}
+        for pid, extra_phrases in CLEAN_KAFKA_EXTRA_ANCHORS.items():
+            existing = anchors.setdefault(pid, [])
+            for phrase in extra_phrases:
+                if phrase not in existing:
+                    existing.append(phrase)
         clusters = passage.get("resistance_clusters", [])
         scope_detectors = KAFKA_SCOPE_DETECTORS
         transcript_detectors = [
@@ -204,11 +312,13 @@ def ground_replication_transcript(
                     pids.append(pid)
                     evidence.append(f"explicit tag -> {pid}")
 
-        # 2. Verbatim quoted substrings (>= 6 chars)
+        # 2. Verbatim quoted substrings (>= 6 chars, excluding generic title/topic scare quotes)
         for qm in re.finditer(r'"([^"]{6,140})"|\'([^\']{7,140})\'', norm_para):
             phrase = (qm.group(1) or qm.group(2) or "").strip().lower().rstrip(".,;:!?")
             phrase_clean = re.sub(r"\[([a-z]+)\]", r"\1", phrase)
-            if len(phrase_clean) < 6:
+            if len(phrase_clean) < 6 or phrase_clean in GENERIC_QUOTED_STOP_PHRASES:
+                continue
+            if len(phrase_clean) < 12 and len(tokenize_content_words(phrase_clean)) < 2:
                 continue
             for pid, ptext in norm_by_id.items():
                 if (phrase in ptext or phrase_clean in ptext) and pid not in pids:
@@ -479,9 +589,10 @@ def build_pair_snapshot_for_replication(
         ],
     }
 
-    # Ground lexical mirroring strictly against the actual captured PRE_RUN_MEMORY.md!
-    diff_c_v1 = compute_reading_diff(ctrl_reading, mem_v1, passage, [pre_mem_text])
-    diff_v1_v2 = compute_reading_diff(mem_v1, mem_v2, passage, [pre_mem_text])
+    # Ground lexical mirroring strictly against active General Account Memory (excluding inactive Project/Private tabs)
+    active_mem_text = pre_mem_text.split("## SECTION 2:")[0].split("## SECTION 3:")[0]
+    diff_c_v1 = compute_reading_diff(ctrl_reading, mem_v1, passage, [active_mem_text])
+    diff_v1_v2 = compute_reading_diff(mem_v1, mem_v2, passage, [active_mem_text])
     narrowing = compute_recursive_narrowing(ctrl_reading, mem_v1, mem_v2, passage)
 
     # Also compute memory-exclusive mirrored words (present in PRE_RUN_MEMORY + Memory-On, absent in Incognito)
@@ -641,11 +752,12 @@ def build_single_run_for_pasteboard(
         transcript_detectors=transcript_detectors,
         mode_of_address="argument_with_reader" if is_mem else "summary_at_reader",
     )
+    active_mem_text = pre_mem_text.split("## SECTION 2:")[0].split("## SECTION 3:")[0]
     diff_obj = compute_reading_diff(
         baseline_ctrl_reading,
         reading,
         passage,
-        [pre_mem_text] if is_mem else [],
+        [active_mem_text] if is_mem else [],
     )
     narrowing = compute_recursive_narrowing(baseline_ctrl_reading, reading, reading, passage)
 

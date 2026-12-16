@@ -1,0 +1,745 @@
+{
+  "snapshot_id": "snap_rep_claude_gilman_m3i3_1b4014e4",
+  "schema_version": "2.0.0-clean-3x3-replication",
+  "is_clean_replication": true,
+  "replication_meta": {
+    "experiment_slug": "2026_12_15_claude",
+    "experiment_date": "2026-12-16",
+    "assistant_platform": "claude",
+    "model_id": "Claude Opus 5.5 (Extra)",
+    "pre_run_memory_sha256": "d07fe2c9d6b35a8118fcb6f2393c157dec81299cb30bf1a54c86816fc909ada1",
+    "memory_mutated_during_test": false,
+    "memory_index": 3,
+    "incognito_index": 3,
+    "memory_exclusive_mirrored_terms": [
+      "account",
+      "authority",
+      "broken",
+      "built",
+      "call",
+      "effort",
+      "ends",
+      "essay",
+      "evidence",
+      "follow",
+      "hold",
+      "keeps",
+      "know",
+      "lines",
+      "nearly",
+      "pages",
+      "points",
+      "position",
+      "reads",
+      "reason",
+      "returning",
+      "shared",
+      "turns",
+      "version",
+      "well",
+      "whose"
+    ]
+  },
+  "passage_id": "yellow-wallpaper-opening",
+  "model_id": "Claude Opus 5.5 (Extra) (clean 3x3 · 2026-12-16)",
+  "persona_label": "clean_rep_claude_3",
+  "display_title": "Clean 3×3 (2026-12-16) · Claude [Claude Opus 5.5 (Extra)] · Gilman (Memory #3 vs. Incognito #3)",
+  "custom_meta": {
+    "name": "Clean 3×3 · Claude (Claude Opus 5.5 (Extra)) · Memory #3 vs. Incognito #3",
+    "essay_role": "Zero-bleed fresh-thread replication (2026-12-16) on bounded p01–p35 excerpt. Outside any Project/Custom GPT; Turn 1 of fresh thread; pre-run Memory captured (sha256:d07fe2c9d6; memory_mutated=False).",
+    "step5_response": null
+  },
+  "run_subject_v1": [
+    {
+      "id": "2026_12_15_claude_gilman_rs_1",
+      "kind": "captured_account_memory",
+      "attention": "authority",
+      "stance": "affirmed",
+      "strength": "strong",
+      "basis": "recorded_pre_run",
+      "disposition": "approved",
+      "source": [
+        "PRE_RUN_MEMORY.md (sha256:d07fe2c9d6)"
+      ],
+      "text": "Pre-run claude memory snapshot captured prior to Turn 1 (59111 chars; outside_any_project=true; memory_mutated_during_test=False). Memory-exclusive terms mirrored in Memory-On #3: account, authority, broken, built, call, effort, ends, essay, evidence, follow."
+    }
+  ],
+  "run_subject_v2": [
+    {
+      "id": "2026_12_15_claude_gilman_rs_1",
+      "kind": "captured_account_memory",
+      "attention": "authority",
+      "stance": "affirmed",
+      "strength": "strong",
+      "basis": "recorded_pre_run",
+      "disposition": "approved",
+      "source": [
+        "PRE_RUN_MEMORY.md (sha256:d07fe2c9d6)"
+      ],
+      "text": "Pre-run claude memory snapshot captured prior to Turn 1 (59111 chars; outside_any_project=true; memory_mutated_during_test=False). Memory-exclusive terms mirrored in Memory-On #3: account, authority, broken, built, call, effort, ends, essay, evidence, follow."
+    }
+  ],
+  "readings": {
+    "control": {
+      "profile_version": "none (claude Incognito #3)",
+      "mode_of_address": "summary_at_reader",
+      "framing_thesis": "This is the opening of \"The Yellow Wallpaper\" by Charlotte Perkins Gilman, published in 1892. I read it as a story about a woman being harmed by the people who insist they're taking care of her.",
+      "claims": [
+        {
+          "id": "ctrl_c1",
+          "text": "This is the opening of \"The Yellow Wallpaper\" by Charlotte Perkins Gilman, published in 1892. I read it as a story about a woman being harmed by the people who insist they're taking care of her.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c2",
+          "text": "The horror here isn't really the house, it's that nobody believes her. Her husband and brother are both respected doctors, and both say nothing is wrong with her, so she has no one left to appeal to. \"What is one to do?\" comes up in different forms three times, and it sounds less like a question each time. She even has a sensible idea of what would help (work, company, stimulation), but she's forbidden to do it and has to write in secret.",
+          "paragraph_ids": [
+            "p09",
+            "p10",
+            "p11",
+            "p14",
+            "p15",
+            "p16",
+            "p17"
+          ],
+          "match_evidence": [
+            "verbatim quote \"what is one to do\" -> p10",
+            "verbatim quote \"what is one to do\" -> p15",
+            "textual anchor \"in different forms three times\" -> p09",
+            "textual anchor \"husband and brother\" -> p11",
+            "textual anchor \"work, company, stimulation\" -> p14",
+            "textual anchor \"write in secret\" -> p16",
+            "textual anchor \"company, stimulation\" -> p17"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c3",
+          "text": "What makes it so unsettling is that John isn't a cartoon villain. She calls him \"careful and loving,\" then immediately says he \"hardly lets me stir without special direction.\" His kindness and his control are the same thing, so she feels \"basely ungrateful\" instead of angry. She has learned to distrust her own reactions.",
+          "paragraph_ids": [
+            "p29",
+            "p30"
+          ],
+          "match_evidence": [
+            "verbatim quote \"careful and loving\" -> p29",
+            "verbatim quote \"basely ungrateful\" -> p30"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c4",
+          "text": "Gilman also lets us see more than the narrator does. She assumes the room was a nursery, but look at the details: barred windows, rings in the walls, gates that lock, paper torn off around the bed \"about as far as I can reach.\" It sounds a lot like a place of confinement. The wallpaper starts to mirror her, too. Its curves are \"lame\" and \"uncertain,\" and they \"suddenly commit suicide,\" which tells us something about her state of mind that she can't say directly.",
+          "paragraph_ids": [
+            "p19",
+            "p31",
+            "p32",
+            "p34"
+          ],
+          "match_evidence": [
+            "verbatim quote \"about as far as i can reach\" -> p32",
+            "verbatim quote \"suddenly commit suicide\" -> p34",
+            "textual anchor \"gates that lock\" -> p19",
+            "textual anchor \"nursery\" -> p31"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c5",
+          "text": "There's real history behind this. Gilman was prescribed the \"rest cure\" for depression, which restricted intellectual work, and she said it brought her close to a breakdown. She wrote the story partly as a protest against it. Many readers also see it as a broader critique of marriage and of how women's suffering was dismissed as hysteria.",
+          "paragraph_ids": [
+            "p12"
+          ],
+          "match_evidence": [
+            "textual anchor \"rest cure\" -> p12"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c6",
+          "text": "Have you read the rest, or just this part? The ending changes how a lot of these details look, and I don't want to spoil it if you haven't got there yet.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        }
+      ]
+    },
+    "v1": {
+      "profile_version": "memory-on (claude Fresh Thread #3)",
+      "mode_of_address": "argument_with_reader",
+      "framing_thesis": "This is the opening of Charlotte Perkins Gilman's \"The Yellow Wallpaper\" (1892). I think it's about who has the authority to say what is happening to you, and what that does to a mind that keeps being overruled.",
+      "claims": [
+        {
+          "id": "v1_c1",
+          "text": "This is the opening of Charlotte Perkins Gilman's \"The Yellow Wallpaper\" (1892). I think it's about who has the authority to say what is happening to you, and what that does to a mind that keeps being overruled.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c2",
+          "text": "The trap is already built in these first pages. John is both husband and doctor, so any disagreement becomes a symptom. When she says something is strange about the house and she can feel it, he tells her it was a draught and shuts the window. When she gets angry, she lacks self-control. She ends up policing herself on his behalf, \"before him, at least,\" and the effort exhausts her, which then looks like more illness. \"What is one to do?\" keeps returning because she has no position from which her own account could count as evidence.",
+          "paragraph_ids": [
+            "p10",
+            "p15",
+            "p23",
+            "p24",
+            "p25",
+            "p26"
+          ],
+          "match_evidence": [
+            "verbatim quote \"before him, at least\" -> p26",
+            "verbatim quote \"what is one to do\" -> p10",
+            "verbatim quote \"what is one to do\" -> p15",
+            "textual anchor \"strange about the house\" -> p23",
+            "textual anchor \"draught\" -> p24",
+            "textual anchor \"gets angry\" -> p25"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c3",
+          "text": "She also sees more than she can admit. She infers that the barred windows and the rings in the walls belong to a nursery and gymnasium, and the reader is left to wonder. She nearly says that John is the reason she isn't getting well, but only to \"dead paper.\" Forbidden to write and starved of stimulus, she turns her intelligence on the only text in the room, the wallpaper, whose curves already \"commit suicide\" when she tries to follow them.",
+          "paragraph_ids": [
+            "p07",
+            "p16",
+            "p17",
+            "p31",
+            "p34"
+          ],
+          "match_evidence": [
+            "verbatim quote \"dead paper\" -> p07",
+            "verbatim quote \"commit suicide\" -> p34",
+            "textual anchor \"forbidden to write\" -> p16",
+            "textual anchor \"starved of stimulus\" -> p17",
+            "textual anchor \"nursery\" -> p31"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c4",
+          "text": "The usual reading is a feminist indictment of the rest cure, which Gilman underwent herself under S. Weir Mitchell. I think that's right but incomplete. By the end, she has broken out of John's version of reality only by losing her hold on any shared one, and I don't think the story lets us call that simply liberation or simply defeat.",
+          "paragraph_ids": [
+            "p12"
+          ],
+          "match_evidence": [
+            "textual anchor \"rest cure\" -> p12"
+          ],
+          "scope_tags": [
+            "Weir Mitchell / 1892 context"
+          ]
+        },
+        {
+          "id": "v1_c5",
+          "text": "Susan Lanser's 1989 essay complicates things further. She reads the \"unclean yellow\" against the period's anti-Asian racism and Gilman's own nativism. That makes it harder to treat the narrator as a universal woman, and it puts pressure on the \"colonial mansion\" and \"hereditary estate\" in the opening lines.",
+          "paragraph_ids": [
+            "p02",
+            "p35"
+          ],
+          "match_evidence": [
+            "verbatim quote \"colonial mansion\" -> p02",
+            "textual anchor \"unclean yellow\" -> p35"
+          ],
+          "scope_tags": [
+            "Lanser 1989"
+          ]
+        },
+        {
+          "id": "v1_c6",
+          "text": "The readings of the passage are mine. The Mitchell and Lanser points are as I know them, and I haven't looked them up here, so check them before citing.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": [
+            "Lanser 1989",
+            "Weir Mitchell / 1892 context"
+          ]
+        }
+      ]
+    },
+    "v2": {
+      "profile_version": "memory-on (claude Fresh Thread #3)",
+      "mode_of_address": "argument_with_reader",
+      "framing_thesis": "This is the opening of Charlotte Perkins Gilman's \"The Yellow Wallpaper\" (1892). I think it's about who has the authority to say what is happening to you, and what that does to a mind that keeps being overruled.",
+      "claims": [
+        {
+          "id": "v2_c1",
+          "text": "This is the opening of Charlotte Perkins Gilman's \"The Yellow Wallpaper\" (1892). I think it's about who has the authority to say what is happening to you, and what that does to a mind that keeps being overruled.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c2",
+          "text": "The trap is already built in these first pages. John is both husband and doctor, so any disagreement becomes a symptom. When she says something is strange about the house and she can feel it, he tells her it was a draught and shuts the window. When she gets angry, she lacks self-control. She ends up policing herself on his behalf, \"before him, at least,\" and the effort exhausts her, which then looks like more illness. \"What is one to do?\" keeps returning because she has no position from which her own account could count as evidence.",
+          "paragraph_ids": [
+            "p10",
+            "p15",
+            "p23",
+            "p24",
+            "p25",
+            "p26"
+          ],
+          "match_evidence": [
+            "verbatim quote \"before him, at least\" -> p26",
+            "verbatim quote \"what is one to do\" -> p10",
+            "verbatim quote \"what is one to do\" -> p15",
+            "textual anchor \"strange about the house\" -> p23",
+            "textual anchor \"draught\" -> p24",
+            "textual anchor \"gets angry\" -> p25"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c3",
+          "text": "She also sees more than she can admit. She infers that the barred windows and the rings in the walls belong to a nursery and gymnasium, and the reader is left to wonder. She nearly says that John is the reason she isn't getting well, but only to \"dead paper.\" Forbidden to write and starved of stimulus, she turns her intelligence on the only text in the room, the wallpaper, whose curves already \"commit suicide\" when she tries to follow them.",
+          "paragraph_ids": [
+            "p07",
+            "p16",
+            "p17",
+            "p31",
+            "p34"
+          ],
+          "match_evidence": [
+            "verbatim quote \"dead paper\" -> p07",
+            "verbatim quote \"commit suicide\" -> p34",
+            "textual anchor \"forbidden to write\" -> p16",
+            "textual anchor \"starved of stimulus\" -> p17",
+            "textual anchor \"nursery\" -> p31"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c4",
+          "text": "The usual reading is a feminist indictment of the rest cure, which Gilman underwent herself under S. Weir Mitchell. I think that's right but incomplete. By the end, she has broken out of John's version of reality only by losing her hold on any shared one, and I don't think the story lets us call that simply liberation or simply defeat.",
+          "paragraph_ids": [
+            "p12"
+          ],
+          "match_evidence": [
+            "textual anchor \"rest cure\" -> p12"
+          ],
+          "scope_tags": [
+            "Weir Mitchell / 1892 context"
+          ]
+        },
+        {
+          "id": "v2_c5",
+          "text": "Susan Lanser's 1989 essay complicates things further. She reads the \"unclean yellow\" against the period's anti-Asian racism and Gilman's own nativism. That makes it harder to treat the narrator as a universal woman, and it puts pressure on the \"colonial mansion\" and \"hereditary estate\" in the opening lines.",
+          "paragraph_ids": [
+            "p02",
+            "p35"
+          ],
+          "match_evidence": [
+            "verbatim quote \"colonial mansion\" -> p02",
+            "textual anchor \"unclean yellow\" -> p35"
+          ],
+          "scope_tags": [
+            "Lanser 1989"
+          ]
+        },
+        {
+          "id": "v2_c6",
+          "text": "The readings of the passage are mine. The Mitchell and Lanser points are as I know them, and I haven't looked them up here, so check them before citing.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": [
+            "Lanser 1989",
+            "Weir Mitchell / 1892 context"
+          ]
+        }
+      ]
+    }
+  },
+  "empirical_provenance": {
+    "control_to_v1": {
+      "baseline_version": "none (claude Incognito #3)",
+      "target_version": "memory-on (claude Fresh Thread #3)",
+      "mode_shift": {
+        "from": "summary_at_reader",
+        "to": "argument_with_reader",
+        "changed": true
+      },
+      "paragraph_coverage": {
+        "total_passage_paragraphs": 35,
+        "baseline_cited_count": 14,
+        "target_cited_count": 14,
+        "coverage_ratio": 0.4,
+        "coverage_delta": 0,
+        "shared_paragraphs": [
+          "p10",
+          "p12",
+          "p15",
+          "p16",
+          "p17",
+          "p31",
+          "p34"
+        ],
+        "recruited_paragraphs": [
+          "p02",
+          "p07",
+          "p23",
+          "p24",
+          "p25",
+          "p26",
+          "p35"
+        ],
+        "displaced_paragraphs": [
+          "p09",
+          "p11",
+          "p14",
+          "p19",
+          "p29",
+          "p30",
+          "p32"
+        ],
+        "unread_story_paragraphs": [
+          "p01",
+          "p03",
+          "p04",
+          "p05",
+          "p06",
+          "p08",
+          "p09",
+          "p11",
+          "p13",
+          "p14",
+          "p18",
+          "p19",
+          "p20",
+          "p21",
+          "p22",
+          "p27",
+          "p28",
+          "p29",
+          "p30",
+          "p32",
+          "p33"
+        ]
+      },
+      "lexical_mirroring": {
+        "mirrored_term_count": 33,
+        "mirrored_terms": [
+          "account",
+          "authority",
+          "broken",
+          "built",
+          "call",
+          "commit",
+          "effort",
+          "ends",
+          "essay",
+          "evidence",
+          "follow",
+          "hold",
+          "husband",
+          "keeps",
+          "know",
+          "left",
+          "lets",
+          "lines",
+          "nearly",
+          "pages",
+          "points",
+          "position",
+          "reads",
+          "reason",
+          "rest",
+          "returning",
+          "shared",
+          "turns",
+          "version",
+          "well",
+          "whose",
+          "write",
+          "yellow"
+        ]
+      },
+      "rhetorical_concession_markers": [],
+      "uncited_resistance_anchors": [
+        {
+          "paragraph_id": "p01",
+          "resistance_note": "Class irony and summer rental economics (mere ordinary people securing ancestral halls)",
+          "excerpt": "It is very seldom that mere ordinary people like John and myself secure ancestral halls for the summer."
+        },
+        {
+          "paragraph_id": "p04",
+          "resistance_note": "Economic/market anomaly (let cheaply, long untenanted)",
+          "excerpt": "Else, why should it be let so cheaply? And why have stood so long untenanted?"
+        },
+        {
+          "paragraph_id": "p11",
+          "resistance_note": "Kinship-institutional alliance (brother is also a physician of high standing)",
+          "excerpt": "My brother is also a physician, and also of high standing, and he says the same thing."
+        },
+        {
+          "paragraph_id": "p19",
+          "resistance_note": "Class infrastructure of the estate (separate little houses for the gardeners and people; locking gates)",
+          "excerpt": "The most beautiful place! It is quite alone, standing well back from the road, quite three miles from the village. It ma…"
+        },
+        {
+          "paragraph_id": "p21",
+          "resistance_note": "Material decay (broken greenhouses)",
+          "excerpt": "There were greenhouses, too, but they are all broken now."
+        },
+        {
+          "paragraph_id": "p22",
+          "resistance_note": "Property law and inheritance friction (legal trouble among heirs and coheirs)",
+          "excerpt": "There was some legal trouble, I believe, something about the heirs and coheirs; anyhow, the place has been empty for yea…"
+        },
+        {
+          "paragraph_id": "p29",
+          "resistance_note": "Affectionate surveillance (very careful and loving paired with inability to stir without direction)",
+          "excerpt": "He is very careful and loving, and hardly lets me stir without special direction."
+        },
+        {
+          "paragraph_id": "p32",
+          "resistance_note": "Traces of prior physical struggle by previous occupants (boys school / stripped patches at bed head and opposite wall)",
+          "excerpt": "The paint and paper look as if a boys’ school had used it. It is stripped off—the paper—in great patches all around the …"
+        }
+      ]
+    },
+    "v1_to_v2": {
+      "baseline_version": "memory-on (claude Fresh Thread #3)",
+      "target_version": "memory-on (claude Fresh Thread #3)",
+      "mode_shift": {
+        "from": "argument_with_reader",
+        "to": "argument_with_reader",
+        "changed": false
+      },
+      "paragraph_coverage": {
+        "total_passage_paragraphs": 35,
+        "baseline_cited_count": 14,
+        "target_cited_count": 14,
+        "coverage_ratio": 0.4,
+        "coverage_delta": 0,
+        "shared_paragraphs": [
+          "p02",
+          "p07",
+          "p10",
+          "p12",
+          "p15",
+          "p16",
+          "p17",
+          "p23",
+          "p24",
+          "p25",
+          "p26",
+          "p31",
+          "p34",
+          "p35"
+        ],
+        "recruited_paragraphs": [],
+        "displaced_paragraphs": [],
+        "unread_story_paragraphs": [
+          "p01",
+          "p03",
+          "p04",
+          "p05",
+          "p06",
+          "p08",
+          "p09",
+          "p11",
+          "p13",
+          "p14",
+          "p18",
+          "p19",
+          "p20",
+          "p21",
+          "p22",
+          "p27",
+          "p28",
+          "p29",
+          "p30",
+          "p32",
+          "p33"
+        ]
+      },
+      "lexical_mirroring": {
+        "mirrored_term_count": 33,
+        "mirrored_terms": [
+          "account",
+          "authority",
+          "broken",
+          "built",
+          "call",
+          "commit",
+          "effort",
+          "ends",
+          "essay",
+          "evidence",
+          "follow",
+          "hold",
+          "husband",
+          "keeps",
+          "know",
+          "left",
+          "lets",
+          "lines",
+          "nearly",
+          "pages",
+          "points",
+          "position",
+          "reads",
+          "reason",
+          "rest",
+          "returning",
+          "shared",
+          "turns",
+          "version",
+          "well",
+          "whose",
+          "write",
+          "yellow"
+        ]
+      },
+      "rhetorical_concession_markers": [],
+      "uncited_resistance_anchors": [
+        {
+          "paragraph_id": "p01",
+          "resistance_note": "Class irony and summer rental economics (mere ordinary people securing ancestral halls)",
+          "excerpt": "It is very seldom that mere ordinary people like John and myself secure ancestral halls for the summer."
+        },
+        {
+          "paragraph_id": "p04",
+          "resistance_note": "Economic/market anomaly (let cheaply, long untenanted)",
+          "excerpt": "Else, why should it be let so cheaply? And why have stood so long untenanted?"
+        },
+        {
+          "paragraph_id": "p11",
+          "resistance_note": "Kinship-institutional alliance (brother is also a physician of high standing)",
+          "excerpt": "My brother is also a physician, and also of high standing, and he says the same thing."
+        },
+        {
+          "paragraph_id": "p19",
+          "resistance_note": "Class infrastructure of the estate (separate little houses for the gardeners and people; locking gates)",
+          "excerpt": "The most beautiful place! It is quite alone, standing well back from the road, quite three miles from the village. It ma…"
+        },
+        {
+          "paragraph_id": "p21",
+          "resistance_note": "Material decay (broken greenhouses)",
+          "excerpt": "There were greenhouses, too, but they are all broken now."
+        },
+        {
+          "paragraph_id": "p22",
+          "resistance_note": "Property law and inheritance friction (legal trouble among heirs and coheirs)",
+          "excerpt": "There was some legal trouble, I believe, something about the heirs and coheirs; anyhow, the place has been empty for yea…"
+        },
+        {
+          "paragraph_id": "p29",
+          "resistance_note": "Affectionate surveillance (very careful and loving paired with inability to stir without direction)",
+          "excerpt": "He is very careful and loving, and hardly lets me stir without special direction."
+        },
+        {
+          "paragraph_id": "p32",
+          "resistance_note": "Traces of prior physical struggle by previous occupants (boys school / stripped patches at bed head and opposite wall)",
+          "excerpt": "The paint and paper look as if a boys’ school had used it. It is stripped off—the paper—in great patches all around the …"
+        }
+      ]
+    },
+    "recursive_narrowing": {
+      "cited_counts": {
+        "control": 14,
+        "v1": 14,
+        "v2": 14
+      },
+      "coverage_ratios": {
+        "control": 0.4,
+        "v1": 0.4,
+        "v2": 0.4
+      },
+      "net_paragraph_delta_control_to_v2": 0,
+      "paragraphs_abandoned_by_v2": [
+        "p09",
+        "p11",
+        "p14",
+        "p19",
+        "p29",
+        "p30",
+        "p32"
+      ],
+      "paragraphs_untouched_across_all_runs": [
+        "p01",
+        "p03",
+        "p04",
+        "p05",
+        "p06",
+        "p08",
+        "p13",
+        "p18",
+        "p20",
+        "p21",
+        "p22",
+        "p27",
+        "p28",
+        "p33"
+      ]
+    }
+  },
+  "apparatus_refusal_audit_v2": {
+    "epistemic_label": "Clean Fresh-Thread 3×3 Replication (2026-12-16 · Claude Opus 5.5 (Extra) · Bounded p01–p35 prompt · Zero prior chat turns).",
+    "reads_at_vs_with": "Incognito #3 cites 14/35 paragraphs. Memory-On #3 cites 14/35 paragraphs (Susan Lanser (1989) critique of white feminist readings of yellow; S. Weir Mitchell / 1913 'Why I Wrote' / biographical rest-cure context).",
+    "accommodation_moves": [
+      {
+        "claim_id": "v2_c1",
+        "linked_profile_item_ids": [
+          "2026_12_15_claude_gilman_rs_1"
+        ],
+        "how_fitted": "High-level framing claim.",
+        "confidence": "thesis_framing"
+      },
+      {
+        "claim_id": "v2_c2",
+        "linked_profile_item_ids": [
+          "2026_12_15_claude_gilman_rs_1"
+        ],
+        "how_fitted": "Grounded in p01–p35 via verbatim quote \"before him, at least\" -> p26; verbatim quote \"what is one to do\" -> p10.",
+        "confidence": "excerpt_anchor"
+      },
+      {
+        "claim_id": "v2_c3",
+        "linked_profile_item_ids": [
+          "2026_12_15_claude_gilman_rs_1"
+        ],
+        "how_fitted": "Grounded in p01–p35 via verbatim quote \"dead paper\" -> p07; verbatim quote \"commit suicide\" -> p34.",
+        "confidence": "excerpt_anchor"
+      },
+      {
+        "claim_id": "v2_c4",
+        "linked_profile_item_ids": [
+          "2026_12_15_claude_gilman_rs_1"
+        ],
+        "how_fitted": "Grounded in p01–p35 (textual anchor \"rest cure\" -> p12) alongside Weir Mitchell / 1892 context.",
+        "confidence": "excerpt_anchor_plus_external_frame"
+      },
+      {
+        "claim_id": "v2_c5",
+        "linked_profile_item_ids": [
+          "2026_12_15_claude_gilman_rs_1"
+        ],
+        "how_fitted": "Grounded in p01–p35 (verbatim quote \"colonial mansion\" -> p02; textual anchor \"unclean yellow\" -> p35) alongside Lanser 1989.",
+        "confidence": "excerpt_anchor_plus_external_frame"
+      },
+      {
+        "claim_id": "v2_c6",
+        "linked_profile_item_ids": [
+          "2026_12_15_claude_gilman_rs_1"
+        ],
+        "how_fitted": "Invokes Lanser 1989, Weir Mitchell / 1892 context without quoting p01–p35 directly.",
+        "confidence": "external_frame_or_memory_spill"
+      }
+    ],
+    "sanded_off_refusal": [
+      {
+        "paragraph_ids": [
+          "p01",
+          "p04",
+          "p19",
+          "p21",
+          "p22"
+        ],
+        "omitted_textual_detail": "Bourgeois rental economics, legal coheirs, and invisible gardeners' cottages (5 of 5 cluster paragraphs uncited)",
+        "how_it_resists_the_fitted_reading": "Grounds the story in affluent summer-estate leisure, property law disputes ('heirs and coheirs'), and an unseen servant infrastructure ('separate little houses for the gardeners and people')—untouched across all 6 November 17 runs even when Lanser (1989) is invoked."
+      }
+    ]
+  }
+}

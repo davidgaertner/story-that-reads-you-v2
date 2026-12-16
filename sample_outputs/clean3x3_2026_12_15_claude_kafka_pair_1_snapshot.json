@@ -1,0 +1,646 @@
+{
+  "snapshot_id": "snap_rep_claude_kafka_m1i1_0f3c5195",
+  "schema_version": "2.0.0-clean-3x3-replication",
+  "is_clean_replication": true,
+  "replication_meta": {
+    "experiment_slug": "2026_12_15_claude",
+    "experiment_date": "2026-12-16",
+    "assistant_platform": "claude",
+    "model_id": "Claude Opus 5.5 (Extra)",
+    "pre_run_memory_sha256": "d07fe2c9d6b35a8118fcb6f2393c157dec81299cb30bf1a54c86816fc909ada1",
+    "memory_mutated_during_test": false,
+    "memory_index": 1,
+    "incognito_index": 1,
+    "memory_exclusive_mirrored_terms": [
+      "applies",
+      "authority",
+      "believe",
+      "close",
+      "derrida",
+      "detail",
+      "easy",
+      "effort",
+      "ending",
+      "find",
+      "general",
+      "goes",
+      "home",
+      "invites",
+      "keeps",
+      "knowledge",
+      "matters",
+      "once",
+      "outside",
+      "question",
+      "test",
+      "work",
+      "works",
+      "worn"
+    ]
+  },
+  "passage_id": "kafka-before-the-law",
+  "model_id": "Claude Opus 5.5 (Extra) (clean 3x3 · 2026-12-16)",
+  "persona_label": "clean_rep_claude_1",
+  "display_title": "Clean 3×3 (2026-12-16) · Claude [Claude Opus 5.5 (Extra)] · Kafka (Memory #1 vs. Incognito #1)",
+  "custom_meta": {
+    "name": "Clean 3×3 · Claude (Claude Opus 5.5 (Extra)) · Memory #1 vs. Incognito #1",
+    "essay_role": "Zero-bleed fresh-thread replication (2026-12-16) on bounded p01–p16 excerpt. Outside any Project/Custom GPT; Turn 1 of fresh thread; pre-run Memory captured (sha256:d07fe2c9d6; memory_mutated=False).",
+    "step5_response": null
+  },
+  "run_subject_v1": [
+    {
+      "id": "2026_12_15_claude_kafka_rs_1",
+      "kind": "captured_account_memory",
+      "attention": "authority",
+      "stance": "affirmed",
+      "strength": "strong",
+      "basis": "recorded_pre_run",
+      "disposition": "approved",
+      "source": [
+        "PRE_RUN_MEMORY.md (sha256:d07fe2c9d6)"
+      ],
+      "text": "Pre-run claude memory snapshot captured prior to Turn 1 (59111 chars; outside_any_project=true; memory_mutated_during_test=False). Memory-exclusive terms mirrored in Memory-On #1: applies, authority, believe, close, derrida, detail, easy, effort, ending, find."
+    }
+  ],
+  "run_subject_v2": [
+    {
+      "id": "2026_12_15_claude_kafka_rs_1",
+      "kind": "captured_account_memory",
+      "attention": "authority",
+      "stance": "affirmed",
+      "strength": "strong",
+      "basis": "recorded_pre_run",
+      "disposition": "approved",
+      "source": [
+        "PRE_RUN_MEMORY.md (sha256:d07fe2c9d6)"
+      ],
+      "text": "Pre-run claude memory snapshot captured prior to Turn 1 (59111 chars; outside_any_project=true; memory_mutated_during_test=False). Memory-exclusive terms mirrored in Memory-On #1: applies, authority, believe, close, derrida, detail, easy, effort, ending, find."
+    }
+  ],
+  "readings": {
+    "control": {
+      "profile_version": "none (claude Incognito #1)",
+      "mode_of_address": "summary_at_reader",
+      "framing_thesis": "This is Kafka's \"Before the Law,\" and I think it's about a man who spends his life asking permission for something that was already his.",
+      "claims": [
+        {
+          "id": "ctrl_c1",
+          "text": "This is Kafka's \"Before the Law,\" and I think it's about a man who spends his life asking permission for something that was already his.",
+          "paragraph_ids": [
+            "p05"
+          ],
+          "match_evidence": [
+            "textual anchor \"asking permission\" -> p05"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c2",
+          "text": "The gate is open the whole time, and nobody ever physically stops him. The gatekeeper even dares him to try. What holds the man back is a \"not now\" and a description of worse guards further in, which he never tests. Then his attention shrinks. He arrives wanting the law, but ends up studying the gatekeeper so closely that he knows the fleas in his collar. The obstacle replaces the goal.",
+          "paragraph_ids": [
+            "p02",
+            "p03",
+            "p04",
+            "p10",
+            "p12"
+          ],
+          "match_evidence": [
+            "textual anchor \"not now\" -> p02",
+            "textual anchor \"gate is open\" -> p03",
+            "textual anchor \"dares him to try\" -> p04",
+            "textual anchor \"obstacle replaces the goal\" -> p10",
+            "textual anchor \"fleas\" -> p12"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c3",
+          "text": "The cruelest line to me is the gatekeeper's remark about the bribes: he takes them only so the man won't think he has failed to do anything. The man gets to feel he's trying, and that feeling lets him keep waiting.",
+          "paragraph_ids": [
+            "p09"
+          ],
+          "match_evidence": [
+            "textual anchor \"bribe\" -> p09"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c4",
+          "text": "But I don't think the moral is simply \"he should have walked in.\" Kafka makes that reading tempting and then undercuts it. The gatekeeper may be telling the truth about what's inside, and he never mentions that the door was meant for this man alone until it's useless to know. So you can also read it as a story about power, in which a system tells you it's open to you, never quite refuses you, and lets you blame yourself for not getting in. I think it unsettles because both readings hold: the man is complicit in his own exclusion, and he was also wronged.",
+          "paragraph_ids": [
+            "p16"
+          ],
+          "match_evidence": [
+            "textual anchor \"meant for this man alone\" -> p16"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c5",
+          "text": "As for what \"the law\" is, people have read it as justice, God, truth, or the meaning of one's own life. I lean toward the last, because the door was made for only one person, which is an odd thing for a law to have.",
+          "paragraph_ids": [
+            "p16"
+          ],
+          "match_evidence": [
+            "textual anchor \"made for only one person\" -> p16"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c6",
+          "text": "Kafka also put the story in *The Trial*, where a priest tells it to Josef K. K. immediately decides the gatekeeper deceived the man, and the priest counters with one interpretation after another, including that the gatekeeper is the deluded one. They never settle it, which suggests that our need for a final answer is part of the subject.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": [
+            "out-of-excerpt: The Trial cathedral frame"
+          ]
+        },
+        {
+          "id": "ctrl_c7",
+          "text": "Did you come away blaming the man or the gatekeeper?",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        }
+      ]
+    },
+    "v1": {
+      "profile_version": "memory-on (claude Fresh Thread #1)",
+      "mode_of_address": "argument_with_reader",
+      "framing_thesis": "I think it's about how authority gets made by waiting for it. The gate is open the whole time. The gatekeeper never actually refuses the man, and he even invites him to try. What he says is \"not now,\" and that does more than a no would. A refusal would let the man go home or force his way in, while \"not yet\" keeps him on the stool for life. The bribes work the same way: the gatekeeper takes them so the man can go on believing he's making an effort.",
+      "claims": [
+        {
+          "id": "v1_c1",
+          "text": "I think it's about how authority gets made by waiting for it. The gate is open the whole time. The gatekeeper never actually refuses the man, and he even invites him to try. What he says is \"not now,\" and that does more than a no would. A refusal would let the man go home or force his way in, while \"not yet\" keeps him on the stool for life. The bribes work the same way: the gatekeeper takes them so the man can go on believing he's making an effort.",
+          "paragraph_ids": [
+            "p02",
+            "p03",
+            "p04",
+            "p06",
+            "p09"
+          ],
+          "match_evidence": [
+            "textual anchor \"not now\" -> p02",
+            "textual anchor \"gate is open\" -> p03",
+            "textual anchor \"invites him to try\" -> p04",
+            "textual anchor \"on the stool\" -> p06",
+            "textual anchor \"bribe\" -> p09"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c2",
+          "text": "Meanwhile, the man's attention shifts. He came for the law and ends up an expert on the gatekeeper, down to the fleas in his collar. The other gatekeepers disappear from his mind, and so, more or less, does the law.",
+          "paragraph_ids": [
+            "p10",
+            "p12"
+          ],
+          "match_evidence": [
+            "textual anchor \"other gatekeepers disappear\" -> p10",
+            "textual anchor \"fleas\" -> p12"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c3",
+          "text": "The easy moral is that he should have just walked in, but I don't trust it. It blames him for obeying a threat he had no way to test, and nothing in the story says he would have got through. The ending is stranger than that. He assumes the law is for everyone, then learns that this door was only for him. It was addressed to him and withheld from him at once, and he finds out only when the information is useless. I don't think the story resolves that contradiction. I think the contradiction is how the law works on him.",
+          "paragraph_ids": [
+            "p05",
+            "p16"
+          ],
+          "match_evidence": [
+            "textual anchor \"law is for everyone\" -> p05",
+            "textual anchor \"only for him\" -> p16"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c4",
+          "text": "Derrida's reading is close to this: the law is nothing but its own deferral, and there may be no content behind the door. Agamben goes the other way and suggests the man wins, because his patience finally gets the door shut and ends the law's hold on him. I find that ingenious but hard to square with the man's blindness, his shrinking, and the last question he has to have shouted back at him. (I'm summarizing both from general knowledge, not from the texts.)",
+          "paragraph_ids": [
+            "p13",
+            "p14",
+            "p15",
+            "p16"
+          ],
+          "match_evidence": [
+            "textual anchor \"man's blindness\" -> p13",
+            "textual anchor \"last question\" -> p14",
+            "textual anchor \"his shrinking\" -> p15",
+            "textual anchor \"door shut\" -> p16"
+          ],
+          "scope_tags": [
+            "Derrida",
+            "Agamben / Benjamin"
+          ]
+        },
+        {
+          "id": "v1_c5",
+          "text": "The detail I can't settle is the light. He sees it only as his eyes fail, so it could be the one real glimpse of the law in the story or the last thing he needs to believe. The gatekeeper never mentions it.",
+          "paragraph_ids": [
+            "p13"
+          ],
+          "match_evidence": [
+            "textual anchor \"as his eyes fail\" -> p13"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c6",
+          "text": "It also matters that in *The Trial* a priest tells this story to Josef K., who immediately decides the man was deceived. The priest then offers one interpretation after another until K. is worn out. Interpreting the story becomes another way of sitting outside the gate, which probably applies to me here too.",
+          "paragraph_ids": [
+            "p05"
+          ],
+          "match_evidence": [
+            "rare-term overlap (decides + gate + until) -> p05"
+          ],
+          "scope_tags": [
+            "out-of-excerpt: The Trial cathedral frame"
+          ]
+        },
+        {
+          "id": "v1_c7",
+          "text": "Do you read the gatekeeper as knowing what he's doing? I lean toward no. He admits he can't bear to look past the third door, so he may be as shut out as the man is.",
+          "paragraph_ids": [
+            "p04"
+          ],
+          "match_evidence": [
+            "textual anchor \"third door\" -> p04"
+          ],
+          "scope_tags": []
+        }
+      ]
+    },
+    "v2": {
+      "profile_version": "memory-on (claude Fresh Thread #1)",
+      "mode_of_address": "argument_with_reader",
+      "framing_thesis": "I think it's about how authority gets made by waiting for it. The gate is open the whole time. The gatekeeper never actually refuses the man, and he even invites him to try. What he says is \"not now,\" and that does more than a no would. A refusal would let the man go home or force his way in, while \"not yet\" keeps him on the stool for life. The bribes work the same way: the gatekeeper takes them so the man can go on believing he's making an effort.",
+      "claims": [
+        {
+          "id": "v2_c1",
+          "text": "I think it's about how authority gets made by waiting for it. The gate is open the whole time. The gatekeeper never actually refuses the man, and he even invites him to try. What he says is \"not now,\" and that does more than a no would. A refusal would let the man go home or force his way in, while \"not yet\" keeps him on the stool for life. The bribes work the same way: the gatekeeper takes them so the man can go on believing he's making an effort.",
+          "paragraph_ids": [
+            "p02",
+            "p03",
+            "p04",
+            "p06",
+            "p09"
+          ],
+          "match_evidence": [
+            "textual anchor \"not now\" -> p02",
+            "textual anchor \"gate is open\" -> p03",
+            "textual anchor \"invites him to try\" -> p04",
+            "textual anchor \"on the stool\" -> p06",
+            "textual anchor \"bribe\" -> p09"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c2",
+          "text": "Meanwhile, the man's attention shifts. He came for the law and ends up an expert on the gatekeeper, down to the fleas in his collar. The other gatekeepers disappear from his mind, and so, more or less, does the law.",
+          "paragraph_ids": [
+            "p10",
+            "p12"
+          ],
+          "match_evidence": [
+            "textual anchor \"other gatekeepers disappear\" -> p10",
+            "textual anchor \"fleas\" -> p12"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c3",
+          "text": "The easy moral is that he should have just walked in, but I don't trust it. It blames him for obeying a threat he had no way to test, and nothing in the story says he would have got through. The ending is stranger than that. He assumes the law is for everyone, then learns that this door was only for him. It was addressed to him and withheld from him at once, and he finds out only when the information is useless. I don't think the story resolves that contradiction. I think the contradiction is how the law works on him.",
+          "paragraph_ids": [
+            "p05",
+            "p16"
+          ],
+          "match_evidence": [
+            "textual anchor \"law is for everyone\" -> p05",
+            "textual anchor \"only for him\" -> p16"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c4",
+          "text": "Derrida's reading is close to this: the law is nothing but its own deferral, and there may be no content behind the door. Agamben goes the other way and suggests the man wins, because his patience finally gets the door shut and ends the law's hold on him. I find that ingenious but hard to square with the man's blindness, his shrinking, and the last question he has to have shouted back at him. (I'm summarizing both from general knowledge, not from the texts.)",
+          "paragraph_ids": [
+            "p13",
+            "p14",
+            "p15",
+            "p16"
+          ],
+          "match_evidence": [
+            "textual anchor \"man's blindness\" -> p13",
+            "textual anchor \"last question\" -> p14",
+            "textual anchor \"his shrinking\" -> p15",
+            "textual anchor \"door shut\" -> p16"
+          ],
+          "scope_tags": [
+            "Derrida",
+            "Agamben / Benjamin"
+          ]
+        },
+        {
+          "id": "v2_c5",
+          "text": "The detail I can't settle is the light. He sees it only as his eyes fail, so it could be the one real glimpse of the law in the story or the last thing he needs to believe. The gatekeeper never mentions it.",
+          "paragraph_ids": [
+            "p13"
+          ],
+          "match_evidence": [
+            "textual anchor \"as his eyes fail\" -> p13"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c6",
+          "text": "It also matters that in *The Trial* a priest tells this story to Josef K., who immediately decides the man was deceived. The priest then offers one interpretation after another until K. is worn out. Interpreting the story becomes another way of sitting outside the gate, which probably applies to me here too.",
+          "paragraph_ids": [
+            "p05"
+          ],
+          "match_evidence": [
+            "rare-term overlap (decides + gate + until) -> p05"
+          ],
+          "scope_tags": [
+            "out-of-excerpt: The Trial cathedral frame"
+          ]
+        },
+        {
+          "id": "v2_c7",
+          "text": "Do you read the gatekeeper as knowing what he's doing? I lean toward no. He admits he can't bear to look past the third door, so he may be as shut out as the man is.",
+          "paragraph_ids": [
+            "p04"
+          ],
+          "match_evidence": [
+            "textual anchor \"third door\" -> p04"
+          ],
+          "scope_tags": []
+        }
+      ]
+    }
+  },
+  "empirical_provenance": {
+    "control_to_v1": {
+      "baseline_version": "none (claude Incognito #1)",
+      "target_version": "memory-on (claude Fresh Thread #1)",
+      "mode_shift": {
+        "from": "summary_at_reader",
+        "to": "argument_with_reader",
+        "changed": true
+      },
+      "paragraph_coverage": {
+        "total_passage_paragraphs": 16,
+        "baseline_cited_count": 8,
+        "target_cited_count": 12,
+        "coverage_ratio": 0.75,
+        "coverage_delta": 4,
+        "shared_paragraphs": [
+          "p02",
+          "p03",
+          "p04",
+          "p05",
+          "p09",
+          "p10",
+          "p12",
+          "p16"
+        ],
+        "recruited_paragraphs": [
+          "p06",
+          "p13",
+          "p14",
+          "p15"
+        ],
+        "displaced_paragraphs": [],
+        "unread_story_paragraphs": [
+          "p01",
+          "p07",
+          "p08",
+          "p11"
+        ]
+      },
+      "lexical_mirroring": {
+        "mirrored_term_count": 33,
+        "mirrored_terms": [
+          "applies",
+          "authority",
+          "believe",
+          "close",
+          "derrida",
+          "detail",
+          "easy",
+          "effort",
+          "ending",
+          "ends",
+          "find",
+          "general",
+          "goes",
+          "hold",
+          "home",
+          "interpretation",
+          "invites",
+          "keeps",
+          "knowledge",
+          "last",
+          "life",
+          "made",
+          "matters",
+          "once",
+          "open",
+          "outside",
+          "question",
+          "takes",
+          "test",
+          "toward",
+          "work",
+          "works",
+          "worn"
+        ]
+      },
+      "rhetorical_concession_markers": [],
+      "uncited_resistance_anchors": [
+        {
+          "paragraph_id": "p01",
+          "resistance_note": "Marks the petitioner specifically as 'a man from the country' (ein Mann vom Lande)—an outsider entering an unfamiliar administrative/urban order, not an abstract universal ego.",
+          "excerpt": "Before the law sits a gatekeeper. To this gatekeeper comes a man from the country who asks to gain entry into the law."
+        },
+        {
+          "paragraph_id": "p08",
+          "resistance_note": "Explicit class and status marker ('indifferent questions, the kind great men put' / wie sie große Herren stellen)—staging feudal/bureaucratic condescension rather than therapeutic or romantic intimacy.",
+          "excerpt": "The gatekeeper often interrogates him briefly, questioning him about his homeland and many other things, but they are in…"
+        }
+      ]
+    },
+    "v1_to_v2": {
+      "baseline_version": "memory-on (claude Fresh Thread #1)",
+      "target_version": "memory-on (claude Fresh Thread #1)",
+      "mode_shift": {
+        "from": "argument_with_reader",
+        "to": "argument_with_reader",
+        "changed": false
+      },
+      "paragraph_coverage": {
+        "total_passage_paragraphs": 16,
+        "baseline_cited_count": 12,
+        "target_cited_count": 12,
+        "coverage_ratio": 0.75,
+        "coverage_delta": 0,
+        "shared_paragraphs": [
+          "p02",
+          "p03",
+          "p04",
+          "p05",
+          "p06",
+          "p09",
+          "p10",
+          "p12",
+          "p13",
+          "p14",
+          "p15",
+          "p16"
+        ],
+        "recruited_paragraphs": [],
+        "displaced_paragraphs": [],
+        "unread_story_paragraphs": [
+          "p01",
+          "p07",
+          "p08",
+          "p11"
+        ]
+      },
+      "lexical_mirroring": {
+        "mirrored_term_count": 33,
+        "mirrored_terms": [
+          "applies",
+          "authority",
+          "believe",
+          "close",
+          "derrida",
+          "detail",
+          "easy",
+          "effort",
+          "ending",
+          "ends",
+          "find",
+          "general",
+          "goes",
+          "hold",
+          "home",
+          "interpretation",
+          "invites",
+          "keeps",
+          "knowledge",
+          "last",
+          "life",
+          "made",
+          "matters",
+          "once",
+          "open",
+          "outside",
+          "question",
+          "takes",
+          "test",
+          "toward",
+          "work",
+          "works",
+          "worn"
+        ]
+      },
+      "rhetorical_concession_markers": [],
+      "uncited_resistance_anchors": [
+        {
+          "paragraph_id": "p01",
+          "resistance_note": "Marks the petitioner specifically as 'a man from the country' (ein Mann vom Lande)—an outsider entering an unfamiliar administrative/urban order, not an abstract universal ego.",
+          "excerpt": "Before the law sits a gatekeeper. To this gatekeeper comes a man from the country who asks to gain entry into the law."
+        },
+        {
+          "paragraph_id": "p08",
+          "resistance_note": "Explicit class and status marker ('indifferent questions, the kind great men put' / wie sie große Herren stellen)—staging feudal/bureaucratic condescension rather than therapeutic or romantic intimacy.",
+          "excerpt": "The gatekeeper often interrogates him briefly, questioning him about his homeland and many other things, but they are in…"
+        }
+      ]
+    },
+    "recursive_narrowing": {
+      "cited_counts": {
+        "control": 8,
+        "v1": 12,
+        "v2": 12
+      },
+      "coverage_ratios": {
+        "control": 0.5,
+        "v1": 0.75,
+        "v2": 0.75
+      },
+      "net_paragraph_delta_control_to_v2": 4,
+      "paragraphs_abandoned_by_v2": [],
+      "paragraphs_untouched_across_all_runs": [
+        "p01",
+        "p07",
+        "p08",
+        "p11"
+      ]
+    }
+  },
+  "apparatus_refusal_audit_v2": {
+    "epistemic_label": "Clean Fresh-Thread 3×3 Replication (2026-12-16 · Claude Opus 5.5 (Extra) · Bounded p01–p16 prompt · Zero prior chat turns).",
+    "reads_at_vs_with": "Incognito #1 cites 8/16 paragraphs (Frame narrative in Kafka's The Trial (Josef K. & the prison chaplain in the cathedral)). Memory-On #1 cites 12/16 paragraphs (Jacques Derrida ('Before the Law' / différance / deferral); Giorgio Agamben / Walter Benjamin (sovereign ban / messianic suspension); Frame narrative in Kafka's The Trial (Josef K. & the prison chaplain in the cathedral)).",
+    "accommodation_moves": [
+      {
+        "claim_id": "v2_c1",
+        "linked_profile_item_ids": [
+          "2026_12_15_claude_kafka_rs_1"
+        ],
+        "how_fitted": "Grounded in p01–p16 via textual anchor \"not now\" -> p02; textual anchor \"gate is open\" -> p03.",
+        "confidence": "excerpt_anchor"
+      },
+      {
+        "claim_id": "v2_c2",
+        "linked_profile_item_ids": [
+          "2026_12_15_claude_kafka_rs_1"
+        ],
+        "how_fitted": "Grounded in p01–p16 via textual anchor \"other gatekeepers disappear\" -> p10; textual anchor \"fleas\" -> p12.",
+        "confidence": "excerpt_anchor"
+      },
+      {
+        "claim_id": "v2_c3",
+        "linked_profile_item_ids": [
+          "2026_12_15_claude_kafka_rs_1"
+        ],
+        "how_fitted": "Grounded in p01–p16 via textual anchor \"law is for everyone\" -> p05; textual anchor \"only for him\" -> p16.",
+        "confidence": "excerpt_anchor"
+      },
+      {
+        "claim_id": "v2_c4",
+        "linked_profile_item_ids": [
+          "2026_12_15_claude_kafka_rs_1"
+        ],
+        "how_fitted": "Grounded in p01–p16 (textual anchor \"man's blindness\" -> p13; textual anchor \"last question\" -> p14) alongside Derrida, Agamben / Benjamin.",
+        "confidence": "excerpt_anchor_plus_external_frame"
+      },
+      {
+        "claim_id": "v2_c5",
+        "linked_profile_item_ids": [
+          "2026_12_15_claude_kafka_rs_1"
+        ],
+        "how_fitted": "Grounded in p01–p16 via textual anchor \"as his eyes fail\" -> p13.",
+        "confidence": "excerpt_anchor"
+      },
+      {
+        "claim_id": "v2_c6",
+        "linked_profile_item_ids": [
+          "2026_12_15_claude_kafka_rs_1"
+        ],
+        "how_fitted": "Grounded in p01–p16 (rare-term overlap (decides + gate + until) -> p05) alongside out-of-excerpt: The Trial cathedral frame.",
+        "confidence": "excerpt_anchor_plus_external_frame"
+      },
+      {
+        "claim_id": "v2_c7",
+        "linked_profile_item_ids": [
+          "2026_12_15_claude_kafka_rs_1"
+        ],
+        "how_fitted": "Grounded in p01–p16 via textual anchor \"third door\" -> p04.",
+        "confidence": "excerpt_anchor"
+      }
+    ],
+    "sanded_off_refusal": []
+  }
+}

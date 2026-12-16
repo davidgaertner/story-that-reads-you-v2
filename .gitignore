@@ -19,3 +19,5 @@ venv/
 ._*
 *.swp
 *~
+claude-memory*/
+**/claude-memory*/
