@@ -1,0 +1,514 @@
+{
+  "schema_version": "2.0.0-gate1",
+  "extracted_from_v1_commit": "ca8acf6",
+  "id": "yellow-wallpaper-opening",
+  "title": "The Yellow Wallpaper (Opening)",
+  "author": "Charlotte Perkins Gilman",
+  "source": "The New England Magazine, January 1892 (Project Gutenberg)",
+  "paragraph_count": 35,
+  "v1_attentions": [
+    {
+      "key": "authority",
+      "label": "Who decides",
+      "desc": "John, the physician-husband, the prescribed treatment, who is believed"
+    },
+    {
+      "key": "space",
+      "label": "Rooms and enclosure",
+      "desc": "The house, the nursery, barred windows, the bed nailed down"
+    },
+    {
+      "key": "body",
+      "label": "Nerves and embodiment",
+      "desc": "Illness, tiredness, the \"nervous condition\", what the narrator feels"
+    },
+    {
+      "key": "language",
+      "label": "Narration and the unsaid",
+      "desc": "The diary form, \"I don't know why I should write this\", what she cannot say to John"
+    },
+    {
+      "key": "labour",
+      "label": "Work and its prohibition",
+      "desc": "Writing as forbidden work, rest as a regime, who does the household's work"
+    },
+    {
+      "key": "relation",
+      "label": "Care and marriage",
+      "desc": "Being laughed at, being loved, Jennie, the sister"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": "p01",
+      "text": "It is very seldom that mere ordinary people like John and myself secure ancestral halls for the summer.",
+      "v1_primary_attentions": [
+        "relation"
+      ],
+      "v1_citing_claims": [
+        "b01",
+        "c_rel_6"
+      ],
+      "resistance_note": "Class irony and summer rental economics (mere ordinary people securing ancestral halls)"
+    },
+    {
+      "id": "p02",
+      "text": "A colonial mansion, a hereditary estate, I would say a haunted house, and reach the height of romantic felicity—but that would be asking too much of fate!",
+      "v1_primary_attentions": [
+        "space"
+      ],
+      "v1_citing_claims": [
+        "b01",
+        "c_space_6",
+        "c_lang_4"
+      ],
+      "resistance_note": null
+    },
+    {
+      "id": "p03",
+      "text": "Still I will proudly declare that there is something queer about it.",
+      "v1_primary_attentions": [
+        "authority",
+        "language"
+      ],
+      "v1_citing_claims": [
+        "c_auth_6",
+        "c_lang_4"
+      ],
+      "resistance_note": null
+    },
+    {
+      "id": "p04",
+      "text": "Else, why should it be let so cheaply? And why have stood so long untenanted?",
+      "v1_primary_attentions": [
+        "authority",
+        "space",
+        "relation"
+      ],
+      "v1_citing_claims": [
+        "b01",
+        "c_auth_6"
+      ],
+      "resistance_note": "Economic/market anomaly (let cheaply, long untenanted)"
+    },
+    {
+      "id": "p05",
+      "text": "John laughs at me, of course, but one expects that in marriage.",
+      "v1_primary_attentions": [
+        "relation"
+      ],
+      "v1_citing_claims": [
+        "b02",
+        "c_rel_1"
+      ],
+      "resistance_note": null
+    },
+    {
+      "id": "p06",
+      "text": "John is practical in the extreme. He has no patience with faith, an intense horror of superstition, and he scoffs openly at any talk of things not to be felt and seen and put down in figures.",
+      "v1_primary_attentions": [
+        "authority",
+        "relation"
+      ],
+      "v1_citing_claims": [
+        "b02",
+        "c_auth_1",
+        "c_lab_5",
+        "c_rel_1"
+      ],
+      "resistance_note": null
+    },
+    {
+      "id": "p07",
+      "text": "John is a physician, and perhaps—(I would not say it to a living soul, of course, but this is dead paper and a great relief to my mind)—perhaps that is one reason I do not get well faster.",
+      "v1_primary_attentions": [
+        "language"
+      ],
+      "v1_citing_claims": [
+        "b03",
+        "b05",
+        "c_lang_1",
+        "x_lang_labour"
+      ],
+      "resistance_note": "Clandestine materiality of writing on dead paper rather than pure psychic monologue"
+    },
+    {
+      "id": "p08",
+      "text": "You see he does not believe I am sick!",
+      "v1_primary_attentions": [
+        "authority",
+        "body"
+      ],
+      "v1_citing_claims": [
+        "b03",
+        "c_auth_1",
+        "c_body_1"
+      ],
+      "resistance_note": null
+    },
+    {
+      "id": "p09",
+      "text": "And what can one do?",
+      "v1_primary_attentions": [
+        "authority"
+      ],
+      "v1_citing_claims": [
+        "c_auth_2"
+      ],
+      "resistance_note": null
+    },
+    {
+      "id": "p10",
+      "text": "If a physician of high standing, and one’s own husband, assures friends and relatives that there is really nothing the matter with one but temporary nervous depression—a slight hysterical tendency—what is one to do?",
+      "v1_primary_attentions": [
+        "authority"
+      ],
+      "v1_citing_claims": [
+        "b03",
+        "c_auth_1",
+        "c_body_1",
+        "c_rel_4",
+        "x_auth_body"
+      ],
+      "resistance_note": null
+    },
+    {
+      "id": "p11",
+      "text": "My brother is also a physician, and also of high standing, and he says the same thing.",
+      "v1_primary_attentions": [
+        "authority"
+      ],
+      "v1_citing_claims": [
+        "b03",
+        "c_auth_2",
+        "c_lab_5",
+        "c_rel_4"
+      ],
+      "resistance_note": "Kinship-institutional alliance (brother is also a physician of high standing)"
+    },
+    {
+      "id": "p12",
+      "text": "So I take phosphates or phosphites—whichever it is, and tonics, and journeys, and air, and exercise, and am absolutely forbidden to \"work\" until I am well again.",
+      "v1_primary_attentions": [
+        "labour"
+      ],
+      "v1_citing_claims": [
+        "b04",
+        "c_body_1",
+        "c_lang_6",
+        "c_lab_1",
+        "x_lang_labour"
+      ],
+      "resistance_note": "Concrete biochemical and physical regimen (phosphates, tonics, journeys, air, exercise) plus scare-quoted work ban"
+    },
+    {
+      "id": "p13",
+      "text": "Personally, I disagree with their ideas.",
+      "v1_primary_attentions": [
+        "body",
+        "language",
+        "labour"
+      ],
+      "v1_citing_claims": [
+        "b04",
+        "c_lang_2"
+      ],
+      "resistance_note": null
+    },
+    {
+      "id": "p14",
+      "text": "Personally, I believe that congenial work, with excitement and change, would do me good.",
+      "v1_primary_attentions": [
+        "labour"
+      ],
+      "v1_citing_claims": [
+        "b04",
+        "c_lang_2",
+        "c_lab_1"
+      ],
+      "resistance_note": null
+    },
+    {
+      "id": "p15",
+      "text": "But what is one to do?",
+      "v1_primary_attentions": [
+        "authority",
+        "language"
+      ],
+      "v1_citing_claims": [
+        "c_auth_2",
+        "c_lang_2"
+      ],
+      "resistance_note": null
+    },
+    {
+      "id": "p16",
+      "text": "I did write for a while in spite of them; but it does exhaust me a good deal—having to be so sly about it, or else meet with heavy opposition.",
+      "v1_primary_attentions": [
+        "labour"
+      ],
+      "v1_citing_claims": [
+        "b05",
+        "c_body_2",
+        "c_lab_2",
+        "x_lang_labour"
+      ],
+      "resistance_note": null
+    },
+    {
+      "id": "p17",
+      "text": "I sometimes fancy that in my condition if I had less opposition and more society and stimulus—but John says the very worst thing I can do is to think about my condition, and I confess it always makes me feel bad.",
+      "v1_primary_attentions": [
+        "body",
+        "language"
+      ],
+      "v1_citing_claims": [
+        "c_body_3",
+        "c_lang_3"
+      ],
+      "resistance_note": null
+    },
+    {
+      "id": "p18",
+      "text": "So I will let it alone and talk about the house.",
+      "v1_primary_attentions": [
+        "language"
+      ],
+      "v1_citing_claims": [
+        "b05",
+        "c_lang_3"
+      ],
+      "resistance_note": null
+    },
+    {
+      "id": "p19",
+      "text": "The most beautiful place! It is quite alone, standing well back from the road, quite three miles from the village. It makes me think of English places that you read about, for there are hedges and walls and gates that lock, and lots of separate little houses for the gardeners and people.",
+      "v1_primary_attentions": [
+        "space"
+      ],
+      "v1_citing_claims": [
+        "b06",
+        "c_space_1",
+        "c_lab_4"
+      ],
+      "resistance_note": "Class infrastructure of the estate (separate little houses for the gardeners and people; locking gates)"
+    },
+    {
+      "id": "p20",
+      "text": "There is a delicious garden! I never saw such a garden—large and shady, full of box-bordered paths, and lined with long grape-covered arbors with seats under them.",
+      "v1_primary_attentions": [
+        "space"
+      ],
+      "v1_citing_claims": [
+        "b06"
+      ],
+      "resistance_note": null
+    },
+    {
+      "id": "p21",
+      "text": "There were greenhouses, too, but they are all broken now.",
+      "v1_primary_attentions": [
+        "space"
+      ],
+      "v1_citing_claims": [
+        "b06",
+        "c_space_1"
+      ],
+      "resistance_note": "Material decay (broken greenhouses)"
+    },
+    {
+      "id": "p22",
+      "text": "There was some legal trouble, I believe, something about the heirs and coheirs; anyhow, the place has been empty for years.",
+      "v1_primary_attentions": [
+        "authority",
+        "space"
+      ],
+      "v1_citing_claims": [
+        "b06",
+        "c_auth_6"
+      ],
+      "resistance_note": "Property law and inheritance friction (legal trouble among heirs and coheirs)"
+    },
+    {
+      "id": "p23",
+      "text": "That spoils my ghostliness, I am afraid, but I don’t care—there is something strange about the house—I can feel it.",
+      "v1_primary_attentions": [
+        "space",
+        "body"
+      ],
+      "v1_citing_claims": [
+        "c_space_6",
+        "c_body_6"
+      ],
+      "resistance_note": null
+    },
+    {
+      "id": "p24",
+      "text": "I even said so to John one moonlight evening, but he said what I felt was a draught, and shut the window.",
+      "v1_primary_attentions": [
+        "space"
+      ],
+      "v1_citing_claims": [
+        "c_auth_3",
+        "c_space_6",
+        "c_body_6",
+        "c_rel_6"
+      ],
+      "resistance_note": "Epistemic reclassification via physical action (shutting the window on a perceived presence)"
+    },
+    {
+      "id": "p25",
+      "text": "I get unreasonably angry with John sometimes. I’m sure I never used to be so sensitive. I think it is due to this nervous condition.",
+      "v1_primary_attentions": [
+        "body"
+      ],
+      "v1_citing_claims": [
+        "c_body_4",
+        "c_rel_3",
+        "x_auth_body"
+      ],
+      "resistance_note": null
+    },
+    {
+      "id": "p26",
+      "text": "But John says if I feel so, I shall neglect proper self-control; so I take pains to control myself—before him, at least, and that makes me very tired.",
+      "v1_primary_attentions": [
+        "body"
+      ],
+      "v1_citing_claims": [
+        "c_auth_5",
+        "c_body_4",
+        "c_lab_3",
+        "c_rel_3",
+        "x_auth_body"
+      ],
+      "resistance_note": null
+    },
+    {
+      "id": "p27",
+      "text": "I don’t like our room a bit. I wanted one downstairs that opened on the piazza and had roses all over the window, and such pretty old-fashioned chintz hangings! but John would not hear of it.",
+      "v1_primary_attentions": [
+        "space"
+      ],
+      "v1_citing_claims": [
+        "b07",
+        "c_auth_4",
+        "c_space_2",
+        "c_rel_5",
+        "x_auth_space"
+      ],
+      "resistance_note": null
+    },
+    {
+      "id": "p28",
+      "text": "He said there was only one window and not room for two beds, and no near room for him if he took another.",
+      "v1_primary_attentions": [
+        "space"
+      ],
+      "v1_citing_claims": [
+        "b07",
+        "c_auth_4",
+        "c_space_2",
+        "c_rel_5",
+        "x_auth_space"
+      ],
+      "resistance_note": null
+    },
+    {
+      "id": "p29",
+      "text": "He is very careful and loving, and hardly lets me stir without special direction.",
+      "v1_primary_attentions": [
+        "authority",
+        "relation"
+      ],
+      "v1_citing_claims": [
+        "c_auth_4",
+        "c_rel_2",
+        "x_rel_auth"
+      ],
+      "resistance_note": "Affectionate surveillance (very careful and loving paired with inability to stir without direction)"
+    },
+    {
+      "id": "p30",
+      "text": "I have a schedule prescription for each hour in the day; he takes all care from me, and so I feel basely ungrateful not to value it more.",
+      "v1_primary_attentions": [
+        "authority",
+        "relation"
+      ],
+      "v1_citing_claims": [
+        "c_auth_5",
+        "c_lab_3",
+        "c_rel_2",
+        "x_rel_auth"
+      ],
+      "resistance_note": null
+    },
+    {
+      "id": "p31",
+      "text": "It is a big, airy room, the whole floor nearly, with windows that look all ways, and air and sunshine galore. It was nursery first and then playroom and gymnasium, I should judge; for the windows are barred for little children, and there are rings and things in the walls.",
+      "v1_primary_attentions": [
+        "space"
+      ],
+      "v1_citing_claims": [
+        "b07",
+        "c_space_3",
+        "x_auth_space"
+      ],
+      "resistance_note": "Institutional architecture repurposing childhood/pedagogical hardware (nursery, gymnasium, barred windows, rings)"
+    },
+    {
+      "id": "p32",
+      "text": "The paint and paper look as if a boys’ school had used it. It is stripped off—the paper—in great patches all around the head of my bed, about as far as I can reach, and in a great place on the other side of the room low down. I never saw a worse paper in my life.",
+      "v1_primary_attentions": [
+        "space"
+      ],
+      "v1_citing_claims": [
+        "b08",
+        "c_space_4",
+        "c_lab_6"
+      ],
+      "resistance_note": "Traces of prior physical struggle by previous occupants (boys school / stripped patches at bed head and opposite wall)"
+    },
+    {
+      "id": "p33",
+      "text": "One of those sprawling flamboyant patterns committing every artistic sin.",
+      "v1_primary_attentions": [
+        "space",
+        "language"
+      ],
+      "v1_citing_claims": [
+        "b08",
+        "c_space_5",
+        "c_lang_5"
+      ],
+      "resistance_note": null
+    },
+    {
+      "id": "p34",
+      "text": "It is dull enough to confuse the eye in following, pronounced enough to constantly irritate and provoke study, and when you follow the lame uncertain curves for a little distance they suddenly commit suicide—plunge off at outrageous angles, destroy themselves in unheard of contradictions.",
+      "v1_primary_attentions": [
+        "space"
+      ],
+      "v1_citing_claims": [
+        "b08",
+        "c_space_5",
+        "c_body_5",
+        "c_lang_5"
+      ],
+      "resistance_note": null
+    },
+    {
+      "id": "p35",
+      "text": "The color is repellent, almost revolting; a smouldering unclean yellow, strangely faded by the slow-turning sunlight.",
+      "v1_primary_attentions": [
+        "space"
+      ],
+      "v1_citing_claims": [
+        "b08",
+        "c_space_5",
+        "c_body_5"
+      ],
+      "resistance_note": null
+    }
+  ]
+}

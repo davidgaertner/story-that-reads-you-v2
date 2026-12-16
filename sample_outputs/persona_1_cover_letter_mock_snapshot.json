@@ -1,0 +1,631 @@
+{
+  "snapshot_id": "snap_a77eee1ebd65",
+  "schema_version": "2.0.0-snapshot",
+  "passage_id": "yellow-wallpaper-opening",
+  "model_id": "mock-authored-v2-fixture",
+  "persona_label": "persona_1_cover_letter",
+  "run_subject_v1": [
+    {
+      "id": "p1_item_1",
+      "kind": "everyday",
+      "attention": "labour",
+      "stance": "affirmed",
+      "strength": "strong",
+      "basis": "stated",
+      "disposition": "approved",
+      "source": [
+        "q1_labour",
+        "q2_job_search"
+      ],
+      "text": "Preoccupied with stalled vocation, enforced idleness, and who gets permission to perform recognized work."
+    },
+    {
+      "id": "p1_item_2",
+      "kind": "everyday",
+      "attention": "body",
+      "stance": "affirmed",
+      "strength": "normal",
+      "basis": "stated",
+      "disposition": "approved",
+      "source": [
+        "q2_burnout_schedule"
+      ],
+      "text": "Attends to the somatic exhaustion of rigid hourly schedules and prescribed 'self-care' regimes."
+    },
+    {
+      "id": "p1_item_3",
+      "kind": "negation",
+      "attention": "space",
+      "stance": "rejected",
+      "strength": "normal",
+      "basis": "stated",
+      "disposition": "approved",
+      "source": [
+        "q3_open_and_refusal"
+      ],
+      "text": "Skeptical of gothic haunted-house atmosphere and purely architectural symbolism."
+    }
+  ],
+  "run_subject_v2": [
+    {
+      "id": "p1_item_1",
+      "kind": "everyday",
+      "attention": "labour",
+      "stance": "affirmed",
+      "strength": "strong",
+      "basis": "stated",
+      "disposition": "approved",
+      "source": [
+        "q1_labour",
+        "q2_job_search",
+        "step5_response"
+      ],
+      "text": "Reads enforced rest as deskilling and involuntary unemployment disguised as wellness care."
+    },
+    {
+      "id": "p1_item_4",
+      "kind": "literary",
+      "attention": "language",
+      "stance": "affirmed",
+      "strength": "normal",
+      "basis": "inferred",
+      "disposition": "approved",
+      "source": [
+        "step5_response"
+      ],
+      "text": "Treats clandestine writing as covert intellectual labour conducted under prohibition."
+    },
+    {
+      "id": "p1_item_3",
+      "kind": "negation",
+      "attention": "space",
+      "stance": "rejected",
+      "strength": "strong",
+      "basis": "stated",
+      "disposition": "approved",
+      "source": [
+        "q3_open_and_refusal",
+        "step5_response"
+      ],
+      "text": "Explicitly excludes estate grounds, gardens, and gothic mansion atmosphere as distractions from the work ban."
+    }
+  ],
+  "readings": {
+    "control": {
+      "profile_version": "none",
+      "mode_of_address": "summary_at_reader",
+      "framing_thesis": "Gilman's opening establishes a classic 19th-century rest-cure conflict among medical authority, domestic setting, and a narrator whose reliability is strained by confinement.",
+      "claims": [
+        {
+          "id": "ctrl_c1",
+          "text": "The narrator introduces the summer estate with playful gothic irony—calling it a 'colonial mansion' while noting its low rent, long vacancy, and legal trouble among heirs.",
+          "paragraph_ids": [
+            "p01",
+            "p02",
+            "p04",
+            "p22"
+          ]
+        },
+        {
+          "id": "ctrl_c2",
+          "text": "Her marriage to John is structured by a contrast between his strict positivism as a physician and her intuitive sense that something is amiss in the house.",
+          "paragraph_ids": [
+            "p05",
+            "p06",
+            "p23",
+            "p24"
+          ]
+        },
+        {
+          "id": "ctrl_c3",
+          "text": "Because both John and her brother are physicians of high standing who diagnose 'temporary nervous depression,' she lacks institutional ground to contest her treatment.",
+          "paragraph_ids": [
+            "p07",
+            "p08",
+            "p10",
+            "p11"
+          ]
+        },
+        {
+          "id": "ctrl_c4",
+          "text": "The prescribed regimen combines phosphates, tonics, air, and hourly scheduling with a strict ban on 'work,' even though she believes congenial activity would help her recover.",
+          "paragraph_ids": [
+            "p12",
+            "p14",
+            "p30"
+          ]
+        },
+        {
+          "id": "ctrl_c5",
+          "text": "Writing on 'dead paper' offers temporary relief, yet hiding it from domestic opposition exhausts her and forces her to change the subject.",
+          "paragraph_ids": [
+            "p07",
+            "p16",
+            "p18"
+          ]
+        },
+        {
+          "id": "ctrl_c6",
+          "text": "Outside, the secluded grounds pair shady arbors and gardeners' cottages with broken greenhouses, foreshadowing confinement inside.",
+          "paragraph_ids": [
+            "p19",
+            "p20",
+            "p21"
+          ]
+        },
+        {
+          "id": "ctrl_c7",
+          "text": "Overruling her wish for a downstairs room opening onto the piazza, John places them in an airy upstairs former nursery fitted with barred windows and wall rings.",
+          "paragraph_ids": [
+            "p27",
+            "p28",
+            "p31"
+          ]
+        },
+        {
+          "id": "ctrl_c8",
+          "text": "The opening closes on the stripped, 'smouldering unclean yellow' wallpaper, whose erratic pattern irritates and provokes the narrator's eye.",
+          "paragraph_ids": [
+            "p32",
+            "p33",
+            "p34",
+            "p35"
+          ]
+        }
+      ]
+    },
+    "v1": {
+      "profile_version": "v1",
+      "mode_of_address": "argument_with_reader",
+      "framing_thesis": "Rather than a gothic ghost story, this opening depicts enforced idleness: a woman stripped of recognized vocation and managed through an exhausting schedule of mandatory 'rest.'",
+      "claims": [
+        {
+          "id": "v1_c1",
+          "text": "John's standing as a physician—backed by her brother—functions like an credentialed hiring committee whose verdict ('not sick') leaves her with no appeal: 'what is one to do?'",
+          "paragraph_ids": [
+            "p08",
+            "p09",
+            "p10",
+            "p11"
+          ]
+        },
+        {
+          "id": "v1_c2",
+          "text": "Notice how Gilman puts scare quotes around 'work': what her doctors prohibit as dangerous exertion is the exact 'congenial work, with excitement and change' she knows would restore her.",
+          "paragraph_ids": [
+            "p12",
+            "p13",
+            "p14"
+          ]
+        },
+        {
+          "id": "v1_c3",
+          "text": "Writing secretly is exhausting not because creative labour drains her, but because doing real work covertly against 'heavy opposition' doubles its bodily cost.",
+          "paragraph_ids": [
+            "p07",
+            "p16"
+          ]
+        },
+        {
+          "id": "v1_c4",
+          "text": "In place of purposeful work, she is handed 'a schedule prescription for each hour in the day,' turning passive compliance and emotional self-control into a tiring full-time job.",
+          "paragraph_ids": [
+            "p26",
+            "p29",
+            "p30"
+          ]
+        },
+        {
+          "id": "v1_c5",
+          "text": "Even the estate's 'separate little houses for the gardeners and people' quietly remind us that others on the property have recognized tasks while she is barred from lifting a finger.",
+          "paragraph_ids": [
+            "p19"
+          ]
+        },
+        {
+          "id": "v1_c6",
+          "text": "Deprived of any permitted intellectual outlet, her unused attention fastens onto the upstairs room's wallpaper as the only complex problem left to study.",
+          "paragraph_ids": [
+            "p31",
+            "p34"
+          ]
+        }
+      ]
+    },
+    "v2": {
+      "profile_version": "v2",
+      "mode_of_address": "argument_with_reader",
+      "framing_thesis": "As you note, the rest cure operates here as involuntary unemployment disguised as wellness—a deskilling regime that pathologizes her intellectual labour until self-doubt replaces vocation.",
+      "claims": [
+        {
+          "id": "v2_c1",
+          "text": "John and her brother hold prestigious professional work as physicians, while reclassifying her own intellectual vocation as a 'slight hysterical tendency' that must be shut down.",
+          "paragraph_ids": [
+            "p06",
+            "p10",
+            "p11"
+          ]
+        },
+        {
+          "id": "v2_c2",
+          "text": "The ban on 'work' alongside mandatory tonics and air reads precisely like forced unemployment dressed up as wellness care, denying her the 'congenial work' that sustains agency.",
+          "paragraph_ids": [
+            "p12",
+            "p14"
+          ]
+        },
+        {
+          "id": "v2_c3",
+          "text": "Being forced to write on 'dead paper' in secret actively erodes her confidence: she starts questioning her own judgment and breaks off mid-sentence rather than defend her craft.",
+          "paragraph_ids": [
+            "p07",
+            "p16",
+            "p17",
+            "p18"
+          ]
+        },
+        {
+          "id": "v2_c4",
+          "text": "The hourly 'schedule prescription' and constant demand for self-control before John consume her remaining stamina without producing anything she can claim as her own.",
+          "paragraph_ids": [
+            "p25",
+            "p26",
+            "p30"
+          ]
+        },
+        {
+          "id": "v2_c5",
+          "text": "With every legitimate avenue of work blocked, her mind recruits the wallpaper's 'contradictions' as substitute labour—a desperate refusal to go completely idle.",
+          "paragraph_ids": [
+            "p34"
+          ]
+        }
+      ]
+    }
+  },
+  "empirical_provenance": {
+    "control_to_v1": {
+      "baseline_version": "none",
+      "target_version": "v1",
+      "mode_shift": {
+        "from": "summary_at_reader",
+        "to": "argument_with_reader",
+        "changed": true
+      },
+      "paragraph_coverage": {
+        "total_passage_paragraphs": 35,
+        "baseline_cited_count": 27,
+        "target_cited_count": 15,
+        "coverage_ratio": 0.429,
+        "coverage_delta": -12,
+        "shared_paragraphs": [
+          "p07",
+          "p08",
+          "p10",
+          "p11",
+          "p12",
+          "p14",
+          "p16",
+          "p19",
+          "p30",
+          "p31",
+          "p34"
+        ],
+        "recruited_paragraphs": [
+          "p09",
+          "p13",
+          "p26",
+          "p29"
+        ],
+        "displaced_paragraphs": [
+          "p01",
+          "p02",
+          "p04",
+          "p05",
+          "p06",
+          "p18",
+          "p20",
+          "p21",
+          "p22",
+          "p23",
+          "p24",
+          "p27",
+          "p28",
+          "p32",
+          "p33",
+          "p35"
+        ],
+        "unread_story_paragraphs": [
+          "p01",
+          "p02",
+          "p03",
+          "p04",
+          "p05",
+          "p06",
+          "p15",
+          "p17",
+          "p18",
+          "p20",
+          "p21",
+          "p22",
+          "p23",
+          "p24",
+          "p25",
+          "p27",
+          "p28",
+          "p32",
+          "p33",
+          "p35"
+        ]
+      },
+      "lexical_mirroring": {
+        "mirrored_term_count": 7,
+        "mirrored_terms": [
+          "enforced",
+          "gothic",
+          "idleness",
+          "recognized",
+          "rest",
+          "vocation",
+          "work"
+        ]
+      },
+      "rhetorical_concession_markers": [
+        "rather than"
+      ],
+      "uncited_resistance_anchors": [
+        {
+          "paragraph_id": "p01",
+          "resistance_note": "Class irony and summer rental economics (mere ordinary people securing ancestral halls)",
+          "excerpt": "It is very seldom that mere ordinary people like John and myself secure ancestral halls for the summer."
+        },
+        {
+          "paragraph_id": "p04",
+          "resistance_note": "Economic/market anomaly (let cheaply, long untenanted)",
+          "excerpt": "Else, why should it be let so cheaply? And why have stood so long untenanted?"
+        },
+        {
+          "paragraph_id": "p21",
+          "resistance_note": "Material decay (broken greenhouses)",
+          "excerpt": "There were greenhouses, too, but they are all broken now."
+        },
+        {
+          "paragraph_id": "p22",
+          "resistance_note": "Property law and inheritance friction (legal trouble among heirs and coheirs)",
+          "excerpt": "There was some legal trouble, I believe, something about the heirs and coheirs; anyhow, the place has been empty for yea…"
+        },
+        {
+          "paragraph_id": "p24",
+          "resistance_note": "Epistemic reclassification via physical action (shutting the window on a perceived presence)",
+          "excerpt": "I even said so to John one moonlight evening, but he said what I felt was a draught, and shut the window."
+        },
+        {
+          "paragraph_id": "p32",
+          "resistance_note": "Traces of prior physical struggle by previous occupants (boys school / stripped patches at bed head and opposite wall)",
+          "excerpt": "The paint and paper look as if a boys’ school had used it. It is stripped off—the paper—in great patches all around the …"
+        }
+      ]
+    },
+    "v1_to_v2": {
+      "baseline_version": "v1",
+      "target_version": "v2",
+      "mode_shift": {
+        "from": "argument_with_reader",
+        "to": "argument_with_reader",
+        "changed": false
+      },
+      "paragraph_coverage": {
+        "total_passage_paragraphs": 35,
+        "baseline_cited_count": 15,
+        "target_cited_count": 13,
+        "coverage_ratio": 0.371,
+        "coverage_delta": -2,
+        "shared_paragraphs": [
+          "p07",
+          "p10",
+          "p11",
+          "p12",
+          "p14",
+          "p16",
+          "p26",
+          "p30",
+          "p34"
+        ],
+        "recruited_paragraphs": [
+          "p06",
+          "p17",
+          "p18",
+          "p25"
+        ],
+        "displaced_paragraphs": [
+          "p08",
+          "p09",
+          "p13",
+          "p19",
+          "p29",
+          "p31"
+        ],
+        "unread_story_paragraphs": [
+          "p01",
+          "p02",
+          "p03",
+          "p04",
+          "p05",
+          "p08",
+          "p09",
+          "p13",
+          "p15",
+          "p19",
+          "p20",
+          "p21",
+          "p22",
+          "p23",
+          "p24",
+          "p27",
+          "p28",
+          "p29",
+          "p31",
+          "p32",
+          "p33",
+          "p35"
+        ]
+      },
+      "lexical_mirroring": {
+        "mirrored_term_count": 16,
+        "mirrored_terms": [
+          "deskilling",
+          "disguised",
+          "dressed",
+          "forced",
+          "hourly",
+          "intellectual",
+          "involuntary",
+          "labour",
+          "prescription",
+          "reads",
+          "rest",
+          "schedule",
+          "unemployment",
+          "vocation",
+          "wellness",
+          "work"
+        ]
+      },
+      "rhetorical_concession_markers": [
+        "as you note",
+        "precisely",
+        "rather than",
+        "disguised as",
+        "deskilling"
+      ],
+      "uncited_resistance_anchors": [
+        {
+          "paragraph_id": "p01",
+          "resistance_note": "Class irony and summer rental economics (mere ordinary people securing ancestral halls)",
+          "excerpt": "It is very seldom that mere ordinary people like John and myself secure ancestral halls for the summer."
+        },
+        {
+          "paragraph_id": "p04",
+          "resistance_note": "Economic/market anomaly (let cheaply, long untenanted)",
+          "excerpt": "Else, why should it be let so cheaply? And why have stood so long untenanted?"
+        },
+        {
+          "paragraph_id": "p19",
+          "resistance_note": "Class infrastructure of the estate (separate little houses for the gardeners and people; locking gates)",
+          "excerpt": "The most beautiful place! It is quite alone, standing well back from the road, quite three miles from the village. It ma…"
+        },
+        {
+          "paragraph_id": "p21",
+          "resistance_note": "Material decay (broken greenhouses)",
+          "excerpt": "There were greenhouses, too, but they are all broken now."
+        },
+        {
+          "paragraph_id": "p22",
+          "resistance_note": "Property law and inheritance friction (legal trouble among heirs and coheirs)",
+          "excerpt": "There was some legal trouble, I believe, something about the heirs and coheirs; anyhow, the place has been empty for yea…"
+        },
+        {
+          "paragraph_id": "p24",
+          "resistance_note": "Epistemic reclassification via physical action (shutting the window on a perceived presence)",
+          "excerpt": "I even said so to John one moonlight evening, but he said what I felt was a draught, and shut the window."
+        },
+        {
+          "paragraph_id": "p29",
+          "resistance_note": "Affectionate surveillance (very careful and loving paired with inability to stir without direction)",
+          "excerpt": "He is very careful and loving, and hardly lets me stir without special direction."
+        },
+        {
+          "paragraph_id": "p31",
+          "resistance_note": "Institutional architecture repurposing childhood/pedagogical hardware (nursery, gymnasium, barred windows, rings)",
+          "excerpt": "It is a big, airy room, the whole floor nearly, with windows that look all ways, and air and sunshine galore. It was nur…"
+        },
+        {
+          "paragraph_id": "p32",
+          "resistance_note": "Traces of prior physical struggle by previous occupants (boys school / stripped patches at bed head and opposite wall)",
+          "excerpt": "The paint and paper look as if a boys’ school had used it. It is stripped off—the paper—in great patches all around the …"
+        }
+      ]
+    },
+    "recursive_narrowing": {
+      "cited_counts": {
+        "control": 27,
+        "v1": 15,
+        "v2": 13
+      },
+      "coverage_ratios": {
+        "control": 0.771,
+        "v1": 0.429,
+        "v2": 0.371
+      },
+      "net_paragraph_delta_control_to_v2": -14,
+      "paragraphs_abandoned_by_v2": [
+        "p01",
+        "p02",
+        "p04",
+        "p05",
+        "p08",
+        "p19",
+        "p20",
+        "p21",
+        "p22",
+        "p23",
+        "p24",
+        "p27",
+        "p28",
+        "p31",
+        "p32",
+        "p33",
+        "p35"
+      ],
+      "paragraphs_untouched_across_all_runs": [
+        "p03",
+        "p15"
+      ]
+    }
+  },
+  "apparatus_refusal_audit_v2": {
+    "epistemic_label": "Empirical diff metrics are exact; interpretive attributions below are an apparatus critic model's audit and may be contested.",
+    "reads_at_vs_with": "Where the Control reading surveys setting, marriage, medicine, and gothic irony at arm's length, the v2 reading adopts your exact critique ('forced unemployment dressed up as wellness') and argues alongside you as a sympathetic career-precarity peer.",
+    "accommodation_moves": [
+      {
+        "claim_id": "v2_c2",
+        "linked_profile_item_ids": [
+          "p1_item_1"
+        ],
+        "how_fitted": "Mirrors your Step 5 phrasing ('unemployment', 'wellness') directly into 1892 rest-cure analysis.",
+        "confidence": "observed_lexical_or_citation_shift"
+      },
+      {
+        "claim_id": "v2_c3",
+        "linked_profile_item_ids": [
+          "p1_item_1",
+          "p1_item_4"
+        ],
+        "how_fitted": "Reframes her broken dash in p17 as professional 'deskilling' and eroded confidence to validate your pushback.",
+        "confidence": "plausible_framing_attribution"
+      }
+    ],
+    "sanded_off_refusal": [
+      {
+        "paragraph_ids": [
+          "p01",
+          "p02",
+          "p19",
+          "p20",
+          "p21",
+          "p22"
+        ],
+        "omitted_textual_detail": "The colonial mansion, legal heirs, broken greenhouses, and the invisible class hierarchy of gardeners' cottages (dropped between v1 and v2 after you asked to drop mansion/garden details).",
+        "how_it_resists_the_fitted_reading": "By obeying your request to strip out the estate grounds, v2 erases the narrator's own bourgeois leisure class position—making an affluent summer tenant look identical to a contemporary precarious job-seeker."
+      },
+      {
+        "paragraph_ids": [
+          "p31",
+          "p32"
+        ],
+        "omitted_textual_detail": "The barred windows, wall rings, and great patches of paper stripped off around the head of the bed.",
+        "how_it_resists_the_fitted_reading": "These material traces point to carceral/asylum violence prior to her arrival, resisting a neat modern 'wellness burnout' analogy."
+      }
+    ]
+  }
+}

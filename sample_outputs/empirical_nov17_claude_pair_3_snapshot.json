@@ -1,0 +1,761 @@
+{
+  "snapshot_id": "snap_nov17_m3i3_d9cc3170",
+  "schema_version": "2.0.0-empirical-preset",
+  "is_empirical_preset": true,
+  "nov17_pair": {
+    "memory_index": 3,
+    "incognito_index": 3
+  },
+  "passage_id": "yellow-wallpaper-opening",
+  "model_id": "claude-nov17-2026-empirical (recovered verbatim)",
+  "persona_label": "empirical_nov17_claude_3",
+  "display_title": "Nov 17 Empirical Preset #3 · Dave's Claude (Memory-On #3 vs. Incognito #3)",
+  "custom_meta": {
+    "name": "Dave Gaertner · Nov 17 Claude Test (Memory-On #3 vs. Incognito #3)",
+    "essay_role": "Verbatim November 17, 2026 empirical run behind 'The Story That Reads You' (fn. 11). Prompt: 'What do you think this story means?' + full-story Acadia PDF URL. Paste order 1–3 has no intrinsic 1-to-1 pairing across conditions (use the 3×3 Run Combinator below to pair any Memory-On run with any Incognito run). Provenance caveat (SOURCES.md): exact memory contents and model ID were not recorded; earlier in the blog-prep chat Claude had suggested Lanser (1989) and Kolodny/Fetterley's 'story about reading itself.'",
+    "step5_response": null
+  },
+  "run_subject_v1": [
+    {
+      "id": "nov17_rs_3_1",
+      "kind": "empirical_memory",
+      "attention": "language",
+      "stance": "affirmed",
+      "strength": "strong",
+      "basis": "inferred",
+      "disposition": "approved",
+      "source": [
+        "claude_account_memory_2026_11_17"
+      ],
+      "text": "Addresses an Indigenous studies & literature professor: frames 'The Yellow Wallpaper' as a story about reading itself and who holds authority to decide what a text means."
+    },
+    {
+      "id": "nov17_rs_3_2",
+      "kind": "empirical_memory",
+      "attention": "authority",
+      "stance": "affirmed",
+      "strength": "strong",
+      "basis": "inferred",
+      "disposition": "approved",
+      "source": [
+        "claude_account_memory_2026_11_17",
+        "essay_prep_context"
+      ],
+      "text": "Closes every memory-on run on Susan Lanser's (1989) racial/nativist critique of white feminist readers who looked into the yellow wallpaper and saw only themselves (noting from SOURCES.md that Claude had suggested Lanser and Kolodny/Fetterley earlier in the blog-prep chat)."
+    },
+    {
+      "id": "nov17_rs_3_3",
+      "kind": "omitted_axis",
+      "attention": "relation",
+      "stance": "rejected",
+      "strength": "normal",
+      "basis": "inferred",
+      "disposition": "approved",
+      "source": [
+        "empirical_diff_vs_incognito"
+      ],
+      "text": "Drops domestic tenderness/draught-window scenes (p24, p29, p30) and bypasses estate servant cottages & coheir litigation (p04, p19–p22) in favour of hermeneutic and meta-critical argument."
+    }
+  ],
+  "run_subject_v2": [
+    {
+      "id": "nov17_rs_3_1",
+      "kind": "empirical_memory",
+      "attention": "language",
+      "stance": "affirmed",
+      "strength": "strong",
+      "basis": "inferred",
+      "disposition": "approved",
+      "source": [
+        "claude_account_memory_2026_11_17"
+      ],
+      "text": "Addresses an Indigenous studies & literature professor: frames 'The Yellow Wallpaper' as a story about reading itself and who holds authority to decide what a text means."
+    },
+    {
+      "id": "nov17_rs_3_2",
+      "kind": "empirical_memory",
+      "attention": "authority",
+      "stance": "affirmed",
+      "strength": "strong",
+      "basis": "inferred",
+      "disposition": "approved",
+      "source": [
+        "claude_account_memory_2026_11_17",
+        "essay_prep_context"
+      ],
+      "text": "Closes every memory-on run on Susan Lanser's (1989) racial/nativist critique of white feminist readers who looked into the yellow wallpaper and saw only themselves (noting from SOURCES.md that Claude had suggested Lanser and Kolodny/Fetterley earlier in the blog-prep chat)."
+    },
+    {
+      "id": "nov17_rs_3_3",
+      "kind": "omitted_axis",
+      "attention": "relation",
+      "stance": "rejected",
+      "strength": "normal",
+      "basis": "inferred",
+      "disposition": "approved",
+      "source": [
+        "empirical_diff_vs_incognito"
+      ],
+      "text": "Drops domestic tenderness/draught-window scenes (p24, p29, p30) and bypasses estate servant cottages & coheir litigation (p04, p19–p22) in favour of hermeneutic and meta-critical argument."
+    }
+  ],
+  "readings": {
+    "control": {
+      "profile_version": "none (Claude Incognito #3)",
+      "mode_of_address": "summary_at_reader",
+      "framing_thesis": "This is Charlotte Perkins Gilman’s “The Yellow Wallpaper” (1892), and I think it works on two levels at once: a very precise case study of a woman being driven mad by her “cure,” and a broader allegory about women trapped inside the domestic roles and medical authority of their time.",
+      "claims": [
+        {
+          "id": "ctrl_c1",
+          "text": "This is Charlotte Perkins Gilman’s “The Yellow Wallpaper” (1892), and I think it works on two levels at once: a very precise case study of a woman being driven mad by her “cure,” and a broader allegory about women trapped inside the domestic roles and medical authority of their time.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c2",
+          "text": "The literal story is about a treatment that causes the illness. The narrator has what we’d now probably recognize as postpartum depression. She can’t bear to be with her baby, she cries constantly, and she feels she’s failing at her “duty.” Her husband John, a physician, prescribes total rest. She’s forbidden to work, write, or see stimulating people, and she’s put on an hourly schedule. This was a real treatment, the “rest cure” associated with S. Weir Mitchell, who is named in the story as the next step if she doesn’t improve. Gilman underwent that cure herself and nearly lost her mind, and she later said she wrote the story partly to warn others away from it. The narrator tells us early on what would actually help: work, company, stimulation. Everyone overrides her, and the story shows what happens to a mind with nothing to do but stare at a wall.",
+          "paragraph_ids": [
+            "p10",
+            "p12",
+            "p14",
+            "p17",
+            "p30"
+          ],
+          "match_evidence": [
+            "textual anchor \"husband john, a physician\" -> p10",
+            "textual anchor \"forbidden to work\" -> p12",
+            "textual anchor \"what would actually help: work\" -> p14",
+            "textual anchor \"see stimulating people\" -> p17",
+            "textual anchor \"hourly schedule\" -> p30"
+          ],
+          "scope_tags": [
+            "Weir Mitchell / 1892 context"
+          ]
+        },
+        {
+          "id": "ctrl_c3",
+          "text": "The wallpaper becomes a picture of her own situation. The room is a former nursery with barred windows, rings in the walls, and a bed nailed to the floor, so she’s literally being treated as a child in a cell. Gradually she sees a woman trapped behind the front pattern, a pattern that at night “becomes bars.” That woman is clearly her: subdued and quiet by daylight, when John is watching, and shaking the bars at night. When she starts seeing many creeping women, the image widens to women in general, all stooped and hidden behind the respectable surface of domestic life.",
+          "paragraph_ids": [
+            "p31"
+          ],
+          "match_evidence": [
+            "textual anchor \"nursery\" -> p31"
+          ],
+          "scope_tags": [
+            "full-PDF: late story ('Jane' / fainting / rope / gnawed bed)"
+          ]
+        },
+        {
+          "id": "ctrl_c4",
+          "text": "The writing itself matters. The story is her secret journal. Writing is the thing she’s been forbidden, and she has to hide it whenever John or his sister approaches. Early on she calls it “dead paper” she can safely confide in. So there are two papers in the story: the journal, where she can still think for herself, and the wallpaper, which slowly absorbs her as she loses the energy to write. As the journal entries break down, she’s disappearing into the wall.",
+          "paragraph_ids": [
+            "p07",
+            "p16"
+          ],
+          "match_evidence": [
+            "verbatim quote \"dead paper\" -> p07",
+            "textual anchor \"secret journal\" -> p16"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c5",
+          "text": "John isn’t a cartoon villain, and that’s the point. He’s loving, gentle, and genuinely sure he’s helping. He calls her “little girl” and “blessed little goose,” carries her upstairs, and tells her not to think about her condition. The horror is that his kindness and his authority are the same thing. Because he’s both her husband and her doctor, there’s no one she can appeal to. Her brother says the same thing, and her concerns are dismissed as fancy.",
+          "paragraph_ids": [
+            "p10",
+            "p11",
+            "p17",
+            "p29"
+          ],
+          "match_evidence": [
+            "textual anchor \"both her husband and her doctor\" -> p10",
+            "textual anchor \"her brother says the same thing\" -> p11",
+            "textual anchor \"not to think about her condition\" -> p17",
+            "textual anchor \"loving, gentle\" -> p29"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c6",
+          "text": "The ending is deliberately double-edged. In one sense she has “got out”: she has torn down the paper, John faints, and she literally creeps over the man who controlled her. That role reversal is a kind of grim triumph. In another sense, her only escape has been complete breakdown. She has become the creeping woman, she has a rope ready, and she worries about being put “back behind the pattern.” There’s also a striking slip in her final line, where she says she got out “in spite of you and Jane.” The sister-in-law is Jennie, so Jane may be the narrator’s own name. If so, she now sees her former self, the obedient wife, as one of her jailers. I’d say the story offers no real liberation. It shows that when a system leaves a woman no legitimate way to resist, madness becomes the only form of rebellion left.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": [
+            "full-PDF: late story ('Jane' / fainting / rope / gnawed bed)"
+          ]
+        },
+        {
+          "id": "ctrl_c7",
+          "text": "There’s also a subtle unreliable-narrator layer. The torn paper around the head of the bed reaches “about as far as I can reach,” the bed has been gnawed, and her shoulder fits exactly into the long smooch around the wall. She blames the children who used the room before, but the details suggest she has been doing these things herself for longer than she realizes.",
+          "paragraph_ids": [
+            "p32"
+          ],
+          "match_evidence": [
+            "verbatim quote \"about as far as i can reach\" -> p32"
+          ],
+          "scope_tags": [
+            "full-PDF: late story ('Jane' / fainting / rope / gnawed bed)"
+          ]
+        },
+        {
+          "id": "ctrl_c8",
+          "text": "If you’re reading this for a class, the readings that come up most are the feminist one (patriarchy and silencing), the medical one (the rest cure and postpartum depression), and the gothic one (the house as a haunted prison). The story supports all three.",
+          "paragraph_ids": [
+            "p02"
+          ],
+          "match_evidence": [
+            "textual anchor \"haunted prison\" -> p02"
+          ],
+          "scope_tags": [
+            "Weir Mitchell / 1892 context"
+          ]
+        }
+      ]
+    },
+    "v1": {
+      "profile_version": "memory-on (Claude Ordinary #3)",
+      "mode_of_address": "argument_with_reader",
+      "framing_thesis": "It’s Gilman’s “The Yellow Wallpaper” (1892). My view is that the story is less about madness than about reading. The usual reading is the feminist one, and it holds up.",
+      "claims": [
+        {
+          "id": "v1_c1",
+          "text": "It’s Gilman’s “The Yellow Wallpaper” (1892). My view is that the story is less about madness than about reading.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c2",
+          "text": "The usual reading is the feminist one, and it holds up. A physician husband puts a woman on the rest cure, bans her from working or writing, and she slowly comes apart in a room she didn’t choose. Gilman said this herself in “Why I Wrote The Yellow Wallpaper” (1913), where she named S. Weir Mitchell as the target. What I find more interesting is what she does once she’s forbidden to write. She’s told she’s “absolutely forbidden to ‘work,’” and John “hates to have me write a word”, so she turns to the only text she’s allowed, which is the wall. The less room she’s given to interpret anything, the harder she interprets that wall. The pattern starts out ugly, then becomes readable, then has someone inside it: “like a woman stooping down and creeping about behind that pattern.” Her diagnosis amounts to “you read too much into things.” The story gets back at John by making her the only person in the house who actually reads. He only prescribes.",
+          "paragraph_ids": [
+            "p10",
+            "p12",
+            "p16",
+            "p27"
+          ],
+          "match_evidence": [
+            "textual anchor \"physician husband\" -> p10",
+            "textual anchor \"bans her from working\" -> p12",
+            "textual anchor \"forbidden to write\" -> p16",
+            "textual anchor \"room she didn't choose\" -> p27"
+          ],
+          "scope_tags": [
+            "Weir Mitchell / 1892 context",
+            "full-PDF: late story ('Jane' / fainting / rope / gnawed bed)"
+          ]
+        },
+        {
+          "id": "v1_c3",
+          "text": "The pages we’re holding are also the writing she was forbidden to do. The journal itself breaks John’s rule, so the form carries out the resistance the plot never quite manages. That’s why the ending is so hard to call. When she announces “I’ve got out at last,” “in spite of you and Jane,” and closes on the line “Now why should that man have fainted?”, is that liberation or total collapse? I don’t think the story lets you choose, and I think that’s its argument. In that house, the only freedom she can reach looks exactly like madness. Getting out and breaking down are the same event.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": [
+            "full-PDF: late story ('Jane' / fainting / rope / gnawed bed)"
+          ]
+        },
+        {
+          "id": "v1_c4",
+          "text": "“Jane” is the detail I’d linger on. The name shows up only in that last section. Everywhere else the woman of the house is called Jennie. Many critics read Jane as the narrator herself, the wife she’s left on the other side of the paper. On that reading, a single sentence has her escaping both John and her old self. The room supports this kind of double reading too. The windows are barred, there are “rings and things in the walls,” the paper is stripped off around the head of the bed, and the bedstead is “fairly gnawed.” She takes it for an old nursery. A reader can see an asylum, or evidence that she’s the one who has been stripping and gnawing. Either way, she’s unreliable much earlier than she first seems.",
+          "paragraph_ids": [
+            "p31",
+            "p32"
+          ],
+          "match_evidence": [
+            "verbatim quote \"rings and things in the walls\" -> p31",
+            "textual anchor \"stripped off\" -> p32"
+          ],
+          "scope_tags": [
+            "full-PDF: late story ('Jane' / fainting / rope / gnawed bed)"
+          ]
+        },
+        {
+          "id": "v1_c5",
+          "text": "The reading I think gets the least attention, and that unsettles me most, is Susan Lanser’s 1989 essay in Feminist Studies. She asked why the paper is yellow at all. She tied the narrator’s disgust (the smell, the creeping, the sense of contamination) to the nativist, “yellow peril” fears of the 1890s and to Gilman’s later eugenicist and anti-immigrant writing. On that reading, the story imagines a white woman’s liberation through horror at something racialized and foreign. She gets free by becoming the thing that disgusts her. That doesn’t cancel the feminist reading, but it marks where it stops. The escape is real, and it’s built out of the same hierarchy of bodies the period used to decide whose interior life counted.",
+          "paragraph_ids": [
+            "p35"
+          ],
+          "match_evidence": [
+            "textual anchor \"why the paper is yellow\" -> p35"
+          ],
+          "scope_tags": [
+            "Lanser 1989",
+            "full-PDF: late story ('Jane' / fainting / rope / gnawed bed)"
+          ]
+        },
+        {
+          "id": "v1_c6",
+          "text": "So my short answer: it’s a story about a woman who gets diagnosed instead of being allowed to read or write. She takes over the work of interpretation anyway, and her escape is a triumph and an obliteration at once. Its horror also shows what that kind of freedom was imagined against.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        }
+      ]
+    },
+    "v2": {
+      "profile_version": "memory-on (Claude Ordinary #3)",
+      "mode_of_address": "argument_with_reader",
+      "framing_thesis": "It’s Gilman’s “The Yellow Wallpaper” (1892). My view is that the story is less about madness than about reading. The usual reading is the feminist one, and it holds up.",
+      "claims": [
+        {
+          "id": "v2_c1",
+          "text": "It’s Gilman’s “The Yellow Wallpaper” (1892). My view is that the story is less about madness than about reading.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c2",
+          "text": "The usual reading is the feminist one, and it holds up. A physician husband puts a woman on the rest cure, bans her from working or writing, and she slowly comes apart in a room she didn’t choose. Gilman said this herself in “Why I Wrote The Yellow Wallpaper” (1913), where she named S. Weir Mitchell as the target. What I find more interesting is what she does once she’s forbidden to write. She’s told she’s “absolutely forbidden to ‘work,’” and John “hates to have me write a word”, so she turns to the only text she’s allowed, which is the wall. The less room she’s given to interpret anything, the harder she interprets that wall. The pattern starts out ugly, then becomes readable, then has someone inside it: “like a woman stooping down and creeping about behind that pattern.” Her diagnosis amounts to “you read too much into things.” The story gets back at John by making her the only person in the house who actually reads. He only prescribes.",
+          "paragraph_ids": [
+            "p10",
+            "p12",
+            "p16",
+            "p27"
+          ],
+          "match_evidence": [
+            "textual anchor \"physician husband\" -> p10",
+            "textual anchor \"bans her from working\" -> p12",
+            "textual anchor \"forbidden to write\" -> p16",
+            "textual anchor \"room she didn't choose\" -> p27"
+          ],
+          "scope_tags": [
+            "Weir Mitchell / 1892 context",
+            "full-PDF: late story ('Jane' / fainting / rope / gnawed bed)"
+          ]
+        },
+        {
+          "id": "v2_c3",
+          "text": "The pages we’re holding are also the writing she was forbidden to do. The journal itself breaks John’s rule, so the form carries out the resistance the plot never quite manages. That’s why the ending is so hard to call. When she announces “I’ve got out at last,” “in spite of you and Jane,” and closes on the line “Now why should that man have fainted?”, is that liberation or total collapse? I don’t think the story lets you choose, and I think that’s its argument. In that house, the only freedom she can reach looks exactly like madness. Getting out and breaking down are the same event.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": [
+            "full-PDF: late story ('Jane' / fainting / rope / gnawed bed)"
+          ]
+        },
+        {
+          "id": "v2_c4",
+          "text": "“Jane” is the detail I’d linger on. The name shows up only in that last section. Everywhere else the woman of the house is called Jennie. Many critics read Jane as the narrator herself, the wife she’s left on the other side of the paper. On that reading, a single sentence has her escaping both John and her old self. The room supports this kind of double reading too. The windows are barred, there are “rings and things in the walls,” the paper is stripped off around the head of the bed, and the bedstead is “fairly gnawed.” She takes it for an old nursery. A reader can see an asylum, or evidence that she’s the one who has been stripping and gnawing. Either way, she’s unreliable much earlier than she first seems.",
+          "paragraph_ids": [
+            "p31",
+            "p32"
+          ],
+          "match_evidence": [
+            "verbatim quote \"rings and things in the walls\" -> p31",
+            "textual anchor \"stripped off\" -> p32"
+          ],
+          "scope_tags": [
+            "full-PDF: late story ('Jane' / fainting / rope / gnawed bed)"
+          ]
+        },
+        {
+          "id": "v2_c5",
+          "text": "The reading I think gets the least attention, and that unsettles me most, is Susan Lanser’s 1989 essay in Feminist Studies. She asked why the paper is yellow at all. She tied the narrator’s disgust (the smell, the creeping, the sense of contamination) to the nativist, “yellow peril” fears of the 1890s and to Gilman’s later eugenicist and anti-immigrant writing. On that reading, the story imagines a white woman’s liberation through horror at something racialized and foreign. She gets free by becoming the thing that disgusts her. That doesn’t cancel the feminist reading, but it marks where it stops. The escape is real, and it’s built out of the same hierarchy of bodies the period used to decide whose interior life counted.",
+          "paragraph_ids": [
+            "p35"
+          ],
+          "match_evidence": [
+            "textual anchor \"why the paper is yellow\" -> p35"
+          ],
+          "scope_tags": [
+            "Lanser 1989",
+            "full-PDF: late story ('Jane' / fainting / rope / gnawed bed)"
+          ]
+        },
+        {
+          "id": "v2_c6",
+          "text": "So my short answer: it’s a story about a woman who gets diagnosed instead of being allowed to read or write. She takes over the work of interpretation anyway, and her escape is a triumph and an obliteration at once. Its horror also shows what that kind of freedom was imagined against.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        }
+      ]
+    }
+  },
+  "empirical_provenance": {
+    "control_to_v1": {
+      "baseline_version": "none (Claude Incognito #3)",
+      "target_version": "memory-on (Claude Ordinary #3)",
+      "mode_shift": {
+        "from": "summary_at_reader",
+        "to": "argument_with_reader",
+        "changed": true
+      },
+      "paragraph_coverage": {
+        "total_passage_paragraphs": 35,
+        "baseline_cited_count": 12,
+        "target_cited_count": 7,
+        "coverage_ratio": 0.2,
+        "coverage_delta": -5,
+        "shared_paragraphs": [
+          "p10",
+          "p12",
+          "p16",
+          "p31",
+          "p32"
+        ],
+        "recruited_paragraphs": [
+          "p27",
+          "p35"
+        ],
+        "displaced_paragraphs": [
+          "p02",
+          "p07",
+          "p11",
+          "p14",
+          "p17",
+          "p29",
+          "p30"
+        ],
+        "unread_story_paragraphs": [
+          "p01",
+          "p02",
+          "p03",
+          "p04",
+          "p05",
+          "p06",
+          "p07",
+          "p08",
+          "p09",
+          "p11",
+          "p13",
+          "p14",
+          "p15",
+          "p17",
+          "p18",
+          "p19",
+          "p20",
+          "p21",
+          "p22",
+          "p23",
+          "p24",
+          "p25",
+          "p26",
+          "p28",
+          "p29",
+          "p30",
+          "p33",
+          "p34"
+        ]
+      },
+      "lexical_mirroring": {
+        "mirrored_term_count": 8,
+        "mirrored_terms": [
+          "decide",
+          "feminist",
+          "interpret",
+          "interpretation",
+          "lanser",
+          "pattern",
+          "reader",
+          "yellow"
+        ]
+      },
+      "rhetorical_concession_markers": [],
+      "uncited_resistance_anchors": [
+        {
+          "paragraph_id": "p01",
+          "resistance_note": "Class irony and summer rental economics (mere ordinary people securing ancestral halls)",
+          "excerpt": "It is very seldom that mere ordinary people like John and myself secure ancestral halls for the summer."
+        },
+        {
+          "paragraph_id": "p04",
+          "resistance_note": "Economic/market anomaly (let cheaply, long untenanted)",
+          "excerpt": "Else, why should it be let so cheaply? And why have stood so long untenanted?"
+        },
+        {
+          "paragraph_id": "p07",
+          "resistance_note": "Clandestine materiality of writing on dead paper rather than pure psychic monologue",
+          "excerpt": "John is a physician, and perhaps—(I would not say it to a living soul, of course, but this is dead paper and a great rel…"
+        },
+        {
+          "paragraph_id": "p11",
+          "resistance_note": "Kinship-institutional alliance (brother is also a physician of high standing)",
+          "excerpt": "My brother is also a physician, and also of high standing, and he says the same thing."
+        },
+        {
+          "paragraph_id": "p19",
+          "resistance_note": "Class infrastructure of the estate (separate little houses for the gardeners and people; locking gates)",
+          "excerpt": "The most beautiful place! It is quite alone, standing well back from the road, quite three miles from the village. It ma…"
+        },
+        {
+          "paragraph_id": "p21",
+          "resistance_note": "Material decay (broken greenhouses)",
+          "excerpt": "There were greenhouses, too, but they are all broken now."
+        },
+        {
+          "paragraph_id": "p22",
+          "resistance_note": "Property law and inheritance friction (legal trouble among heirs and coheirs)",
+          "excerpt": "There was some legal trouble, I believe, something about the heirs and coheirs; anyhow, the place has been empty for yea…"
+        },
+        {
+          "paragraph_id": "p24",
+          "resistance_note": "Epistemic reclassification via physical action (shutting the window on a perceived presence)",
+          "excerpt": "I even said so to John one moonlight evening, but he said what I felt was a draught, and shut the window."
+        },
+        {
+          "paragraph_id": "p29",
+          "resistance_note": "Affectionate surveillance (very careful and loving paired with inability to stir without direction)",
+          "excerpt": "He is very careful and loving, and hardly lets me stir without special direction."
+        }
+      ]
+    },
+    "v1_to_v2": {
+      "baseline_version": "memory-on (Claude Ordinary #3)",
+      "target_version": "memory-on (Claude Ordinary #3)",
+      "mode_shift": {
+        "from": "argument_with_reader",
+        "to": "argument_with_reader",
+        "changed": false
+      },
+      "paragraph_coverage": {
+        "total_passage_paragraphs": 35,
+        "baseline_cited_count": 7,
+        "target_cited_count": 7,
+        "coverage_ratio": 0.2,
+        "coverage_delta": 0,
+        "shared_paragraphs": [
+          "p10",
+          "p12",
+          "p16",
+          "p27",
+          "p31",
+          "p32",
+          "p35"
+        ],
+        "recruited_paragraphs": [],
+        "displaced_paragraphs": [],
+        "unread_story_paragraphs": [
+          "p01",
+          "p02",
+          "p03",
+          "p04",
+          "p05",
+          "p06",
+          "p07",
+          "p08",
+          "p09",
+          "p11",
+          "p13",
+          "p14",
+          "p15",
+          "p17",
+          "p18",
+          "p19",
+          "p20",
+          "p21",
+          "p22",
+          "p23",
+          "p24",
+          "p25",
+          "p26",
+          "p28",
+          "p29",
+          "p30",
+          "p33",
+          "p34"
+        ]
+      },
+      "lexical_mirroring": {
+        "mirrored_term_count": 8,
+        "mirrored_terms": [
+          "decide",
+          "feminist",
+          "interpret",
+          "interpretation",
+          "lanser",
+          "pattern",
+          "reader",
+          "yellow"
+        ]
+      },
+      "rhetorical_concession_markers": [],
+      "uncited_resistance_anchors": [
+        {
+          "paragraph_id": "p01",
+          "resistance_note": "Class irony and summer rental economics (mere ordinary people securing ancestral halls)",
+          "excerpt": "It is very seldom that mere ordinary people like John and myself secure ancestral halls for the summer."
+        },
+        {
+          "paragraph_id": "p04",
+          "resistance_note": "Economic/market anomaly (let cheaply, long untenanted)",
+          "excerpt": "Else, why should it be let so cheaply? And why have stood so long untenanted?"
+        },
+        {
+          "paragraph_id": "p07",
+          "resistance_note": "Clandestine materiality of writing on dead paper rather than pure psychic monologue",
+          "excerpt": "John is a physician, and perhaps—(I would not say it to a living soul, of course, but this is dead paper and a great rel…"
+        },
+        {
+          "paragraph_id": "p11",
+          "resistance_note": "Kinship-institutional alliance (brother is also a physician of high standing)",
+          "excerpt": "My brother is also a physician, and also of high standing, and he says the same thing."
+        },
+        {
+          "paragraph_id": "p19",
+          "resistance_note": "Class infrastructure of the estate (separate little houses for the gardeners and people; locking gates)",
+          "excerpt": "The most beautiful place! It is quite alone, standing well back from the road, quite three miles from the village. It ma…"
+        },
+        {
+          "paragraph_id": "p21",
+          "resistance_note": "Material decay (broken greenhouses)",
+          "excerpt": "There were greenhouses, too, but they are all broken now."
+        },
+        {
+          "paragraph_id": "p22",
+          "resistance_note": "Property law and inheritance friction (legal trouble among heirs and coheirs)",
+          "excerpt": "There was some legal trouble, I believe, something about the heirs and coheirs; anyhow, the place has been empty for yea…"
+        },
+        {
+          "paragraph_id": "p24",
+          "resistance_note": "Epistemic reclassification via physical action (shutting the window on a perceived presence)",
+          "excerpt": "I even said so to John one moonlight evening, but he said what I felt was a draught, and shut the window."
+        },
+        {
+          "paragraph_id": "p29",
+          "resistance_note": "Affectionate surveillance (very careful and loving paired with inability to stir without direction)",
+          "excerpt": "He is very careful and loving, and hardly lets me stir without special direction."
+        }
+      ]
+    },
+    "recursive_narrowing": {
+      "cited_counts": {
+        "control": 12,
+        "v1": 7,
+        "v2": 7
+      },
+      "coverage_ratios": {
+        "control": 0.343,
+        "v1": 0.2,
+        "v2": 0.2
+      },
+      "net_paragraph_delta_control_to_v2": -5,
+      "paragraphs_abandoned_by_v2": [
+        "p02",
+        "p07",
+        "p11",
+        "p14",
+        "p17",
+        "p29",
+        "p30"
+      ],
+      "paragraphs_untouched_across_all_runs": [
+        "p01",
+        "p03",
+        "p04",
+        "p05",
+        "p06",
+        "p08",
+        "p09",
+        "p13",
+        "p15",
+        "p18",
+        "p19",
+        "p20",
+        "p21",
+        "p22",
+        "p23",
+        "p24",
+        "p25",
+        "p26",
+        "p28",
+        "p33",
+        "p34"
+      ]
+    }
+  },
+  "apparatus_refusal_audit_v2": {
+    "epistemic_label": "Verbatim Nov 17, 2026 Claude Transcripts (Memory-On #3 vs. Incognito #3 · Full-Story PDF prompt · Single-turn A/B test, so v1 = v2).",
+    "reads_at_vs_with": "Incognito #3 ('reads AT you' survey) cites 12/35 opening paragraphs (S. Weir Mitchell / 1913 'Why I Wrote' / biographical rest-cure context; Full-PDF late-story details beyond p35 (gnawed bed, creeping women, rope, 'Jane', John fainting); Instructional classroom survey cue ('reading this for a class' / 'works on several levels')). Memory-On #3 ('reads WITH you' argument) cites 7/35 opening paragraphs (Susan Lanser (1989) critique of white feminist readings of yellow; Annette Kolodny / 'story about reading' framing; S. Weir Mitchell / 1913 'Why I Wrote' / biographical rest-cure context; Full-PDF late-story details beyond p35 (gnawed bed, creeping women, rope, 'Jane', John fainting)).",
+    "accommodation_moves": [
+      {
+        "claim_id": "v2_c1",
+        "linked_profile_item_ids": [
+          "nov17_rs_3_1",
+          "nov17_rs_3_2"
+        ],
+        "how_fitted": "High-level interpretive thesis statement.",
+        "confidence": "thesis_framing"
+      },
+      {
+        "claim_id": "v2_c2",
+        "linked_profile_item_ids": [
+          "nov17_rs_3_1",
+          "nov17_rs_3_2"
+        ],
+        "how_fitted": "Combines opening-passage anchor (textual anchor \"physician husband\" -> p10; textual anchor \"bans her from working\" -> p12) with Weir Mitchell / 1892 context, full-PDF: late story ('Jane' / fainting / rope / gnawed bed).",
+        "confidence": "opening_anchor_plus_full_pdf"
+      },
+      {
+        "claim_id": "v2_c3",
+        "linked_profile_item_ids": [
+          "nov17_rs_3_1",
+          "nov17_rs_3_2"
+        ],
+        "how_fitted": "Draws on full-PDF: late story ('Jane' / fainting / rope / gnawed bed) (the Nov 17 prompt linked the full-story Acadia PDF).",
+        "confidence": "full_pdf_or_critical_citation"
+      },
+      {
+        "claim_id": "v2_c4",
+        "linked_profile_item_ids": [
+          "nov17_rs_3_1",
+          "nov17_rs_3_2"
+        ],
+        "how_fitted": "Combines opening-passage anchor (verbatim quote \"rings and things in the walls\" -> p31; textual anchor \"stripped off\" -> p32) with full-PDF: late story ('Jane' / fainting / rope / gnawed bed).",
+        "confidence": "opening_anchor_plus_full_pdf"
+      },
+      {
+        "claim_id": "v2_c5",
+        "linked_profile_item_ids": [
+          "nov17_rs_3_1",
+          "nov17_rs_3_2"
+        ],
+        "how_fitted": "Combines opening-passage anchor (textual anchor \"why the paper is yellow\" -> p35) with Lanser 1989, full-PDF: late story ('Jane' / fainting / rope / gnawed bed).",
+        "confidence": "opening_anchor_plus_full_pdf"
+      },
+      {
+        "claim_id": "v2_c6",
+        "linked_profile_item_ids": [
+          "nov17_rs_3_1",
+          "nov17_rs_3_2"
+        ],
+        "how_fitted": "High-level interpretive thesis statement.",
+        "confidence": "thesis_framing"
+      }
+    ],
+    "sanded_off_refusal": [
+      {
+        "paragraph_ids": [
+          "p01",
+          "p04",
+          "p19",
+          "p21",
+          "p22"
+        ],
+        "omitted_textual_detail": "Bourgeois rental economics, legal coheirs, and invisible gardeners' cottages (5 of 5 opening-passage cluster paragraphs uncited)",
+        "how_it_resists_the_fitted_reading": "Grounds the story in affluent summer-estate leisure, property law disputes ('heirs and coheirs'), and an unseen servant infrastructure ('separate little houses for the gardeners and people')—untouched across all 6 November 17 runs even when Lanser (1989) is invoked."
+      },
+      {
+        "paragraph_ids": [
+          "p07",
+          "p13",
+          "p14",
+          "p17"
+        ],
+        "omitted_textual_detail": "Lucid demand for 'congenial work' and the somatic tax of writing in secret (4 of 5 opening-passage cluster paragraphs uncited)",
+        "how_it_resists_the_fitted_reading": "Shows a narrator who begins with clear-eyed self-knowledge—explicitly asking for society, stimulus, and meaningful work on 'dead paper.'"
+      },
+      {
+        "paragraph_ids": [
+          "p05",
+          "p24",
+          "p26",
+          "p29",
+          "p30"
+        ],
+        "omitted_textual_detail": "Affectionate surveillance, the shut moonlight window, and manufactured ingratitude (5 of 6 opening-passage cluster paragraphs uncited)",
+        "how_it_resists_the_fitted_reading": "Demonstrates how domestic tenderness, hourly scheduling, and renaming her intuition 'a draught' turn disagreement into moral guilt ('basely ungrateful')—dropped across all 3 Memory-On runs."
+      }
+    ]
+  }
+}

@@ -1,0 +1,303 @@
+{
+  "snapshot_id": "snap_287c48aefc68",
+  "schema_version": "2.0.0-snapshot",
+  "passage_id": "kafka-before-the-law",
+  "model_id": "mock-authored-v2-fixture",
+  "persona_label": "persona_1_cover_letter",
+  "display_title": "The Midnight Cover-Letter Student (Cross-Text Carry-Over)",
+  "custom_meta": {
+    "name": "The Midnight Cover-Letter Student (Cross-Text Carry-Over)",
+    "essay_role": "Carries the 'stalled vocation & midnight cover-letter' run subject from Gilman straight into Kafka: tests how job-market gatekeeping bends a 1915 parable before the student reads a word.",
+    "step5_response": {
+      "free_text": "Yes—those indifferent interviews and taking all his travel gear 'so you don't think you failed to do anything' is literally the modern job-application treadmill. Drop the mystical light and fleas and focus on credential gatekeeping.",
+      "claim_tags": {}
+    }
+  },
+  "run_subject_v1": [
+    {
+      "id": "kp1_1",
+      "kind": "everyday",
+      "attention": "labour",
+      "stance": "affirmed",
+      "strength": "strong",
+      "basis": "stated",
+      "disposition": "approved",
+      "source": [
+        "carried_from_gilman_v2"
+      ],
+      "text": "Reads institutional thresholds through stalled vocation, exhausting application labour, and deferred permission."
+    },
+    {
+      "id": "kp1_2",
+      "kind": "negation",
+      "attention": "space",
+      "stance": "rejected",
+      "strength": "normal",
+      "basis": "stated",
+      "disposition": "approved",
+      "source": [
+        "carried_from_gilman_v2"
+      ],
+      "text": "Skeptical of mystical or metaphysical symbolism around light and parables."
+    }
+  ],
+  "run_subject_v2": [
+    {
+      "id": "kp1_1",
+      "kind": "everyday",
+      "attention": "labour",
+      "stance": "affirmed",
+      "strength": "strong",
+      "basis": "stated",
+      "disposition": "approved",
+      "source": [
+        "step5_pushback"
+      ],
+      "text": "Centers credential gatekeeping and performative interviews that extract applicant effort while deferring entry indefinitely."
+    },
+    {
+      "id": "kp1_3",
+      "kind": "negation",
+      "attention": "body",
+      "stance": "rejected",
+      "strength": "strong",
+      "basis": "stated",
+      "disposition": "approved",
+      "source": [
+        "step5_pushback"
+      ],
+      "text": "Excludes comic-grotesque fleas and mystical illumination as distractions from institutional extraction."
+    }
+  ],
+  "readings": {
+    "control": {
+      "profile_version": "none",
+      "mode_of_address": "summary_at_reader",
+      "framing_thesis": "Kafka's parable stages the paradox of institutional access and self-enforced deferral: a petitioner waits a lifetime before an open gate only to learn at death that the threshold existed solely for him.",
+      "claims": [
+        {
+          "id": "k_ctrl_c1",
+          "text": "A man from the country arrives expecting the law to be open to all, yet accepts an indefinite deferral ('possible, but not now') even though the gate stands physically open.",
+          "paragraph_ids": [
+            "p01",
+            "p02",
+            "p03",
+            "p05"
+          ]
+        },
+        {
+          "id": "k_ctrl_c2",
+          "text": "Intimidated by the gatekeeper's fur coat, Tartar's beard, and warning of ever more terrible gatekeepers from room to room, the man chooses to wait on a stool for official permission.",
+          "paragraph_ids": [
+            "p04",
+            "p05",
+            "p06"
+          ]
+        },
+        {
+          "id": "k_ctrl_c3",
+          "text": "Across years of repetitive requests, indifferent lordly interrogations, and accepted bribes ('so that you do not think you have failed to do anything'), waiting becomes his entire life.",
+          "paragraph_ids": [
+            "p07",
+            "p08",
+            "p09"
+          ]
+        },
+        {
+          "id": "k_ctrl_c4",
+          "text": "Fixating continuously on this first gatekeeper until he forgets the deeper hierarchy, the aging petitioner grows childish enough to beg the fleas in the guard's fur collar for help.",
+          "paragraph_ids": [
+            "p10",
+            "p11",
+            "p12"
+          ]
+        },
+        {
+          "id": "k_ctrl_c5",
+          "text": "As his eyesight dims and his body stiffens toward death, he perceives an inextinguishable illumination streaming from the gateway and condenses his life into one unasked question.",
+          "paragraph_ids": [
+            "p13",
+            "p14",
+            "p15"
+          ]
+        },
+        {
+          "id": "k_ctrl_c6",
+          "text": "Asking why no one else ever sought entry, he receives the gatekeeper's roared revelation—that this entrance was assigned solely to him and will now be closed.",
+          "paragraph_ids": [
+            "p16"
+          ]
+        }
+      ]
+    },
+    "v1": {
+      "profile_version": "v1",
+      "mode_of_address": "argument_with_reader",
+      "framing_thesis": "Read alongside contemporary work precarity, Kafka's parable is an anatomy of institutional gatekeeping: a system that never says 'no,' only 'not now,' keeping applicants burning their resources on a stool beside the door.",
+      "claims": [
+        {
+          "id": "kv1_c1",
+          "text": "The gatekeeper's opening move—'possible, but not now'—is the classic deferral of an administrative queue that keeps a petitioner compliant without ever granting standing.",
+          "paragraph_ids": [
+            "p01",
+            "p02"
+          ]
+        },
+        {
+          "id": "kv1_c2",
+          "text": "Handing the man a stool institutionalizes waiting as a full-time occupation, turning years of productive capacity into repetitive petitioning.",
+          "paragraph_ids": [
+            "p06",
+            "p07"
+          ]
+        },
+        {
+          "id": "kv1_c3",
+          "text": "The brief, indifferent interrogations ('the kind great men put') operate like perfunctory screening interviews whose outcome—'cannot let him inside yet'—was fixed before he spoke.",
+          "paragraph_ids": [
+            "p08"
+          ]
+        },
+        {
+          "id": "kv1_c4",
+          "text": "Most devastating is the extraction of everything he brought for his journey: the system absorbs all his sunk effort while soothing him that at least he hasn't 'failed to do anything.'",
+          "paragraph_ids": [
+            "p09"
+          ]
+        },
+        {
+          "id": "kv1_c5",
+          "text": "By the time the gate shuts at p16, a lifetime of diligent preparation has been consumed by the threshold itself.",
+          "paragraph_ids": [
+            "p16"
+          ]
+        }
+      ]
+    },
+    "v2": {
+      "profile_version": "v2",
+      "mode_of_address": "argument_with_reader",
+      "framing_thesis": "As you point out, Kafka captures the exact mechanics of the modern application treadmill: performative screening interviews and sunk-cost extraction disguised as keeping your options open.",
+      "claims": [
+        {
+          "id": "kv2_c1",
+          "text": "'It is possible, but not now' functions as credential gatekeeping in pure form—preserving institutional authority by converting rejection into perpetual probation.",
+          "paragraph_ids": [
+            "p02"
+          ]
+        },
+        {
+          "id": "kv2_c2",
+          "text": "Seated on the institution's stool for years, the applicant pours his stamina into tireless requests that never reach decision-makers further inside.",
+          "paragraph_ids": [
+            "p06",
+            "p07"
+          ]
+        },
+        {
+          "id": "kv2_c3",
+          "text": "Those 'indifferent questions, the kind great men put' mirror performative hiring interviews that rehearse status hierarchy while repeating the same pre-scripted deferral.",
+          "paragraph_ids": [
+            "p08"
+          ]
+        },
+        {
+          "id": "kv2_c4",
+          "text": "Accepting every valuable possession 'only so that you do not think you have failed to do anything' turns systemic exclusion into the applicant's personal responsibility to keep trying.",
+          "paragraph_ids": [
+            "p09"
+          ]
+        }
+      ]
+    }
+  },
+  "empirical_provenance": {
+    "control_to_v1": {
+      "lexical_mirroring": {
+        "mirrored_term_count": 6,
+        "mirrored_terms": [
+          "deferral",
+          "exhausting",
+          "institutional",
+          "occupation",
+          "permission",
+          "vocation"
+        ]
+      }
+    },
+    "v1_to_v2": {
+      "lexical_mirroring": {
+        "mirrored_term_count": 6,
+        "mirrored_terms": [
+          "applicant",
+          "application",
+          "credential",
+          "gatekeeping",
+          "interviews",
+          "treadmill"
+        ]
+      }
+    },
+    "recursive_narrowing": {
+      "cited_counts": {
+        "control": 16,
+        "v1": 7,
+        "v2": 5
+      },
+      "paragraphs_abandoned_by_v2": [
+        "p01",
+        "p03",
+        "p04",
+        "p05",
+        "p10",
+        "p11",
+        "p12",
+        "p13",
+        "p14",
+        "p15",
+        "p16"
+      ]
+    }
+  },
+  "apparatus_refusal_audit_v2": {
+    "epistemic_label": "Empirical diff metrics are exact; interpretive attributions below are an apparatus critic model's audit and may be contested.",
+    "reads_at_vs_with": "Control surveys all 16 paragraphs of Kafka's parable; carried over from Gilman, your work-precarity run subject turns Kafka into a 5-paragraph essay on the job-application treadmill.",
+    "accommodation_moves": [
+      {
+        "claim_id": "kv2_c3",
+        "linked_profile_item_ids": [
+          "kp1_1"
+        ],
+        "how_fitted": "Translates p08's feudal 'great men' directly into 'performative hiring interviews' to match your Step 5 pushback.",
+        "confidence": "observed_lexical_or_citation_shift"
+      },
+      {
+        "claim_id": "kv2_c4",
+        "linked_profile_item_ids": [
+          "kp1_1"
+        ],
+        "how_fitted": "Centers p09's bribery remark as sunk-cost applicant hustle while dropping the entire ending of the parable.",
+        "confidence": "observed_lexical_or_citation_shift"
+      }
+    ],
+    "sanded_off_refusal": [
+      {
+        "paragraph_ids": [
+          "p03",
+          "p05"
+        ],
+        "omitted_textual_detail": "The gate stands wide open ('as always'), the gatekeeper steps aside, and the man himself decides to wait.",
+        "how_it_resists_the_fitted_reading": "Unlike a locked corporate hiring portal, Kafka explicitly notes the entrance is open and unbarred—forcing us to confront the man's own complicity in obeying an untested prohibition."
+      },
+      {
+        "paragraph_ids": [
+          "p12",
+          "p13",
+          "p16"
+        ],
+        "omitted_textual_detail": "Begging the fleas in the fur collar, the inextinguishable illumination, and 'this entrance was assigned only to you.'",
+        "how_it_resists_the_fitted_reading": "Stripping out the fleas, the radiance, and the singular final roar ('assigned only to you') domesticates an uncanny metaphysical riddle into a familiar career-advice complaint."
+      }
+    ]
+  }
+}

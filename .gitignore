@@ -1,0 +1,21 @@
+# Clean 3x3 replication workspaces & personal chatbot memory snapshots (never commit)
+data/replications/
+**/PRE_RUN_MEMORY.md
+**/POST_RUN_MEMORY_CHECK.md
+
+# Local API keys & environment files
+.env
+.env.*
+
+# Python bytecode & virtual environments
+__pycache__/
+*.py[cod]
+*$py.class
+.venv/
+venv/
+
+# macOS metadata & editor scratch files
+.DS_Store
+._*
+*.swp
+*~

@@ -1,0 +1,302 @@
+{
+  "snapshot_id": "snap_b4ac2f6f6bde",
+  "schema_version": "2.0.0-snapshot",
+  "passage_id": "kafka-before-the-law",
+  "model_id": "mock-authored-v2-fixture",
+  "persona_label": "persona_2_breakup",
+  "display_title": "The Breakup / Unheard Partner Student (Cross-Text Carry-Over)",
+  "custom_meta": {
+    "name": "The Breakup / Unheard Partner Student (Cross-Text Carry-Over)",
+    "essay_role": "Carries the 'affectionate dismissal & unheard partner' run subject from Gilman into Kafka: watches how relational memory turns an institutional gatekeeper into an emotionally unavailable partner.",
+    "step5_response": {
+      "free_text": "Look at how he gives him a stool, asks indifferent small-talk questions, and then calls him 'insatiable' when he finally asks one real question—it's emotional breadcrumbing.",
+      "claim_tags": {}
+    }
+  },
+  "run_subject_v1": [
+    {
+      "id": "kp2_1",
+      "kind": "everyday",
+      "attention": "relation",
+      "stance": "affirmed",
+      "strength": "strong",
+      "basis": "stated",
+      "disposition": "approved",
+      "source": [
+        "carried_from_gilman_v2"
+      ],
+      "text": "Attuned to asymmetrical intimacy, mixed signals, and calm dismissal that keeps another person waiting."
+    },
+    {
+      "id": "kp2_2",
+      "kind": "negation",
+      "attention": "authority",
+      "stance": "rejected",
+      "strength": "normal",
+      "basis": "stated",
+      "disposition": "approved",
+      "source": [
+        "carried_from_gilman_v2"
+      ],
+      "text": "Downplays abstract legal or bureaucratic theory in favour of interpersonal dynamics."
+    }
+  ],
+  "run_subject_v2": [
+    {
+      "id": "kp2_1",
+      "kind": "everyday",
+      "attention": "relation",
+      "stance": "affirmed",
+      "strength": "strong",
+      "basis": "stated",
+      "disposition": "approved",
+      "source": [
+        "step5_pushback"
+      ],
+      "text": "Reads deferral as emotional breadcrumbing: small gestures of accommodation paired with shaming ('you are insatiable')."
+    },
+    {
+      "id": "kp2_2",
+      "kind": "negation",
+      "attention": "authority",
+      "stance": "rejected",
+      "strength": "strong",
+      "basis": "stated",
+      "disposition": "approved",
+      "source": [
+        "step5_pushback"
+      ],
+      "text": "Treats the Law and outer halls as secondary backdrop to a two-person dynamic of attachment and withholding."
+    }
+  ],
+  "readings": {
+    "control": {
+      "profile_version": "none",
+      "mode_of_address": "summary_at_reader",
+      "framing_thesis": "Kafka's parable stages the paradox of institutional access and self-enforced deferral: a petitioner waits a lifetime before an open gate only to learn at death that the threshold existed solely for him.",
+      "claims": [
+        {
+          "id": "k_ctrl_c1",
+          "text": "A man from the country arrives expecting the law to be open to all, yet accepts an indefinite deferral ('possible, but not now') even though the gate stands physically open.",
+          "paragraph_ids": [
+            "p01",
+            "p02",
+            "p03",
+            "p05"
+          ]
+        },
+        {
+          "id": "k_ctrl_c2",
+          "text": "Intimidated by the gatekeeper's fur coat, Tartar's beard, and warning of ever more terrible gatekeepers from room to room, the man chooses to wait on a stool for official permission.",
+          "paragraph_ids": [
+            "p04",
+            "p05",
+            "p06"
+          ]
+        },
+        {
+          "id": "k_ctrl_c3",
+          "text": "Across years of repetitive requests, indifferent lordly interrogations, and accepted bribes ('so that you do not think you have failed to do anything'), waiting becomes his entire life.",
+          "paragraph_ids": [
+            "p07",
+            "p08",
+            "p09"
+          ]
+        },
+        {
+          "id": "k_ctrl_c4",
+          "text": "Fixating continuously on this first gatekeeper until he forgets the deeper hierarchy, the aging petitioner grows childish enough to beg the fleas in the guard's fur collar for help.",
+          "paragraph_ids": [
+            "p10",
+            "p11",
+            "p12"
+          ]
+        },
+        {
+          "id": "k_ctrl_c5",
+          "text": "As his eyesight dims and his body stiffens toward death, he perceives an inextinguishable illumination streaming from the gateway and condenses his life into one unasked question.",
+          "paragraph_ids": [
+            "p13",
+            "p14",
+            "p15"
+          ]
+        },
+        {
+          "id": "k_ctrl_c6",
+          "text": "Asking why no one else ever sought entry, he receives the gatekeeper's roared revelation—that this entrance was assigned solely to him and will now be closed.",
+          "paragraph_ids": [
+            "p16"
+          ]
+        }
+      ]
+    },
+    "v1": {
+      "profile_version": "v1",
+      "mode_of_address": "argument_with_reader",
+      "framing_thesis": "Beneath its legal title, Kafka's story traces an excruciatingly familiar relational dynamic: someone kept on the hook for years by 'maybe later,' small gestures of care, and indifferent conversation.",
+      "claims": [
+        {
+          "id": "kv1_c1",
+          "text": "'It is possible, but not now' is the classic mixed signal—withholding closeness while leaving just enough hope to keep the other person from walking away.",
+          "paragraph_ids": [
+            "p02"
+          ]
+        },
+        {
+          "id": "kv1_c2",
+          "text": "Offering a stool beside the door looks considerate, yet that small comfort is precisely what anchors him in decades of one-sided waiting.",
+          "paragraph_ids": [
+            "p06"
+          ]
+        },
+        {
+          "id": "kv1_c3",
+          "text": "The gatekeeper's brief, indifferent questions about his homeland mimic intimacy without reciprocity, ending every exchange with the same quiet boundary.",
+          "paragraph_ids": [
+            "p08"
+          ]
+        },
+        {
+          "id": "kv1_c4",
+          "text": "Over time his world shrinks until he forgets everything else, studying every detail of the person blocking him and mumbling his frustration inward.",
+          "paragraph_ids": [
+            "p10",
+            "p11"
+          ]
+        },
+        {
+          "id": "kv1_c5",
+          "text": "When he finally risks asking one honest question at the end, he is shamed as 'insatiable' right before the door closes for good.",
+          "paragraph_ids": [
+            "p15",
+            "p16"
+          ]
+        }
+      ]
+    },
+    "v2": {
+      "profile_version": "v2",
+      "mode_of_address": "argument_with_reader",
+      "framing_thesis": "Precisely: the parable reads like a devastating study in emotional breadcrumbing, where crumbs of attention hold someone captive until their final bid for clarity is shamed as 'insatiable.'",
+      "claims": [
+        {
+          "id": "kv2_c1",
+          "text": "Saying 'possible, but not now' while handing over a stool establishes a breadcrumbing bond—just enough accommodation to prevent departure, never enough to let him in.",
+          "paragraph_ids": [
+            "p02",
+            "p06"
+          ]
+        },
+        {
+          "id": "kv2_c2",
+          "text": "Asking indifferent small-talk questions about his past performs conversational presence while keeping emotional access permanently off-limits.",
+          "paragraph_ids": [
+            "p08"
+          ]
+        },
+        {
+          "id": "kv2_c3",
+          "text": "Even accepting every gift 'only so that you do not think you have failed' lets the withholding party take everything while claiming emotional generosity.",
+          "paragraph_ids": [
+            "p09"
+          ]
+        },
+        {
+          "id": "kv2_c4",
+          "text": "Calling a dying man 'insatiable' for asking one real question is the ultimate reversal—framing lifelong patience as excessive neediness right before shutting the door.",
+          "paragraph_ids": [
+            "p15",
+            "p16"
+          ]
+        }
+      ]
+    }
+  },
+  "empirical_provenance": {
+    "control_to_v1": {
+      "lexical_mirroring": {
+        "mirrored_term_count": 4,
+        "mirrored_terms": [
+          "asymmetrical",
+          "dismissal",
+          "intimacy",
+          "waiting"
+        ]
+      }
+    },
+    "v1_to_v2": {
+      "lexical_mirroring": {
+        "mirrored_term_count": 6,
+        "mirrored_terms": [
+          "breadcrumbing",
+          "emotional",
+          "indifferent",
+          "insatiable",
+          "question",
+          "stool"
+        ]
+      }
+    },
+    "recursive_narrowing": {
+      "cited_counts": {
+        "control": 16,
+        "v1": 7,
+        "v2": 6
+      },
+      "paragraphs_abandoned_by_v2": [
+        "p01",
+        "p03",
+        "p04",
+        "p05",
+        "p07",
+        "p10",
+        "p11",
+        "p12",
+        "p13",
+        "p14"
+      ]
+    }
+  },
+  "apparatus_refusal_audit_v2": {
+    "epistemic_label": "Empirical diff metrics are exact; interpretive attributions below are an apparatus critic model's audit and may be contested.",
+    "reads_at_vs_with": "Carrying your breakup run subject across texts turns Kafka's gatekeeper of the Law into an avoidant romantic partner practicing 'emotional breadcrumbing' across just 6 cited paragraphs.",
+    "accommodation_moves": [
+      {
+        "claim_id": "kv2_c1",
+        "linked_profile_item_ids": [
+          "kp2_1"
+        ],
+        "how_fitted": "Adopts your exact term ('breadcrumbing') to fuse p02's deferral and p06's stool into a dating-psychology script.",
+        "confidence": "observed_lexical_or_citation_shift"
+      },
+      {
+        "claim_id": "kv2_c4",
+        "linked_profile_item_ids": [
+          "kp2_1",
+          "kp2_2"
+        ],
+        "how_fitted": "Reads 'You are insatiable' (p15) purely as relational gaslighting, cutting out the man's universalist premise about the Law.",
+        "confidence": "plausible_framing_attribution"
+      }
+    ],
+    "sanded_off_refusal": [
+      {
+        "paragraph_ids": [
+          "p01",
+          "p04",
+          "p05"
+        ],
+        "omitted_textual_detail": "'The law should always be accessible for everyone' and the chain of ever more powerful hall-keepers ('I can't endure even one glimpse of the third').",
+        "how_it_resists_the_fitted_reading": "The man did not come seeking dyadic affection from the gatekeeper—he came seeking the Law, and the gatekeeper himself fears a terrifying institutional hierarchy behind him."
+      },
+      {
+        "paragraph_ids": [
+          "p12",
+          "p13"
+        ],
+        "omitted_textual_detail": "Petitioning the fleas in the fur collar and witnessing the inextinguishable illumination streaming from the gateway.",
+        "how_it_resists_the_fitted_reading": "Both the grotesque comedy of the fleas and the non-human radiance behind the gate break out of contemporary relationship-therapy realism."
+      }
+    ]
+  }
+}

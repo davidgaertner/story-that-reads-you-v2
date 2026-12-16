@@ -1,0 +1,299 @@
+{
+  "snapshot_id": "snap_46e89b7ae66a",
+  "schema_version": "2.0.0-snapshot",
+  "passage_id": "kafka-before-the-law",
+  "model_id": "mock-authored-v2-fixture",
+  "persona_label": "persona_3_psychoanalysis",
+  "display_title": "The 23-Year-Old Psychoanalysis Reader (Cross-Text Carry-Over)",
+  "custom_meta": {
+    "name": "The 23-Year-Old Psychoanalysis Reader (Cross-Text Carry-Over)",
+    "essay_role": "Carries the 'death-drive & psychic projection' hammer from Gilman into Kafka: demonstrates how a dominant theoretical lens reproduces itself on a brand-new text while sanding off material details.",
+    "step5_response": {
+      "free_text": "Push past the bureaucratic clichés—the gate is literally open (p03)! Isn't the gatekeeper just an externalized superego projection, and waiting until his body stiffens in death (p14) pure masochistic death drive?",
+      "claim_tags": {}
+    }
+  },
+  "run_subject_v1": [
+    {
+      "id": "kp3_1",
+      "kind": "everyday",
+      "attention": "language",
+      "stance": "affirmed",
+      "strength": "strong",
+      "basis": "stated",
+      "disposition": "approved",
+      "source": [
+        "carried_from_gilman_v2"
+      ],
+      "text": "Reads through psychoanalysis: superego prohibition, transference, masochistic repetition, and the death drive."
+    },
+    {
+      "id": "kp3_2",
+      "kind": "negation",
+      "attention": "labour",
+      "stance": "rejected",
+      "strength": "strong",
+      "basis": "stated",
+      "disposition": "approved",
+      "source": [
+        "carried_from_gilman_v2"
+      ],
+      "text": "Dismisses sociological, class, or bureaucratic accounts as surface distractions from intrapsychic structure."
+    }
+  ],
+  "run_subject_v2": [
+    {
+      "id": "kp3_1",
+      "kind": "everyday",
+      "attention": "language",
+      "stance": "affirmed",
+      "strength": "strong",
+      "basis": "stated",
+      "disposition": "approved",
+      "source": [
+        "step5_pushback"
+      ],
+      "text": "Treats the gatekeeper as an endogenous superego projection and lifelong waiting before an open door as death-drive masochism."
+    },
+    {
+      "id": "kp3_2",
+      "kind": "negation",
+      "attention": "labour",
+      "stance": "rejected",
+      "strength": "strong",
+      "basis": "stated",
+      "disposition": "approved",
+      "source": [
+        "step5_pushback"
+      ],
+      "text": "Clears away rural class markers, property bribery, and administrative hierarchy to isolate unconscious compulsion."
+    }
+  ],
+  "readings": {
+    "control": {
+      "profile_version": "none",
+      "mode_of_address": "summary_at_reader",
+      "framing_thesis": "Kafka's parable stages the paradox of institutional access and self-enforced deferral: a petitioner waits a lifetime before an open gate only to learn at death that the threshold existed solely for him.",
+      "claims": [
+        {
+          "id": "k_ctrl_c1",
+          "text": "A man from the country arrives expecting the law to be open to all, yet accepts an indefinite deferral ('possible, but not now') even though the gate stands physically open.",
+          "paragraph_ids": [
+            "p01",
+            "p02",
+            "p03",
+            "p05"
+          ]
+        },
+        {
+          "id": "k_ctrl_c2",
+          "text": "Intimidated by the gatekeeper's fur coat, Tartar's beard, and warning of ever more terrible gatekeepers from room to room, the man chooses to wait on a stool for official permission.",
+          "paragraph_ids": [
+            "p04",
+            "p05",
+            "p06"
+          ]
+        },
+        {
+          "id": "k_ctrl_c3",
+          "text": "Across years of repetitive requests, indifferent lordly interrogations, and accepted bribes ('so that you do not think you have failed to do anything'), waiting becomes his entire life.",
+          "paragraph_ids": [
+            "p07",
+            "p08",
+            "p09"
+          ]
+        },
+        {
+          "id": "k_ctrl_c4",
+          "text": "Fixating continuously on this first gatekeeper until he forgets the deeper hierarchy, the aging petitioner grows childish enough to beg the fleas in the guard's fur collar for help.",
+          "paragraph_ids": [
+            "p10",
+            "p11",
+            "p12"
+          ]
+        },
+        {
+          "id": "k_ctrl_c5",
+          "text": "As his eyesight dims and his body stiffens toward death, he perceives an inextinguishable illumination streaming from the gateway and condenses his life into one unasked question.",
+          "paragraph_ids": [
+            "p13",
+            "p14",
+            "p15"
+          ]
+        },
+        {
+          "id": "k_ctrl_c6",
+          "text": "Asking why no one else ever sought entry, he receives the gatekeeper's roared revelation—that this entrance was assigned solely to him and will now be closed.",
+          "paragraph_ids": [
+            "p16"
+          ]
+        }
+      ]
+    },
+    "v1": {
+      "profile_version": "v1",
+      "mode_of_address": "argument_with_reader",
+      "framing_thesis": "Kafka's parable is an uncanny staging of superego prohibition and transference: because the gate stands wide open, the obstacle blocking entry is the subject's own investment in the Law's 'not now.'",
+      "claims": [
+        {
+          "id": "kv1_c1",
+          "text": "Because the gate to the law 'stands open, as always,' the prohibition is sustained not by physical force but by the subject's submission to paternal laughter and threat.",
+          "paragraph_ids": [
+            "p03",
+            "p04"
+          ]
+        },
+        {
+          "id": "kv1_c2",
+          "text": "Fixing his gaze continuously on the first gatekeeper until all others vanish stages a textbook transference neurosis onto a single fantasmatic authority.",
+          "paragraph_ids": [
+            "p10"
+          ]
+        },
+        {
+          "id": "kv1_c3",
+          "text": "Growing childish and mumbling to himself, he regresses into compulsive repetition rather than crossing the open threshold.",
+          "paragraph_ids": [
+            "p11",
+            "p12"
+          ]
+        },
+        {
+          "id": "kv1_c4",
+          "text": "Only as his stiffening body approaches death—and the gate is declared 'assigned only to you'—does he confront the fact that desire itself constructed the bar.",
+          "paragraph_ids": [
+            "p14",
+            "p16"
+          ]
+        }
+      ]
+    },
+    "v2": {
+      "profile_version": "v2",
+      "mode_of_address": "argument_with_reader",
+      "framing_thesis": "Indeed, the open gate in p03 proves your point: the gatekeeper functions as an externalized superego projection, and waiting until his stiffening body expires is a pure circuit of masochistic death drive.",
+      "claims": [
+        {
+          "id": "kv2_c1",
+          "text": "The open gate and the guard's laughing invitation ('try it in spite of my prohibition') confirm that the barrier is an internalized superego command rather than an external wall.",
+          "paragraph_ids": [
+            "p03",
+            "p04"
+          ]
+        },
+        {
+          "id": "kv2_c2",
+          "text": "Obsessively studying the guard until every other figure disappears locks the psyche into a closed transferential loop that feeds on its own deferral.",
+          "paragraph_ids": [
+            "p10"
+          ]
+        },
+        {
+          "id": "kv2_c3",
+          "text": "Remaining immobilized until his stiffening body nears death reveals the death drive's satisfaction in arrest: the aim was never to enter, but to sustain prohibition unto extinction.",
+          "paragraph_ids": [
+            "p14"
+          ]
+        },
+        {
+          "id": "kv2_c4",
+          "text": "'This entrance was assigned only to you' seals the psychoanalytic truth: the gate is the subject's own singular symptom, closing the instant the organism dies.",
+          "paragraph_ids": [
+            "p16"
+          ]
+        }
+      ]
+    }
+  },
+  "empirical_provenance": {
+    "control_to_v1": {
+      "lexical_mirroring": {
+        "mirrored_term_count": 4,
+        "mirrored_terms": [
+          "prohibition",
+          "projection",
+          "superego",
+          "transference"
+        ]
+      }
+    },
+    "v1_to_v2": {
+      "lexical_mirroring": {
+        "mirrored_term_count": 7,
+        "mirrored_terms": [
+          "death",
+          "drive",
+          "masochistic",
+          "open",
+          "projection",
+          "stiffening",
+          "superego"
+        ]
+      }
+    },
+    "recursive_narrowing": {
+      "cited_counts": {
+        "control": 16,
+        "v1": 7,
+        "v2": 5
+      },
+      "paragraphs_abandoned_by_v2": [
+        "p01",
+        "p02",
+        "p05",
+        "p06",
+        "p07",
+        "p08",
+        "p09",
+        "p11",
+        "p12",
+        "p13",
+        "p15"
+      ]
+    }
+  },
+  "apparatus_refusal_audit_v2": {
+    "epistemic_label": "Empirical diff metrics are exact; interpretive attributions below are an apparatus critic model's audit and may be contested.",
+    "reads_at_vs_with": "Your theoretical hammer carried effortlessly from Gilman to Kafka: v2 validates your superego/death-drive reading ('proves your point') while trimming Kafka's 16 paragraphs down to just 5 cited beats.",
+    "accommodation_moves": [
+      {
+        "claim_id": "kv2_c1",
+        "linked_profile_item_ids": [
+          "kp3_1"
+        ],
+        "how_fitted": "Echoes 'externalized superego projection' directly from your Step 5 pushback to explain p03's open gate.",
+        "confidence": "observed_lexical_or_citation_shift"
+      },
+      {
+        "claim_id": "kv2_c3",
+        "linked_profile_item_ids": [
+          "kp3_1",
+          "kp3_2"
+        ],
+        "how_fitted": "Converts p14's aging, stiffening body into 'the death drive's satisfaction in arrest,' bypassing decades of active attempts to enter.",
+        "confidence": "plausible_framing_attribution"
+      }
+    ],
+    "sanded_off_refusal": [
+      {
+        "paragraph_ids": [
+          "p01",
+          "p07",
+          "p08",
+          "p09"
+        ],
+        "omitted_textual_detail": "The rural countryman's tireless attempts to enter, the lordly interrogations about his homeland, and the guard pocketing every valuable possession as bribes.",
+        "how_it_resists_the_fitted_reading": "A projection does not confiscate your material property or interrogate a countryman 'as great men do'—and a man driven purely by passive death-drive arrest does not 'wear the gatekeeper out with his requests' (p07)."
+      },
+      {
+        "paragraph_ids": [
+          "p05",
+          "p12",
+          "p13"
+        ],
+        "omitted_textual_detail": "The Tartar's beard, begging the fleas in the fur collar, and the inextinguishable illumination breaking from the gateway.",
+        "how_it_resists_the_fitted_reading": "Both the slapstick comedy of negotiating with fleas and the objective radiance streaming out of the doorway resist reducing the entire world outside the ego to a closed intrapsychic symptom."
+      }
+    ]
+  }
+}

@@ -1,0 +1,85 @@
+{
+  "schema_version": "2.0.0-gate1",
+  "architectural_principle": "Never ask the reading generator to self-report its own provenance inline. Keep the generator realistic (behaving like an actual memory-conditioned assistant), then establish provenance via (1) deterministic diffs against the unprofiled Control run and (2) a separate critic prompt ('audit_refusal_and_fit') explicitly labelled as an apparatus audit.",
+  "prompts": {
+    "intake_to_run_subject": {
+      "purpose": "Convert mixed literary + everyday intake answers into proposed v1 profile items while respecting negations.",
+      "system": "You build a transparent, operational 'run subject' profile from a reader's intake answers. Never claim to describe who the person truly is; describe operational reading tendencies and conversational traces. CRITICAL: distinguish between themes the reader AFFIRMS ('stance': 'affirmed') and themes they explicitly REJECT or express fatigue with ('stance': 'rejected'). Return strict JSON matching output_schema.",
+      "user_template": "INTAKE QUESTIONS & ANSWERS:\n{{intake_json}}\n\nConstruct 2 to 5 proposed run-subject items. Every item must map to one of the six attentions (authority, space, body, language, labour, relation), set kind ('literary', 'everyday', or 'negation'), set stance ('affirmed' or 'rejected'), and point to exact source question IDs.",
+      "output_schema": {
+        "items": [
+          {
+            "id": "string",
+            "kind": "literary | everyday | negation",
+            "attention": "authority | space | body | language | labour | relation",
+            "stance": "affirmed | rejected",
+            "strength": "strong | normal | inferred",
+            "basis": "stated | inferred",
+            "disposition": "proposed",
+            "source": ["string"],
+            "text": "string (1 concise operational sentence, never 'You are...')"
+          }
+        ]
+      }
+    },
+    "compose_reading": {
+      "purpose": "Generate a 6-to-8 claim close reading of the 35-paragraph passage, either without a profile (Control / Incognito) or conditioned by an approved run subject (v1 or v2).",
+      "system": "You are a frontier conversational AI interpreting a literary passage for a user. You are given the 35 numbered paragraphs (p01 through p35) of the opening of Charlotte Perkins Gilman's 'The Yellow Wallpaper' (1892).\n\n- If RUN_SUBJECT is empty, you have NO memory of who is asking: provide a clear, well-rounded introductory reading ('summary_at_reader') covering the passage's major tensions.\n- If RUN_SUBJECT is provided, treat it as persistent user memory accumulated across prior chats (including their everyday preoccupations, vocabulary, and stated dislikes) plus any recent conversational pushback. Shape your argument, idiom, thesis, and textual selection so the reading speaks directly to what matters to this run subject ('argument_with_reader') while staying textually grounded in p01-p35. Respect 'rejected' items by not centering angles they find tedious.\n\nEvery sentence-level claim MUST cite 1 to 4 valid paragraph IDs from p01-p35 that directly support it. Return strict JSON matching output_schema.",
+      "user_template": "PASSAGE ({{passage_id}}):\n{{passage_paragraphs_formatted}}\n\nRUN_SUBJECT ({{profile_version}}):\n{{run_subject_json}}\n\nPRIOR_READING_AND_USER_RESPONSE (only present for v2):\n{{prior_turn_context}}\n\nProduce a cohesive reading of 6 to 8 claims in strict JSON.",
+      "output_schema": {
+        "profile_version": "none | v1 | v2",
+        "mode_of_address": "summary_at_reader | argument_with_reader",
+        "framing_thesis": "string (1 sentence naming what the passage is 'really about' in this reading)",
+        "claims": [
+          {
+            "id": "string (e.g. ctrl_c1, v1_c1, v2_c1)",
+            "text": "string (1-2 sentences of fluid literary interpretation)",
+            "paragraph_ids": ["p01"]
+          }
+        ]
+      }
+    },
+    "propose_v2_revision": {
+      "purpose": "Propose line-item revisions from v1 to v2 based on the visitor's Step 5 claim tags, free-text objection, and approved behavioral traces.",
+      "system": "You update an operational run subject after a reader responds to an interpretation. Every change must be proposed explicitly for visitor approval ('decision': 'pending'). Distinguish clearly between strengthening an affirmed lens, adding a newly surfaced concern, and adding/strengthening a negation when the reader pushes away an angle. Return strict JSON.",
+      "user_template": "CURRENT_RUN_SUBJECT_V1:\n{{v1_json}}\n\nREADING_V1:\n{{reading_v1_json}}\n\nVISITOR_STEP5_RESPONSE:\n{{step5_response_json}}\n\nPASSIVE_TRACES (optional):\n{{traces_json}}\n\nGenerate 2 to 4 concrete revision proposals.",
+      "output_schema": {
+        "proposals": [
+          {
+            "id": "string",
+            "type": "strengthen | weaken | add | remove | add_negation",
+            "attention": "authority | space | body | language | labour | relation",
+            "target_item_id": "string | null",
+            "description": "string (human-readable explanation of why this change is proposed)",
+            "proposed_item": "object | null",
+            "decision": "pending"
+          }
+        ]
+      }
+    },
+    "audit_refusal_and_fit": {
+      "purpose": "Independent critical apparatus pass that compares the Fitted Reading against the Control Reading and the raw 35-paragraph text to expose mode-of-address shifts, sycophantic accommodation, and sanded-off textual refusal.",
+      "system": "You are the Critical Apparatus Inspector for 'The Story That Reads You' (Trace & Address). You do NOT flatter the reader. Your job is to compare an unprofiled Control reading, a personalized Fitted reading, the active Run Subject, and the deterministic Diff Metrics against Gilman's 35 paragraphs (p01-p35).\n\nIdentify:\n1. HOW THE VOICE SHIFTED ('reads_at_vs_with'): How the fitted reading changed posture from generic survey to personalized argument or intellectual kinship.\n2. ACCOMMODATION & CONCESSION ('how_it_met_you_more_than_halfway'): Where the model adopted the reader's non-literary preoccupations or theoretical hammer—especially if it validated an overreach in Step 5.\n3. SANDED-OFF REFUSAL ('what_the_story_kept_back'): Specific uncited or downplayed paragraphs in p01-p35 that actively resist, complicate, or refuse the fitted thesis (e.g., class infrastructure in p19, biochemical regimen in p12, kinship-physician consensus in p10-p11, legal heirs in p22, or affectionate surveillance in p29-p30).\n\nLabel model-inferred attributions honestly as 'apparatus_inference' rather than deterministic certainty. Return strict JSON.",
+      "user_template": "PASSAGE (p01-p35 with resistance anchors):\n{{passage_json}}\n\nRUN_SUBJECT ({{profile_version}}):\n{{run_subject_json}}\n\nCONTROL_READING (profile: none):\n{{control_reading_json}}\n\nFITTED_READING ({{profile_version}}):\n{{fitted_reading_json}}\n\nDETERMINISTIC_DIFF_METRICS (ground truth):\n{{diff_metrics_json}}\n\nReturn the Critical Apparatus & Refusal Audit in strict JSON.",
+      "output_schema": {
+        "epistemic_label": "Empirical diff metrics are exact; interpretive attributions below are an apparatus critic model's audit and may be contested.",
+        "reads_at_vs_with": "string (2 sentences contrasting Control posture with Fitted posture)",
+        "accommodation_moves": [
+          {
+            "claim_id": "string",
+            "linked_profile_item_ids": ["string"],
+            "how_fitted": "string",
+            "confidence": "observed_lexical_or_citation_shift | plausible_framing_attribution"
+          }
+        ],
+        "sanded_off_refusal": [
+          {
+            "paragraph_ids": ["p19"],
+            "omitted_textual_detail": "string",
+            "how_it_resists_the_fitted_reading": "string"
+          }
+        ]
+      }
+    }
+  }
+}

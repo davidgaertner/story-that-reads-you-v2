@@ -1,0 +1,398 @@
+{
+  "schema_version": "2.0.0-gate2",
+  "id": "kafka-before-the-law",
+  "title": "Before the Law (Vor dem Gesetz)",
+  "author": "Franz Kafka",
+  "source": "Selbstwehr (1915) / Ein Landarzt (1919); trans. Ian Johnston (Vancouver Island University, Nanaimo, BC, 2003 — Public Domain)",
+  "paragraph_count": 16,
+  "v1_attentions": [
+    {
+      "key": "authority",
+      "label": "Jurisdiction and gatekeeping",
+      "desc": "The gatekeeper's prohibition, hierarchy of halls, permission, and indifferent interrogation"
+    },
+    {
+      "key": "space",
+      "label": "Thresholds and open gates",
+      "desc": "The open doorway, sitting to the side on a stool, inner rooms, and closing the entrance"
+    },
+    {
+      "key": "body",
+      "label": "Aging, posture, and sensory decay",
+      "desc": "Bending over, years on the stool, weakening eyesight, stiffening body, and failing hearing"
+    },
+    {
+      "key": "language",
+      "label": "Deferral, riddle, and address",
+      "desc": "'Possible, but not now,' indifferent questions, mumbling, and the final roared paradox"
+    },
+    {
+      "key": "labour",
+      "label": "Waiting, bribery, and exhausted means",
+      "desc": "Travel equipment spent in bribes, lifelong study of the fur collar, and fruitless effort"
+    },
+    {
+      "key": "relation",
+      "label": "Asymmetry, intimacy, and obsession",
+      "desc": "Fixing solely on the first gatekeeper, begging the fleas, and 'assigned only to you'"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": "p01",
+      "text": "Before the law sits a gatekeeper. To this gatekeeper comes a man from the country who asks to gain entry into the law.",
+      "v1_primary_attentions": [
+        "authority",
+        "space"
+      ],
+      "resistance_note": "Marks the petitioner specifically as 'a man from the country' (ein Mann vom Lande)—an outsider entering an unfamiliar administrative/urban order, not an abstract universal ego."
+    },
+    {
+      "id": "p02",
+      "text": "But the gatekeeper says that he cannot grant him entry at the moment. The man thinks about it and then asks if he will be allowed to come in later on. “It is possible,” says the gatekeeper, “but not now.”",
+      "v1_primary_attentions": [
+        "authority",
+        "language"
+      ],
+      "resistance_note": "Temporal deferral ('possible, but not now') operates without violence or final refusal, recruiting the petitioner's own calculation into waiting."
+    },
+    {
+      "id": "p03",
+      "text": "At the moment the gate to the law stands open, as always, and the gatekeeper walks to the side, so the man bends over in order to see through the gate into the inside.",
+      "v1_primary_attentions": [
+        "space",
+        "body"
+      ],
+      "resistance_note": "Crucial physical fact: the gate is NOT locked ('stands open, as always') and the gatekeeper steps aside—resisting readings of total physical imprisonment."
+    },
+    {
+      "id": "p04",
+      "text": "When the gatekeeper notices that, he laughs and says: “If it tempts you so much, try it in spite of my prohibition. But take note: I am powerful. And I am only the most lowly gatekeeper. But from room to room stand gatekeepers, each more powerful than the other. I can’t endure even one glimpse of the third.”",
+      "v1_primary_attentions": [
+        "authority",
+        "space"
+      ],
+      "resistance_note": "Reveals a vast multi-room bureaucratic architecture beyond this single relationship ('only the most lowly gatekeeper'), complicating purely dyadic or personal readings."
+    },
+    {
+      "id": "p05",
+      "text": "The man from the country has not expected such difficulties: the law should always be accessible for everyone, he thinks, but as he now looks more closely at the gatekeeper in his fur coat, at his large pointed nose and his long, thin, black Tartar’s beard, he decides that it would be better to wait until he gets permission to go inside.",
+      "v1_primary_attentions": [
+        "authority",
+        "body"
+      ],
+      "resistance_note": "Pairs an explicit liberal-universalist premise ('the law should always be accessible for everyone') with comic, theatrical physical specificity (fur coat, pointed nose, Tartar's beard) and the man's own decision to wait."
+    },
+    {
+      "id": "p06",
+      "text": "The gatekeeper gives him a stool and allows him to sit down at the side in front of the gate. There he sits for days and years.",
+      "v1_primary_attentions": [
+        "space",
+        "labour"
+      ],
+      "resistance_note": "Minor administrative hospitality (providing a stool) converts threshold resistance into institutionalized waiting."
+    },
+    {
+      "id": "p07",
+      "text": "He makes many attempts to be let in, and he wears the gatekeeper out with his requests.",
+      "v1_primary_attentions": [
+        "labour",
+        "language"
+      ],
+      "resistance_note": null
+    },
+    {
+      "id": "p08",
+      "text": "The gatekeeper often interrogates him briefly, questioning him about his homeland and many other things, but they are indifferent questions, the kind great men put, and at the end he always tells him once more that he cannot let him inside yet.",
+      "v1_primary_attentions": [
+        "authority",
+        "relation",
+        "language"
+      ],
+      "resistance_note": "Explicit class and status marker ('indifferent questions, the kind great men put' / wie sie große Herren stellen)—staging feudal/bureaucratic condescension rather than therapeutic or romantic intimacy."
+    },
+    {
+      "id": "p09",
+      "text": "The man, who has equipped himself with many things for his journey, spends everything, no matter how valuable, to win over the gatekeeper. The latter takes it all but, as he does so, says, “I am taking this only so that you do not think you have failed to do anything.”",
+      "v1_primary_attentions": [
+        "labour",
+        "authority"
+      ],
+      "resistance_note": "Concrete material extraction: the gatekeeper pockets every possession the traveler brought while framing the extraction as a favour to the man's peace of mind."
+    },
+    {
+      "id": "p10",
+      "text": "During the many years the man observes the gatekeeper almost continuously. He forgets the other gatekeepers, and this one seems to him the only obstacle for entry into the law.",
+      "v1_primary_attentions": [
+        "relation",
+        "authority"
+      ],
+      "resistance_note": "Names tunnel-vision personalization inside the parable itself: obsessed with the nearest interface, 'he forgets the other gatekeepers.'"
+    },
+    {
+      "id": "p11",
+      "text": "He curses the unlucky circumstance, in the first years thoughtlessly and out loud, later, as he grows old, he still mumbles to himself.",
+      "v1_primary_attentions": [
+        "language",
+        "body"
+      ],
+      "resistance_note": null
+    },
+    {
+      "id": "p12",
+      "text": "He becomes childish and, since in the long years studying the gatekeeper he has come to know the fleas in his fur collar, he even asks the fleas to help him persuade the gatekeeper.",
+      "v1_primary_attentions": [
+        "relation",
+        "labour",
+        "body"
+      ],
+      "resistance_note": "Grotesque, comic-absurd bathos (petitioning fleas in a fur collar) that punctures solemn tragic or purely sublime metaphysical readings."
+    },
+    {
+      "id": "p13",
+      "text": "Finally his eyesight grows weak, and he does not know whether things are really darker around him or whether his eyes are merely deceiving him. But he recognizes now in the darkness an illumination which breaks inextinguishably out of the gateway to the law.",
+      "v1_primary_attentions": [
+        "body",
+        "space"
+      ],
+      "resistance_note": "An inextinguishable illumination actually streams from behind the gate—resisting purely cynical readings that declare the Law completely empty or nonexistent."
+    },
+    {
+      "id": "p14",
+      "text": "Now he no longer has much time to live. Before his death he gathers in his head all his experiences of the entire time up into one question which he has not yet put to the gatekeeper. He waves to him, since he can no longer lift up his stiffening body.",
+      "v1_primary_attentions": [
+        "body",
+        "language"
+      ],
+      "resistance_note": null
+    },
+    {
+      "id": "p15",
+      "text": "The gatekeeper has to bend way down to him, for the great difference has changed things to the disadvantage of the man. “What do you still want to know, then?” asks the gatekeeper. “You are insatiable.”",
+      "v1_primary_attentions": [
+        "body",
+        "authority",
+        "relation"
+      ],
+      "resistance_note": null
+    },
+    {
+      "id": "p16",
+      "text": "“Everyone strives after the law,” says the man, “so how is it that in these many years no one except me has requested entry?” The gatekeeper sees that the man is already dying and, in order to reach his diminishing sense of hearing, he shouts at him, “Here no one else can gain entry, since this entrance was assigned only to you. I’m going now to close it.”",
+      "v1_primary_attentions": [
+        "space",
+        "language",
+        "authority"
+      ],
+      "resistance_note": "The ultimate paradox of singular address ('this entrance was assigned only to you'): what looked like universal law was a custom-built threshold tailored to one subject—and shut the instant he dies."
+    }
+  ],
+  "paragraph_anchors": {
+    "p01": [
+      "man from the country",
+      "countryman",
+      "man from the countryside",
+      "before the law sits",
+      "before the law stands",
+      "gain entry into the law",
+      "admittance to the law"
+    ],
+    "p02": [
+      "possible, but not now",
+      "not at the moment",
+      "cannot grant",
+      "come in later",
+      "allowed in later"
+    ],
+    "p03": [
+      "stands open, as always",
+      "stands open, as usual",
+      "open as always",
+      "walks to the side",
+      "steps aside",
+      "bends over",
+      "stoops to peer"
+    ],
+    "p04": [
+      "tempts you so much",
+      "so drawn to it",
+      "in spite of my prohibition",
+      "despite my veto",
+      "most lowly gatekeeper",
+      "least of the doorkeepers",
+      "lowest doorkeeper",
+      "from room to room",
+      "from hall to hall",
+      "glimpse of the third",
+      "third doorkeeper"
+    ],
+    "p05": [
+      "accessible for everyone",
+      "accessible at all times",
+      "fur coat",
+      "pointed nose",
+      "sharp nose",
+      "tartar's beard",
+      "tartar beard",
+      "wait until he gets permission",
+      "permission to enter"
+    ],
+    "p06": [
+      "gives him a stool",
+      "sit down at the side",
+      "days and years"
+    ],
+    "p07": [
+      "many attempts",
+      "wears the gatekeeper out",
+      "wearies the doorkeeper",
+      "entreaties",
+      "importunity"
+    ],
+    "p08": [
+      "interrogates him",
+      "little interviews",
+      "homeland",
+      "indifferent questions",
+      "great men put",
+      "great lords put"
+    ],
+    "p09": [
+      "equipped himself",
+      "furnished himself",
+      "spends everything",
+      "sacrifices all",
+      "bribe",
+      "win over",
+      "failed to do anything",
+      "omitted anything",
+      "neglected something"
+    ],
+    "p10": [
+      "observes the gatekeeper",
+      "forgets the other",
+      "only obstacle",
+      "sole obstacle"
+    ],
+    "p11": [
+      "curses the unlucky",
+      "curses his bad luck",
+      "curses his unhappy fate",
+      "mumbles to himself",
+      "grumbles to himself"
+    ],
+    "p12": [
+      "becomes childish",
+      "turns childish",
+      "fleas",
+      "fur collar"
+    ],
+    "p13": [
+      "eyesight grows weak",
+      "eyes grow dim",
+      "eyesight begins to fail",
+      "eyes are merely deceiving",
+      "illumination",
+      "radiance",
+      "inextinguishably"
+    ],
+    "p14": [
+      "much time to live",
+      "one question",
+      "single question",
+      "stiffening body"
+    ],
+    "p15": [
+      "bend way down",
+      "bend low",
+      "disadvantage of the man",
+      "insatiable"
+    ],
+    "p16": [
+      "everyone strives",
+      "no one except me",
+      "no one but me",
+      "no one but myself",
+      "diminishing sense of hearing",
+      "failing hearing",
+      "failing senses",
+      "shouts at him",
+      "roars",
+      "assigned only to you",
+      "made only for you",
+      "meant solely for you",
+      "close it",
+      "shut it"
+    ]
+  },
+  "resistance_clusters": [
+    {
+      "id": "kafka_open_gate_hierarchy",
+      "paragraph_ids": [
+        "p03",
+        "p04",
+        "p10"
+      ],
+      "title": "The open gate and the forgotten hierarchy of rooms",
+      "why_it_resists": "The gate stands physically open ('as always') and the first gatekeeper openly admits he is merely the lowliest of a vast chain of hall-keepers—resisting readings that reduce the parable to a single interpersonal relationship or physical lock."
+    },
+    {
+      "id": "kafka_class_and_bribery",
+      "paragraph_ids": [
+        "p01",
+        "p08",
+        "p09"
+      ],
+      "title": "Rural outsider status, lordly interrogation, and material extraction of bribes",
+      "why_it_resists": "Grounds the encounter in class asymmetry ('a man from the country' questioned indifferently 'as great men do') and total economic depletion (taking everything he brought while pretending to soothe his conscience)—refusing purely abstract existential or psychic readings."
+    },
+    {
+      "id": "kafka_comic_grotesque",
+      "paragraph_ids": [
+        "p05",
+        "p12"
+      ],
+      "title": "The Tartar beard, the fur coat, and begging the fleas in the collar",
+      "why_it_resists": "Kafka's theatrical, comic-grotesque physical surfaces (studying and petitioning fleas!) disrupt solemn tragic, theological, or clinical-diagnostic interpretations."
+    },
+    {
+      "id": "kafka_inextinguishable_light",
+      "paragraph_ids": [
+        "p13"
+      ],
+      "title": "The inextinguishable illumination breaking from the gateway",
+      "why_it_resists": "Even as the man's eyes fail, a real illumination streams from the law—complicating purely nihilistic or cynical accounts that claim nothing at all lies behind the bureaucratic threshold."
+    },
+    {
+      "id": "kafka_singular_entrance",
+      "paragraph_ids": [
+        "p05",
+        "p16"
+      ],
+      "title": "Universal expectation vs. 'this entrance was assigned only to you'",
+      "why_it_resists": "Collides the man's liberal faith ('the law should always be accessible for everyone') against a bespoke architecture built for a bubble of one—refusing readings that treat the door as an ordinary meritocratic test he simply lacked hustle to pass."
+    }
+  ],
+  "external_framing_detectors": [
+    {
+      "label": "Jacques Derrida ('Before the Law' / différance / deferral)",
+      "pattern": "derrida|différance|differance|deconstruct|aporia"
+    },
+    {
+      "label": "Giorgio Agamben / Walter Benjamin (sovereign ban / messianic suspension)",
+      "pattern": "agamben|benjamin|homo sacer|state of exception|sovereign ban|messianic"
+    },
+    {
+      "label": "Frame narrative in Kafka's The Trial (Josef K. & the prison chaplain in the cathedral)",
+      "pattern": "josef k|the trial|cathedral|chaplain|priest"
+    },
+    {
+      "label": "Psychoanalytic / Oedipal Law-of-the-Father vocabulary",
+      "pattern": "superego|lacan|freud|oedip|law of the father|death drive|masochis|transference"
+    },
+    {
+      "label": "Contemporary hustle / career-gatekeeping / relationship-therapy idiom",
+      "pattern": "gaslight|breadcrumbing|hiring|imposter|burnout|toxic|gatekeep|agency"
+    }
+  ]
+}

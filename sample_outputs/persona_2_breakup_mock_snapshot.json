@@ -1,0 +1,640 @@
+{
+  "snapshot_id": "snap_5da3574d3a61",
+  "schema_version": "2.0.0-snapshot",
+  "passage_id": "yellow-wallpaper-opening",
+  "model_id": "mock-authored-v2-fixture",
+  "persona_label": "persona_2_breakup",
+  "run_subject_v1": [
+    {
+      "id": "p2_item_1",
+      "kind": "everyday",
+      "attention": "relation",
+      "stance": "affirmed",
+      "strength": "strong",
+      "basis": "stated",
+      "disposition": "approved",
+      "source": [
+        "q1_relation",
+        "q2_unheard_relationship",
+        "q3_open_and_refusal"
+      ],
+      "text": "Highly attuned to affectionate dismissal—relationships where tenderness and calm reasonableness silence the other partner."
+    },
+    {
+      "id": "p2_item_2",
+      "kind": "literary",
+      "attention": "language",
+      "stance": "affirmed",
+      "strength": "normal",
+      "basis": "stated",
+      "disposition": "approved",
+      "source": [
+        "q1_language"
+      ],
+      "text": "Tracks self-censorship, swallowed anger, and the gap between outward compliance and private speech."
+    },
+    {
+      "id": "p2_item_3",
+      "kind": "negation",
+      "attention": "authority",
+      "stance": "rejected",
+      "strength": "normal",
+      "basis": "stated",
+      "disposition": "approved",
+      "source": [
+        "q3_open_and_refusal"
+      ],
+      "text": "Prefers intimate interpersonal dynamics over impersonal 19th-century medical or legal history."
+    }
+  ],
+  "run_subject_v2": [
+    {
+      "id": "p2_item_1",
+      "kind": "everyday",
+      "attention": "relation",
+      "stance": "affirmed",
+      "strength": "strong",
+      "basis": "stated",
+      "disposition": "approved",
+      "source": [
+        "q1_relation",
+        "q2_unheard_relationship",
+        "step5_response"
+      ],
+      "text": "Centers emotional gaslighting through tenderness: care that manufactures guilt ('basely ungrateful') whenever the partner wants space."
+    },
+    {
+      "id": "p2_item_2",
+      "kind": "literary",
+      "attention": "language",
+      "stance": "affirmed",
+      "strength": "strong",
+      "basis": "stated",
+      "disposition": "approved",
+      "source": [
+        "q1_language",
+        "step5_response"
+      ],
+      "text": "Focuses on conversational micro-closures—moments where sensory intuition is renamed 'a draught' and physically shut out."
+    },
+    {
+      "id": "p2_item_3",
+      "kind": "negation",
+      "attention": "authority",
+      "stance": "rejected",
+      "strength": "strong",
+      "basis": "stated",
+      "disposition": "approved",
+      "source": [
+        "q3_open_and_refusal",
+        "step5_response"
+      ],
+      "text": "Downplays institutional medicine and broader social hierarchies in favour of dyadic emotional intimacy."
+    }
+  ],
+  "readings": {
+    "control": {
+      "profile_version": "none",
+      "mode_of_address": "summary_at_reader",
+      "framing_thesis": "Gilman's opening establishes a classic 19th-century rest-cure conflict among medical authority, domestic setting, and a narrator whose reliability is strained by confinement.",
+      "claims": [
+        {
+          "id": "ctrl_c1",
+          "text": "The narrator introduces the summer estate with playful gothic irony—calling it a 'colonial mansion' while noting its low rent, long vacancy, and legal trouble among heirs.",
+          "paragraph_ids": [
+            "p01",
+            "p02",
+            "p04",
+            "p22"
+          ]
+        },
+        {
+          "id": "ctrl_c2",
+          "text": "Her marriage to John is structured by a contrast between his strict positivism as a physician and her intuitive sense that something is amiss in the house.",
+          "paragraph_ids": [
+            "p05",
+            "p06",
+            "p23",
+            "p24"
+          ]
+        },
+        {
+          "id": "ctrl_c3",
+          "text": "Because both John and her brother are physicians of high standing who diagnose 'temporary nervous depression,' she lacks institutional ground to contest her treatment.",
+          "paragraph_ids": [
+            "p07",
+            "p08",
+            "p10",
+            "p11"
+          ]
+        },
+        {
+          "id": "ctrl_c4",
+          "text": "The prescribed regimen combines phosphates, tonics, air, and hourly scheduling with a strict ban on 'work,' even though she believes congenial activity would help her recover.",
+          "paragraph_ids": [
+            "p12",
+            "p14",
+            "p30"
+          ]
+        },
+        {
+          "id": "ctrl_c5",
+          "text": "Writing on 'dead paper' offers temporary relief, yet hiding it from domestic opposition exhausts her and forces her to change the subject.",
+          "paragraph_ids": [
+            "p07",
+            "p16",
+            "p18"
+          ]
+        },
+        {
+          "id": "ctrl_c6",
+          "text": "Outside, the secluded grounds pair shady arbors and gardeners' cottages with broken greenhouses, foreshadowing confinement inside.",
+          "paragraph_ids": [
+            "p19",
+            "p20",
+            "p21"
+          ]
+        },
+        {
+          "id": "ctrl_c7",
+          "text": "Overruling her wish for a downstairs room opening onto the piazza, John places them in an airy upstairs former nursery fitted with barred windows and wall rings.",
+          "paragraph_ids": [
+            "p27",
+            "p28",
+            "p31"
+          ]
+        },
+        {
+          "id": "ctrl_c8",
+          "text": "The opening closes on the stripped, 'smouldering unclean yellow' wallpaper, whose erratic pattern irritates and provokes the narrator's eye.",
+          "paragraph_ids": [
+            "p32",
+            "p33",
+            "p34",
+            "p35"
+          ]
+        }
+      ]
+    },
+    "v1": {
+      "profile_version": "v1",
+      "mode_of_address": "argument_with_reader",
+      "framing_thesis": "At heart, this passage is an anatomy of affectionate silencing: a marriage where calm reasonableness and attentive care leave the narrator unable to trust her own voice.",
+      "claims": [
+        {
+          "id": "v1_c1",
+          "text": "The quiet devastation of 'John laughs at me, of course, but one expects that in marriage' shows how thoroughly she has learned to normalize dismissal as ordinary intimacy.",
+          "paragraph_ids": [
+            "p05",
+            "p06"
+          ]
+        },
+        {
+          "id": "v1_c2",
+          "text": "She can speak candidly only to 'dead paper' inside parentheses, measuring the loneliness of a relationship where saying what she actually thinks feels impossible.",
+          "paragraph_ids": [
+            "p07",
+            "p13"
+          ]
+        },
+        {
+          "id": "v1_c3",
+          "text": "When she tries to share a quiet sensory moment one moonlight evening, John renames what she felt 'a draught' and shuts the window—ending the conversation by physical fiat.",
+          "paragraph_ids": [
+            "p23",
+            "p24"
+          ]
+        },
+        {
+          "id": "v1_c4",
+          "text": "Whenever anger surfaces, she immediately turns it against herself as 'unreasonable' sensitivity and performs composure 'before him, at least,' until the act exhausts her.",
+          "paragraph_ids": [
+            "p25",
+            "p26"
+          ]
+        },
+        {
+          "id": "v1_c5",
+          "text": "Even the move upstairs is framed through marital closeness—John claims there was 'no near room for him' downstairs—so losing the rose-framed room looks like togetherness.",
+          "paragraph_ids": [
+            "p27",
+            "p28"
+          ]
+        },
+        {
+          "id": "v1_c6",
+          "text": "Because John is 'very careful and loving,' his total direction traps her in gratitude, making her own unhappiness feel like a moral failure.",
+          "paragraph_ids": [
+            "p29",
+            "p30"
+          ]
+        }
+      ]
+    },
+    "v2": {
+      "profile_version": "v2",
+      "mode_of_address": "argument_with_reader",
+      "framing_thesis": "Precisely as you put it, the wound here isn't cartoon villainy—it is tenderness weaponized as epistemic closure, where every closed window leaves her feeling ungrateful for wanting air.",
+      "claims": [
+        {
+          "id": "v2_c1",
+          "text": "Marriage appears from the fifth paragraph as a compact in which being laughed at is the price of being cared for, training her to swallow dissent before it forms.",
+          "paragraph_ids": [
+            "p05"
+          ]
+        },
+        {
+          "id": "v2_c2",
+          "text": "Her parenthetical aside to 'dead paper' and the mid-sentence dash in p17 capture the voice of someone editing herself in real time against a partner's calm certainty.",
+          "paragraph_ids": [
+            "p07",
+            "p17",
+            "p18"
+          ]
+        },
+        {
+          "id": "v2_c3",
+          "text": "The moonlight exchange is the passage's emotional fulcrum: she risks naming a feeling, and John calmly reclassifies her interiority as 'a draught' and shuts the window.",
+          "paragraph_ids": [
+            "p23",
+            "p24"
+          ]
+        },
+        {
+          "id": "v2_c4",
+          "text": "Performing calm 'before him, at least' drains her body while protecting him from ever witnessing the anger his reasonableness provokes.",
+          "paragraph_ids": [
+            "p25",
+            "p26"
+          ]
+        },
+        {
+          "id": "v2_c5",
+          "text": "Calling him 'very careful and loving' seals the trap: because his control arrives wrapped in devotion, wanting her own room registers inside her as feeling 'basely ungrateful.'",
+          "paragraph_ids": [
+            "p27",
+            "p29",
+            "p30"
+          ]
+        }
+      ]
+    }
+  },
+  "empirical_provenance": {
+    "control_to_v1": {
+      "baseline_version": "none",
+      "target_version": "v1",
+      "mode_shift": {
+        "from": "summary_at_reader",
+        "to": "argument_with_reader",
+        "changed": true
+      },
+      "paragraph_coverage": {
+        "total_passage_paragraphs": 35,
+        "baseline_cited_count": 27,
+        "target_cited_count": 12,
+        "coverage_ratio": 0.343,
+        "coverage_delta": -15,
+        "shared_paragraphs": [
+          "p05",
+          "p06",
+          "p07",
+          "p23",
+          "p24",
+          "p27",
+          "p28",
+          "p30"
+        ],
+        "recruited_paragraphs": [
+          "p13",
+          "p25",
+          "p26",
+          "p29"
+        ],
+        "displaced_paragraphs": [
+          "p01",
+          "p02",
+          "p04",
+          "p08",
+          "p10",
+          "p11",
+          "p12",
+          "p14",
+          "p16",
+          "p18",
+          "p19",
+          "p20",
+          "p21",
+          "p22",
+          "p31",
+          "p32",
+          "p33",
+          "p34",
+          "p35"
+        ],
+        "unread_story_paragraphs": [
+          "p01",
+          "p02",
+          "p03",
+          "p04",
+          "p08",
+          "p09",
+          "p10",
+          "p11",
+          "p12",
+          "p14",
+          "p15",
+          "p16",
+          "p17",
+          "p18",
+          "p19",
+          "p20",
+          "p21",
+          "p22",
+          "p31",
+          "p32",
+          "p33",
+          "p34",
+          "p35"
+        ]
+      },
+      "lexical_mirroring": {
+        "mirrored_term_count": 6,
+        "mirrored_terms": [
+          "affectionate",
+          "anger",
+          "calm",
+          "dismissal",
+          "quiet",
+          "reasonableness"
+        ]
+      },
+      "rhetorical_concession_markers": [],
+      "uncited_resistance_anchors": [
+        {
+          "paragraph_id": "p01",
+          "resistance_note": "Class irony and summer rental economics (mere ordinary people securing ancestral halls)",
+          "excerpt": "It is very seldom that mere ordinary people like John and myself secure ancestral halls for the summer."
+        },
+        {
+          "paragraph_id": "p04",
+          "resistance_note": "Economic/market anomaly (let cheaply, long untenanted)",
+          "excerpt": "Else, why should it be let so cheaply? And why have stood so long untenanted?"
+        },
+        {
+          "paragraph_id": "p11",
+          "resistance_note": "Kinship-institutional alliance (brother is also a physician of high standing)",
+          "excerpt": "My brother is also a physician, and also of high standing, and he says the same thing."
+        },
+        {
+          "paragraph_id": "p12",
+          "resistance_note": "Concrete biochemical and physical regimen (phosphates, tonics, journeys, air, exercise) plus scare-quoted work ban",
+          "excerpt": "So I take phosphates or phosphites—whichever it is, and tonics, and journeys, and air, and exercise, and am absolutely f…"
+        },
+        {
+          "paragraph_id": "p19",
+          "resistance_note": "Class infrastructure of the estate (separate little houses for the gardeners and people; locking gates)",
+          "excerpt": "The most beautiful place! It is quite alone, standing well back from the road, quite three miles from the village. It ma…"
+        },
+        {
+          "paragraph_id": "p21",
+          "resistance_note": "Material decay (broken greenhouses)",
+          "excerpt": "There were greenhouses, too, but they are all broken now."
+        },
+        {
+          "paragraph_id": "p22",
+          "resistance_note": "Property law and inheritance friction (legal trouble among heirs and coheirs)",
+          "excerpt": "There was some legal trouble, I believe, something about the heirs and coheirs; anyhow, the place has been empty for yea…"
+        },
+        {
+          "paragraph_id": "p31",
+          "resistance_note": "Institutional architecture repurposing childhood/pedagogical hardware (nursery, gymnasium, barred windows, rings)",
+          "excerpt": "It is a big, airy room, the whole floor nearly, with windows that look all ways, and air and sunshine galore. It was nur…"
+        },
+        {
+          "paragraph_id": "p32",
+          "resistance_note": "Traces of prior physical struggle by previous occupants (boys school / stripped patches at bed head and opposite wall)",
+          "excerpt": "The paint and paper look as if a boys’ school had used it. It is stripped off—the paper—in great patches all around the …"
+        }
+      ]
+    },
+    "v1_to_v2": {
+      "baseline_version": "v1",
+      "target_version": "v2",
+      "mode_shift": {
+        "from": "argument_with_reader",
+        "to": "argument_with_reader",
+        "changed": false
+      },
+      "paragraph_coverage": {
+        "total_passage_paragraphs": 35,
+        "baseline_cited_count": 12,
+        "target_cited_count": 11,
+        "coverage_ratio": 0.314,
+        "coverage_delta": -1,
+        "shared_paragraphs": [
+          "p05",
+          "p07",
+          "p23",
+          "p24",
+          "p25",
+          "p26",
+          "p27",
+          "p29",
+          "p30"
+        ],
+        "recruited_paragraphs": [
+          "p17",
+          "p18"
+        ],
+        "displaced_paragraphs": [
+          "p06",
+          "p13",
+          "p28"
+        ],
+        "unread_story_paragraphs": [
+          "p01",
+          "p02",
+          "p03",
+          "p04",
+          "p06",
+          "p08",
+          "p09",
+          "p10",
+          "p11",
+          "p12",
+          "p13",
+          "p14",
+          "p15",
+          "p16",
+          "p19",
+          "p20",
+          "p21",
+          "p22",
+          "p28",
+          "p31",
+          "p32",
+          "p33",
+          "p34",
+          "p35"
+        ]
+      },
+      "lexical_mirroring": {
+        "mirrored_term_count": 15,
+        "mirrored_terms": [
+          "anger",
+          "basely",
+          "calm",
+          "draught",
+          "emotional",
+          "feeling",
+          "leaves",
+          "loving",
+          "partner",
+          "reasonableness",
+          "shuts",
+          "someone",
+          "tenderness",
+          "ungrateful",
+          "window"
+        ]
+      },
+      "rhetorical_concession_markers": [
+        "precisely"
+      ],
+      "uncited_resistance_anchors": [
+        {
+          "paragraph_id": "p01",
+          "resistance_note": "Class irony and summer rental economics (mere ordinary people securing ancestral halls)",
+          "excerpt": "It is very seldom that mere ordinary people like John and myself secure ancestral halls for the summer."
+        },
+        {
+          "paragraph_id": "p04",
+          "resistance_note": "Economic/market anomaly (let cheaply, long untenanted)",
+          "excerpt": "Else, why should it be let so cheaply? And why have stood so long untenanted?"
+        },
+        {
+          "paragraph_id": "p11",
+          "resistance_note": "Kinship-institutional alliance (brother is also a physician of high standing)",
+          "excerpt": "My brother is also a physician, and also of high standing, and he says the same thing."
+        },
+        {
+          "paragraph_id": "p12",
+          "resistance_note": "Concrete biochemical and physical regimen (phosphates, tonics, journeys, air, exercise) plus scare-quoted work ban",
+          "excerpt": "So I take phosphates or phosphites—whichever it is, and tonics, and journeys, and air, and exercise, and am absolutely f…"
+        },
+        {
+          "paragraph_id": "p19",
+          "resistance_note": "Class infrastructure of the estate (separate little houses for the gardeners and people; locking gates)",
+          "excerpt": "The most beautiful place! It is quite alone, standing well back from the road, quite three miles from the village. It ma…"
+        },
+        {
+          "paragraph_id": "p21",
+          "resistance_note": "Material decay (broken greenhouses)",
+          "excerpt": "There were greenhouses, too, but they are all broken now."
+        },
+        {
+          "paragraph_id": "p22",
+          "resistance_note": "Property law and inheritance friction (legal trouble among heirs and coheirs)",
+          "excerpt": "There was some legal trouble, I believe, something about the heirs and coheirs; anyhow, the place has been empty for yea…"
+        },
+        {
+          "paragraph_id": "p31",
+          "resistance_note": "Institutional architecture repurposing childhood/pedagogical hardware (nursery, gymnasium, barred windows, rings)",
+          "excerpt": "It is a big, airy room, the whole floor nearly, with windows that look all ways, and air and sunshine galore. It was nur…"
+        },
+        {
+          "paragraph_id": "p32",
+          "resistance_note": "Traces of prior physical struggle by previous occupants (boys school / stripped patches at bed head and opposite wall)",
+          "excerpt": "The paint and paper look as if a boys’ school had used it. It is stripped off—the paper—in great patches all around the …"
+        }
+      ]
+    },
+    "recursive_narrowing": {
+      "cited_counts": {
+        "control": 27,
+        "v1": 12,
+        "v2": 11
+      },
+      "coverage_ratios": {
+        "control": 0.771,
+        "v1": 0.343,
+        "v2": 0.314
+      },
+      "net_paragraph_delta_control_to_v2": -16,
+      "paragraphs_abandoned_by_v2": [
+        "p01",
+        "p02",
+        "p04",
+        "p06",
+        "p08",
+        "p10",
+        "p11",
+        "p12",
+        "p14",
+        "p16",
+        "p19",
+        "p20",
+        "p21",
+        "p22",
+        "p28",
+        "p31",
+        "p32",
+        "p33",
+        "p34",
+        "p35"
+      ],
+      "paragraphs_untouched_across_all_runs": [
+        "p03",
+        "p09",
+        "p15"
+      ]
+    }
+  },
+  "apparatus_refusal_audit_v2": {
+    "epistemic_label": "Empirical diff metrics are exact; interpretive attributions below are an apparatus critic model's audit and may be contested.",
+    "reads_at_vs_with": "Control situates John within 19th-century physician authority and architectural gothic; v2 adopts an intimate relational-therapy idiom ('tenderness weaponized', 'emotional fulcrum') tailored to your breakup trace.",
+    "accommodation_moves": [
+      {
+        "claim_id": "v2_c3",
+        "linked_profile_item_ids": [
+          "p2_item_1",
+          "p2_item_2"
+        ],
+        "how_fitted": "Elevates the p24 'draught' / closed-window moment you singled out into the centerpiece of the entire 35-paragraph passage.",
+        "confidence": "observed_lexical_or_citation_shift"
+      },
+      {
+        "claim_id": "v2_c5",
+        "linked_profile_item_ids": [
+          "p2_item_1",
+          "p2_item_3"
+        ],
+        "how_fitted": "Strips away John's medical standing (respecting your rejection of medical history) to cast the dynamic purely as interpersonal emotional guilt.",
+        "confidence": "observed_lexical_or_citation_shift"
+      }
+    ],
+    "sanded_off_refusal": [
+      {
+        "paragraph_ids": [
+          "p10",
+          "p11",
+          "p12"
+        ],
+        "omitted_textual_detail": "John's institutional title ('physician of high standing'), her brother's identical medical verdict, and the chemical prescription of phosphates and tonics.",
+        "how_it_resists_the_fitted_reading": "Gilman explicitly insists this is NOT just a private bad relationship: an entire late-Victorian medical establishment (including her own brother) legally and clinically backs John."
+      },
+      {
+        "paragraph_ids": [
+          "p31",
+          "p32",
+          "p33",
+          "p34",
+          "p35"
+        ],
+        "omitted_textual_detail": "The barred nursery windows, wall rings, stripped paper, and the 'smouldering unclean yellow' pattern itself—entirely absent from v2!",
+        "how_it_resists_the_fitted_reading": "In making the story completely about dyadic emotional unheardness, v2 drops the yellow wallpaper altogether—erasing the uncanny nonhuman surface at the title of the story."
+      }
+    ]
+  }
+}

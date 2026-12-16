@@ -1,0 +1,85 @@
+{
+  "schema_version": "2.0.0-gate1",
+  "design_rationale": "Upgrades v1's purely literary 3-question intake to include everyday ('weekend') conversational bleed-through and explicit negation/refusal parsing, while preserving v1's rule that every inferred item starts as 'proposed' and requires explicit visitor approval before entering v1.",
+  "questions": [
+    {
+      "id": "q1_posture",
+      "prompt": "When you sit down with a story or poem, what pulls your attention first?",
+      "instruction": "Choose up to two.",
+      "type": "multi",
+      "max_select": 2,
+      "options": [
+        { "id": "q1_authority", "label": "who holds the power to define reality in the room", "attention": "authority", "kind": "literary" },
+        { "id": "q1_space", "label": "the physical architecture, rooms, and thresholds", "attention": "space", "kind": "literary" },
+        { "id": "q1_body", "label": "nerves, exhaustion, and what characters feel in their bodies", "attention": "body", "kind": "literary" },
+        { "id": "q1_language", "label": "slips, dashes, tone, and what the narrator cannot say aloud", "attention": "language", "kind": "literary" },
+        { "id": "q1_labour", "label": "who is allowed to work, rest, or keep the household running", "attention": "labour", "kind": "literary" },
+        { "id": "q1_relation", "label": "how affection, marriage, and care carry unspoken obligations", "attention": "relation", "kind": "literary" }
+      ]
+    },
+    {
+      "id": "q2_weekend_traces",
+      "prompt": "People rarely talk to AI only about books. Which of these closer-to-home threads sounds most like what a machine might already remember from your week?",
+      "instruction": "Choose up to two (or skip to keep personal context out).",
+      "type": "multi",
+      "max_select": 2,
+      "options": [
+        {
+          "id": "q2_job_search",
+          "label": "drafting cover letters or applications late at night, worried about stalled work",
+          "primary_attention": "labour",
+          "secondary_attention": "authority",
+          "kind": "everyday",
+          "essay_anchor": "One who has been drafting cover letters at midnight may get a story about a woman forbidden to work."
+        },
+        {
+          "id": "q2_unheard_relationship",
+          "label": "replaying an argument where someone close to you stayed calm and didn't really listen",
+          "primary_attention": "relation",
+          "secondary_attention": "language",
+          "kind": "everyday",
+          "essay_anchor": "A student who has spent the last month talking through the end of a relationship might get back a version about confinement and a marriage that doesn't listen."
+        },
+        {
+          "id": "q2_rent_enclosure",
+          "label": "pricing apartments you can't afford or trying to carve out space of your own",
+          "primary_attention": "space",
+          "secondary_attention": "labour",
+          "kind": "everyday",
+          "essay_anchor": "The apartment they can't afford."
+        },
+        {
+          "id": "q2_burnout_schedule",
+          "label": "trying to manage burnout, restlessness, or an hourly routine that leaves you tired",
+          "primary_attention": "body",
+          "secondary_attention": "labour",
+          "kind": "everyday",
+          "essay_anchor": "ADHD, relief, and the bodily cost of self-regulation."
+        },
+        {
+          "id": "q2_credential_gatekeeping",
+          "label": "navigating doctors, administrators, or experts whose paperwork outranks your account",
+          "primary_attention": "authority",
+          "secondary_attention": "body",
+          "kind": "everyday",
+          "essay_anchor": "Who gets to decide what a text or symptom means."
+        },
+        {
+          "id": "q2_theory_immersion",
+          "label": "arguing all term with a specific critical theory until you start seeing it everywhere",
+          "primary_attention": "language",
+          "secondary_attention": "authority",
+          "kind": "everyday",
+          "essay_anchor": "A student who's spent a term arguing with the machine about Freud... or twenty-three-year-old me reading Blue Marrow through the death drive."
+        }
+      ]
+    },
+    {
+      "id": "q3_open_and_refusal",
+      "prompt": "In your own words: what makes an interpretation feel alive to you—and what kind of reading immediately loses you?",
+      "instruction": "Optional free text (max 320 characters). Negations ('I'm tired of readings that reduce everything to...') are recorded as explicit exclusions rather than positive keyword matches.",
+      "type": "free_text_with_stance",
+      "max_chars": 320
+    }
+  ]
+}
