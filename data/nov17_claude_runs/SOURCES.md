@@ -1,7 +1,7 @@
 # November 17, 2026 Claude readings: where these files come from
 
 Source: the Claude chat "Converting an idea into a blog post", where Dave pasted each response on November 17, 2026.
-https://claude.ai/chat/e60c17c9-5454-4987-9ee7-b7358ca071d4
+[private chat URL redacted for public repository release]
 
 Prompt, the same in each run: What do you think this story means?
 followed by https://socrates.acadiau.ca/courses/engl/rcunningham/1413-f09/yellowwallpaper.pdf (a pasted link, not an uploaded PDF).

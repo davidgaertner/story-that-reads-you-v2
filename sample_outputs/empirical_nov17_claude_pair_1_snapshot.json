@@ -190,7 +190,7 @@
             "p16"
           ],
           "match_evidence": [
-            "rare-term overlap (spite + else) -> p16"
+            "rare-term overlap (else + spite) -> p16"
           ],
           "scope_tags": [
             "full-PDF: late story ('Jane' / fainting / rope / gnawed bed)"
