@@ -300,7 +300,59 @@
       }
     }
 
+    /* Projector / Lecture Hall Mode */
+    .projector-toggle-btn.active {
+      background: var(--rust);
+      color: #fbf8f2;
+      border-color: var(--rust);
+    }
+
+    html.projector-root {
+      font-size: 108%;
+    }
+
+    body.projector-mode {
+      background: #fdfbf7;
+    }
+
+    body.projector-mode .shell {
+      max-width: 96vw;
+      padding: 0.9rem 1.25rem 1.5rem;
+    }
+
+    body.projector-mode .trace-masthead {
+      padding-bottom: 0.65rem;
+      margin-bottom: 0.75rem;
+    }
+
+    body.projector-mode .trace-masthead .apparatus-label,
+    body.projector-mode #teacher-orientation-bar,
+    body.projector-mode #import-snapshot-btn,
+    body.projector-mode footer.shell {
+      display: none !important;
+    }
+
+    body.projector-mode .corpus-bar {
+      padding: 0.45rem 0.75rem;
+      margin-bottom: 0.75rem;
+      border-color: #111214;
+    }
+
+    body.projector-mode .card,
+    body.projector-mode .card-elevated {
+      border-color: #2b2622;
+      background: #ffffff;
+    }
+
+    body.projector-mode .matrix-cell,
+    body.projector-mode .heatmap-cell {
+      min-height: 1.55rem;
+    }
+
     @media print {
+      .projector-toggle-btn {
+        display: none !important;
+      }
       body.printing-protocol .trace-masthead .mode-tabs,
       body.printing-protocol #snapshot-file-input,
       body.printing-protocol #corpus-selector-bar,
@@ -817,8 +869,11 @@
           class="hidden"
           onchange="handleSnapshotFileInput(this.files)"
         />
-        <button type="button" onclick="triggerSnapshotImport()" class="btn-secondary" title="Load live *_snapshot.json files from v2/sample_outputs">
+        <button type="button" id="import-snapshot-btn" onclick="triggerSnapshotImport()" class="btn-secondary" title="Load live *_snapshot.json files from v2/sample_outputs">
           Import Snapshot JSON
+        </button>
+        <button type="button" id="projector-mode-btn" onclick="toggleProjectorMode()" class="btn-secondary projector-toggle-btn" aria-pressed="false" title="Toggle wide-screen high-contrast Projector Mode (Shortcut: P; Esc to exit)">
+          Projector Mode
         </button>
       </div>
     </header>
@@ -840,7 +895,7 @@
   <footer class="shell" style="padding-top: 0; flex-grow: 0;">
     <div class="trace-footer apparatus-label space-y-2">
       <div>
-        No API · Nothing pasted or typed leaves this browser · Two Public-Domain Control Texts: Gilman (<code class="font-mono">p01</code>–<code class="font-mono">p35</code>) &amp; Kafka (<code class="font-mono">p01</code>–<code class="font-mono">p16</code>).
+        No API · Nothing pasted or typed leaves this browser · Three Public-Domain Control Texts: Gilman (<code class="font-mono">p01</code>–<code class="font-mono">p35</code>), Kafka (<code class="font-mono">p01</code>–<code class="font-mono">p16</code>) &amp; Johnson (<code class="font-mono">p01</code>–<code class="font-mono">p32</code>).
       </div>
       <div class="flex flex-wrap items-center justify-between gap-3">
         <div>
@@ -1184,6 +1239,7 @@ const state = {
   matrixFilter: 'all', // 'all' | 'students' | 'fixtures'
   matrixStage: 'v2', // 'v2' | 'v1' | 'control'
   matrixSpotlightPid: null,
+  projectorMode: false,
   showPasteboardJsonDrawer: false,
   pasteboardRawJsonText: '',
   confirmClearStudents: false,
@@ -5545,6 +5601,9 @@ function syncUrlHashFromState() {
     if (state.viewMode === 'matrix' && state.matrixSpotlightPid) {
       params.set('spot', state.matrixSpotlightPid);
     }
+    if (state.projectorMode) {
+      params.set('projector', '1');
+    }
     const nextHash = '#' + params.toString();
     if (window.location.hash !== nextHash) {
       window.history.replaceState(null, '', nextHash);
@@ -5585,6 +5644,12 @@ function applyUrlHashToState() {
     const spot = params.get('spot');
     if (spot && /^p\d{2}$/i.test(spot)) {
       state.matrixSpotlightPid = spot.toLowerCase();
+    }
+    const proj = params.get('projector');
+    if (proj === '1' || proj === 'true') {
+      state.projectorMode = true;
+    } else if (proj === '0' || proj === 'false') {
+      state.projectorMode = false;
     }
   } finally {
     __suppressHashSync = false;
@@ -5762,13 +5827,47 @@ function exportHeatmapPng() {
   img.src = url;
 }
 
+function syncProjectorModeUI() {
+  const on = !!state.projectorMode;
+  document.documentElement.classList.toggle('projector-root', on);
+  document.body.classList.toggle('projector-mode', on);
+  const btn = document.getElementById('projector-mode-btn');
+  if (btn) {
+    btn.classList.toggle('active', on);
+    btn.setAttribute('aria-pressed', on ? 'true' : 'false');
+    btn.textContent = on ? 'Exit Projector' : 'Projector Mode';
+  }
+}
+
+function toggleProjectorMode(forceState) {
+  state.projectorMode = typeof forceState === 'boolean' ? forceState : !state.projectorMode;
+  syncProjectorModeUI();
+  syncUrlHashFromState();
+  showToast(state.projectorMode ? 'Projector Mode on (press P or Esc to exit).' : 'Projector Mode off.');
+}
+
+window.addEventListener('keydown', (e) => {
+  const tag = (e.target && e.target.tagName) ? e.target.tagName.toLowerCase() : '';
+  const inEditable = tag === 'input' || tag === 'textarea' || tag === 'select' || (e.target && e.target.isContentEditable);
+  if (inEditable) return;
+  if (e.key === 'Escape' && state.projectorMode) {
+    toggleProjectorMode(false);
+    return;
+  }
+  if ((e.key === 'p' || e.key === 'P') && !e.metaKey && !e.ctrlKey && !e.altKey) {
+    toggleProjectorMode();
+  }
+});
+
 window.addEventListener('hashchange', () => {
   if (applyUrlHashToState()) {
+    syncProjectorModeUI();
     renderApp();
   }
 });
 
 applyUrlHashToState();
+syncProjectorModeUI();
 renderApp();
 </script>
 </body>
