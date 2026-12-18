@@ -4936,6 +4936,8 @@ function renderMatrixView() {
             <button type="button" onclick="setViewMode('paste')" class="btn-primary">+ Paste Another Chatbot Reading</button>
             <button type="button" onclick="triggerSnapshotImport()" class="btn-rust">+ Import Live Model Snapshot JSON</button>
             <button type="button" onclick="copyCurrentViewLink()" class="btn-secondary" title="Copy a direct bookmark link for this exact text, platform, filter, and paragraph spotlight">Copy View Link</button>
+            <button type="button" onclick="exportHeatmapSvg()" class="btn-secondary" title="Download a crisp vector SVG of the current heatmap for slides or publication">Export SVG</button>
+            <button type="button" onclick="exportHeatmapPng()" class="btn-secondary" title="Download a 2× Retina PNG of the current heatmap for slides">Export PNG</button>
             ${demoLoaded ? `
               <button type="button" onclick="removeDemoSeminarCohort()" class="btn-secondary">Remove 5-Student Demo Cohort</button>
             ` : `
@@ -5602,6 +5604,162 @@ function copyCurrentViewLink() {
   } else {
     showToast('Link ready in address bar: ' + window.location.hash);
   }
+}
+
+function xmlEscape(str) {
+  return String(str || '')
+    .replace(/&/g, '&amp;')
+    .replace(/</g, '&lt;')
+    .replace(/>/g, '&gt;')
+    .replace(/"/g, '&quot;');
+}
+
+function buildHeatmapSvgData() {
+  const pObj = getCurrentPassage();
+  const total = pObj.paragraph_count;
+  const allPassageList = getSnapshotsForCurrentPassage();
+  const list = getFilteredMatrixSnapshots();
+  const activeList = list.length > 0 ? list : allPassageList;
+  const stageKey = state.matrixStage || 'v2';
+  const resistByPid = getResistanceByPid(pObj);
+  const cohortSize = activeList.length;
+
+  const citedSets = activeList.map(s => getCitedSetForStage(s, stageKey));
+  const freqByPid = {};
+  let unionCount = 0;
+  let blindCount = 0;
+  pObj.paragraphs.forEach(p => {
+    let cnt = 0;
+    citedSets.forEach(cs => { if (cs.has(p.id)) cnt++; });
+    freqByPid[p.id] = cnt;
+    if (cnt > 0) unionCount++;
+    else blindCount++;
+  });
+
+  const labelW = 240;
+  const cellW = total > 24 ? 24 : (total > 18 ? 32 : 42);
+  const cellH = 20;
+  const gap = 2;
+  const padX = 28;
+  const padTop = 78;
+  const padBot = 36;
+  const gridW = total * (cellW + gap) - gap;
+  const width = padX * 2 + labelW + 12 + gridW + 64;
+  const rowCount = activeList.length + 1; // +1 for consensus row
+  const height = padTop + 26 + rowCount * (cellH + 4) + padBot;
+
+  const fltLabel = state.matrixFilter === 'compare_3platforms'
+    ? '3-Platform Comparison'
+    : (state.matrixFilter === 'dec16_6runs'
+      ? ((state.johnsonPlatform || 'claude').toUpperCase() + ' 6-Run')
+      : (state.matrixFilter === 'nov17_6runs' ? 'Nov 17 Pilot 6-Run' : state.matrixFilter));
+
+  const title = `${pObj.author} — ${pObj.title} (${fltLabel}, ${cohortSize} runs)`;
+  const subtitle = `Stage: ${stageKey} · Union: ${unionCount}/${total} cited · Blind spots (0/${cohortSize}): ${blindCount}/${total} · ● = resistance anchor`;
+
+  const parts = [];
+  parts.push(`<svg xmlns="http://www.w3.org/2000/svg" width="${width}" height="${height}" viewBox="0 0 ${width} ${height}">`);
+  parts.push(`<rect width="${width}" height="${height}" fill="#fbf8f2"/>`);
+  parts.push(`<text x="${padX}" y="34" font-family="Georgia, serif" font-size="18" font-weight="700" fill="#111214">${xmlEscape(title)}</text>`);
+  parts.push(`<text x="${padX}" y="56" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="11" fill="#5b5e63">${xmlEscape(subtitle)}</text>`);
+
+  const gridX = padX + labelW + 12;
+  // Column headers (p01..pXX)
+  pObj.paragraphs.forEach((p, idx) => {
+    const x = gridX + idx * (cellW + gap);
+    const isRes = Boolean(resistByPid[p.id]);
+    parts.push(`<text x="${x + cellW / 2}" y="${padTop + 12}" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.5" fill="${isRes ? '#9a3412' : '#5b5e63'}">${idx + 1}${isRes ? '●' : ''}</text>`);
+  });
+
+  // Consensus Row
+  let y = padTop + 22;
+  parts.push(`<text x="${padX}" y="${y + 14}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10.5" font-weight="700" fill="#9a3412">Consensus (${unionCount}/${total} union)</text>`);
+  pObj.paragraphs.forEach((p, idx) => {
+    const x = gridX + idx * (cellW + gap);
+    const cnt = freqByPid[p.id] || 0;
+    const ratio = cohortSize > 0 ? cnt / cohortSize : 0;
+    const fill = cnt === 0 ? '#f1ede4' : `rgba(154,52,18,${(0.2 + 0.8 * ratio).toFixed(2)})`;
+    const stroke = cnt === 0 && resistByPid[p.id] ? '#9a3412' : 'none';
+    parts.push(`<rect x="${x}" y="${y}" width="${cellW}" height="${cellH}" rx="2" fill="${fill}"${stroke !== 'none' ? ` stroke="${stroke}" stroke-width="1"` : ''}/>`);
+    parts.push(`<text x="${x + cellW / 2}" y="${y + 13}" text-anchor="middle" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="8.5" fill="${ratio > 0.45 ? '#fbf8f2' : '#111214'}">${cnt}</text>`);
+  });
+
+  // Individual Run Rows
+  activeList.forEach((s, rIdx) => {
+    y += cellH + 4;
+    const cs = citedSets[rIdx];
+    const plat = String(s.assistant_platform || '').toUpperCase();
+    const cond = s.empirical_condition === 'incognito'
+      ? `Inc #${s.empirical_index || ''}`
+      : (s.empirical_condition === 'memory' ? `Mem #${s.empirical_index || ''}` : '');
+    const rowLbl = cond
+      ? `${plat ? plat + ' · ' : ''}${cond}`
+      : (s.display_label || s.persona_label || s.snapshot_id || `Run ${rIdx + 1}`).slice(0, 30);
+    const isMem = s.empirical_condition === 'memory';
+    parts.push(`<text x="${padX}" y="${y + 14}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="${isMem ? '#9a3412' : '#111214'}">${xmlEscape(rowLbl)}</text>`);
+    pObj.paragraphs.forEach((p, idx) => {
+      const x = gridX + idx * (cellW + gap);
+      const hit = cs.has(p.id);
+      const fill = hit ? (isMem ? '#9a3412' : '#111214') : '#f4f0e7';
+      parts.push(`<rect x="${x}" y="${y}" width="${cellW}" height="${cellH}" rx="2" fill="${fill}"/>`);
+      if (!hit && resistByPid[p.id]) {
+        parts.push(`<circle cx="${x + cellW / 2}" cy="${y + cellH / 2}" r="2.2" fill="#9a3412" opacity="0.65"/>`);
+      }
+    });
+    parts.push(`<text x="${gridX + gridW + 8}" y="${y + 14}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="10" fill="#5b5e63">${cs.size}/${total}</text>`);
+  });
+
+  parts.push(`<text x="${padX}" y="${height - 14}" font-family="ui-monospace, SFMono-Regular, Menlo, monospace" font-size="9" fill="#5b5e63">The Story That Reads You v2 · Exported offline from browser (zero server)</text>`);
+  parts.push(`</svg>`);
+
+  const slug = `${getPassageSlugForHash(pObj.id)}_${state.matrixFilter || 'all'}_${cohortSize}runs`;
+  return { svg: parts.join('\n'), width, height, slug };
+}
+
+function triggerBlobDownload(blob, filename) {
+  const url = URL.createObjectURL(blob);
+  const a = document.createElement('a');
+  a.href = url;
+  a.download = filename;
+  document.body.appendChild(a);
+  a.click();
+  document.body.removeChild(a);
+  setTimeout(() => URL.revokeObjectURL(url), 1000);
+}
+
+function exportHeatmapSvg() {
+  const { svg, slug } = buildHeatmapSvgData();
+  const blob = new Blob([svg], { type: 'image/svg+xml;charset=utf-8' });
+  triggerBlobDownload(blob, `heatmap_${slug}.svg`);
+  showToast(`Downloaded heatmap_${slug}.svg`);
+}
+
+function exportHeatmapPng() {
+  const { svg, width, height, slug } = buildHeatmapSvgData();
+  const scale = 2;
+  const img = new Image();
+  const svgBlob = new Blob([svg], { type: 'image/svg+xml;charset=utf-8' });
+  const url = URL.createObjectURL(svgBlob);
+  img.onload = () => {
+    const canvas = document.createElement('canvas');
+    canvas.width = width * scale;
+    canvas.height = height * scale;
+    const ctx = canvas.getContext('2d');
+    ctx.scale(scale, scale);
+    ctx.drawImage(img, 0, 0);
+    URL.revokeObjectURL(url);
+    canvas.toBlob(blob => {
+      if (blob) {
+        triggerBlobDownload(blob, `heatmap_${slug}.png`);
+        showToast(`Downloaded heatmap_${slug}.png (2× Retina)`);
+      }
+    }, 'image/png');
+  };
+  img.onerror = () => {
+    URL.revokeObjectURL(url);
+    showToast('PNG export failed in this browser — try Export SVG.');
+  };
+  img.src = url;
 }
 
 window.addEventListener('hashchange', () => {
