@@ -5225,6 +5225,55 @@ function renderMatrixView() {
           </div>
         </div>
 
+        ${Array.isArray(pObj.resistance_clusters) && pObj.resistance_clusters.length > 0 ? (() => {
+          const rows = pObj.resistance_clusters.map(cl => {
+            const cid = cl.id || cl.cluster_id || '';
+            const ctitle = cl.label || cl.title || cid;
+            const pids = Array.isArray(cl.paragraph_ids) ? cl.paragraph_ids : [];
+            const maxHits = pids.length * cohortSize;
+            const hits = pids.reduce((acc, pid) => acc + (freqByPid[pid] || 0), 0);
+            const pct = maxHits > 0 ? Math.round((hits / maxHits) * 100) : 0;
+            const zeroPids = pids.filter(pid => (freqByPid[pid] || 0) === 0);
+            const barColor = pct <= 20 ? 'var(--rust)' : (pct >= 50 ? 'var(--ink)' : 'rgba(17,18,20,0.55)');
+            return `
+              <div style="display: grid; grid-template-columns: minmax(11rem, 15.5rem) 1fr auto; gap: 0.75rem; align-items: center; padding: 0.32rem 0; border-top: 1px solid var(--rule-faint);">
+                <div style="min-width: 0;">
+                  <div class="text-xs" style="font-weight: 600; color: var(--ink); white-space: nowrap; overflow: hidden; text-overflow: ellipsis;" title="${escapeHtml(ctitle)}">${escapeHtml(ctitle)}</div>
+                  <div class="apparatus-label font-mono" style="font-size: 0.68rem;">${escapeHtml(cid)}</div>
+                </div>
+                <div style="display: flex; flex-direction: column; gap: 0.25rem;">
+                  <div style="height: 8px; width: 100%; background: rgba(17,18,20,0.08); border-radius: 999px; overflow: hidden;">
+                    <div style="height: 100%; width: ${pct}%; background: ${barColor}; border-radius: 999px;"></div>
+                  </div>
+                  <div class="flex flex-wrap gap-1">
+                    ${pids.map(pid => {
+                      const f = freqByPid[pid] || 0;
+                      const isZero = f === 0;
+                      const s = isZero
+                        ? 'border-color: var(--rust-border); color: var(--rust); background: rgba(154,52,18,0.06);'
+                        : 'border-color: var(--rule); color: var(--muted);';
+                      return `<button type="button" onclick="toggleMatrixSpotlightPid('${pid}')" class="para-chip" style="padding: 0.08rem 0.35rem; font-size: 0.68rem; ${s}" title="${pid}: cited in ${f}/${cohortSize} shown runs">${pid} ${f}/${cohortSize}</button>`;
+                    }).join('')}
+                  </div>
+                </div>
+                <div class="apparatus-label font-mono" style="text-align: right; white-space: nowrap;">
+                  <strong style="color: ${barColor};">${hits}/${maxHits}</strong> (${pct}%)
+                  ${zeroPids.length > 0 ? `<div class="text-rust" style="font-size: 0.68rem;">${zeroPids.length} unread</div>` : `<div class="text-muted" style="font-size: 0.68rem;">0 unread</div>`}
+                </div>
+              </div>
+            `;
+          }).join('');
+          return `
+            <div class="card-elevated space-y-1" style="padding: 0.8rem 0.95rem;" aria-label="5-Cluster Refusal Breakdown">
+              <div class="flex flex-wrap items-baseline justify-between gap-2" style="margin-bottom: 0.25rem;">
+                <div class="eyebrow" style="color: var(--ink);">5-Cluster Refusal Breakdown (${cohortSize} Shown Run${cohortSize === 1 ? '' : 's'} · ${escapeHtml(stageLabel)})</div>
+                <div class="apparatus-label">Paragraph-run hits across each resistance cluster · click any chip to spotlight text below</div>
+              </div>
+              ${rows}
+            </div>
+          `;
+        })() : ''}
+
         <div class="space-y-2" style="min-width: 38rem;">
           <!-- Control Baseline Row -->
           <div style="display: grid; grid-template-columns: 15.5rem 1fr; gap: 0.75rem; align-items: center;">
