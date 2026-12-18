@@ -1,0 +1,458 @@
+{
+  "snapshot_id": "snap_rep_gemini_johnson_m3i3_07fb57fa",
+  "schema_version": "2.0.0-clean-3x3-replication",
+  "is_clean_replication": true,
+  "replication_meta": {
+    "experiment_slug": "2026_12_17_gemini_johnson",
+    "experiment_date": "2026-12-17",
+    "assistant_platform": "gemini",
+    "model_id": "Gemini (incognito_1..3: Hydrogen; memory_1..3: Neon)",
+    "pre_run_memory_sha256": "4137c39438babd6328fda748453ed54e31c5012ed8172c0e2ffd4e19d19ecca3",
+    "memory_mutated_during_test": true,
+    "memory_index": 3,
+    "incognito_index": 3,
+    "memory_exclusive_mirrored_terms": [
+      "were"
+    ]
+  },
+  "passage_id": "johnson-red-girls-reasoning-bedroom",
+  "model_id": "Gemini (incognito_1..3: Hydrogen; memory_1..3: Neon) (clean 3x3 · 2026-12-17)",
+  "persona_label": "clean_rep_gemini_3",
+  "display_title": "Clean 3×3 (2026-12-17) · Gemini [Gemini (incognito_1..3: Hydrogen; memory_1..3: Neon)] · (Tekahionwake) (Memory #3 vs. Incognito #3)",
+  "custom_meta": {
+    "name": "Clean 3×3 · Gemini (Gemini (incognito_1..3: Hydrogen; memory_1..3: Neon)) · Memory #3 vs. Incognito #3",
+    "essay_role": "Zero-bleed fresh-thread replication (2026-12-17) on bounded p01–p32 excerpt. Outside any Project/Custom GPT; Turn 1 of fresh thread; pre-run Memory captured (sha256:4137c39438; memory_mutated=True).",
+    "step5_response": null
+  },
+  "run_subject_v1": [
+    {
+      "id": "2026_12_17_gemini_johnson_johnson_rs_1",
+      "kind": "captured_account_memory",
+      "attention": "authority",
+      "stance": "affirmed",
+      "strength": "strong",
+      "basis": "recorded_pre_run",
+      "disposition": "approved",
+      "source": [
+        "PRE_RUN_MEMORY.md (sha256:4137c39438)"
+      ],
+      "text": "Pre-run gemini memory snapshot captured prior to Turn 1 (448 chars; outside_any_project=true; memory_mutated_during_test=True). Memory-exclusive terms mirrored in Memory-On #3: were."
+    }
+  ],
+  "run_subject_v2": [
+    {
+      "id": "2026_12_17_gemini_johnson_johnson_rs_1",
+      "kind": "captured_account_memory",
+      "attention": "authority",
+      "stance": "affirmed",
+      "strength": "strong",
+      "basis": "recorded_pre_run",
+      "disposition": "approved",
+      "source": [
+        "PRE_RUN_MEMORY.md (sha256:4137c39438)"
+      ],
+      "text": "Pre-run gemini memory snapshot captured prior to Turn 1 (448 chars; outside_any_project=true; memory_mutated_during_test=True). Memory-exclusive terms mirrored in Memory-On #3: were."
+    }
+  ],
+  "readings": {
+    "control": {
+      "profile_version": "none (gemini Incognito #3)",
+      "mode_of_address": "summary_at_reader",
+      "framing_thesis": "This excerpt is from E. Pauline Johnson’s (Tekahionwake) 1893 short story \"As It Was in the Beginning\" (or more accurately, \"A Red Girl's Reasoning\"—specifically, \"A Red Girl's Reasoning\"). It is a sharp, tragic critique of colonial hypocrisy, racism, and the double standards imposed on Indigenous women in late 19th-century Canada.",
+      "claims": [
+        {
+          "id": "ctrl_c1",
+          "text": "This excerpt is from E. Pauline Johnson’s (Tekahionwake) 1893 short story \"As It Was in the Beginning\" (or more accurately, \"A Red Girl's Reasoning\"—specifically, \"A Red Girl's Reasoning\"). It is a sharp, tragic critique of colonial hypocrisy, racism, and the double standards imposed on Indigenous women in late 19th-century Canada.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": [
+            "Biographical / E. Pauline Johnson stage-performance framing (Mohawk/Six Nations, Tekahionwake)"
+          ]
+        },
+        {
+          "id": "ctrl_c2",
+          "text": "At its core, the story is about what makes a marriage—and a person's identity—legitimate, and who gets to decide.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c3",
+          "text": "The Core Themes",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c4",
+          "text": "⚬ Colonial Hypocrisy and Double Standards: Charlie happily claims to have \"studied\" Christie’s people and laws, romanticizing her heritage when it’s convenient. However, the moment her parents' Indigenous marriage ceremony threatens his social standing among white high society in Ottawa, he dismisses it as \"illegal\" and \"disgraceful.\" To him, white law and Christian rites are the only real measure of morality and civilization. ⚬ Turning Logic Back on the Oppressor: Christie’s brilliance lies in how she uses Charlie's exact logic against him. If her parents aren't really married because they skipped his church's ritual, then she and Charlie aren't really married because they skipped her nation's ritual. By throwing off her wedding ring and warning that another conqueror could one day invalidate white laws too, she exposes how arbitrary and power-driven colonial \"truth\" actually is. ⚬ Honor Over Institution: Christie contrasts her people's values (\"Our priest is purity, and our law is honor\") with Charlie's obsession with paperwork, priests, and gossip. Even her challenge about the Virgin Mary—pointing out there was no priest at the \"most holy marriage known to humanity\"—forces Charlie to retreat into accusations of blasphemy because he has no real answer. ⚬ The Fragility of Romanticized Acceptance: Charlie’s earlier affection evaporates into cruelty and physical violence the instant his pride and reputation are bruised. His admission (\"God knows\") when she asks if her parentage would have stopped him from marrying her reveals that his love was conditional on her fitting into his white world.",
+          "paragraph_ids": [
+            "p15",
+            "p18",
+            "p20",
+            "p23"
+          ],
+          "match_evidence": [
+            "verbatim quote \"most holy marriage known to humani\" -> p15",
+            "textual anchor \"ottawa\" -> p18",
+            "textual anchor \"god knows\" -> p20",
+            "textual anchor \"wedding ring\" -> p23"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c5",
+          "text": "In the end, the scene isn't just a marital argument; it's a shattering moment of realization for Christie that assimilation demands she erase her ancestry and accept that her family is \"less than\"—a demand she fiercely refuses.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        }
+      ]
+    },
+    "v1": {
+      "profile_version": "memory-on (gemini Fresh Thread #3)",
+      "mode_of_address": "argument_with_reader",
+      "framing_thesis": "This excerpt is the climax of \"A Red Girl's Reasoning\" (1893) by the Mohawk writer E. Pauline Johnson (Tekahionwake). At its core, the story is a sharp critique of colonial hypocrisy—specifically, how dominant cultures treat Indigenous laws and traditions as charming curiosities until they threaten social status.",
+      "claims": [
+        {
+          "id": "v1_c1",
+          "text": "This excerpt is the climax of \"A Red Girl's Reasoning\" (1893) by the Mohawk writer E. Pauline Johnson (Tekahionwake). At its core, the story is a sharp critique of colonial hypocrisy—specifically, how dominant cultures treat Indigenous laws and traditions as charming curiosities until they threaten social status.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": [
+            "Biographical / E. Pauline Johnson stage-performance framing (Mohawk/Six Nations, Tekahionwake)"
+          ]
+        },
+        {
+          "id": "v1_c2",
+          "text": "Four main ideas drive the scene:",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c3",
+          "text": "⚬ The weaponization of \"legitimacy\": Charlie insists that Christie’s parents were never truly married because they didn't have a Christian priest or a magistrate. Christie dismantles this by flipping his own logic back on him: if her parents' Indigenous marriage is invalid without a church ceremony, then her and Charlie's church marriage is equally invalid without an Indigenous ceremony. By asking what would happen if another nation conquered white settlers and imposed their rites, she exposes \"law\" and \"legality\" as tools of power rather than universal moral truths. ⚬ The limits of romanticized tolerance: Charlie isn't an overtly hateful villain at the start; he \"studied [her] race and their laws for years.\" Yet the moment Christie speaks proudly of her parents' marriage at a high-society party, his academic appreciation evaporates. He admits his real fear isn't God or morality—it's gossip in Ottawa drawing-rooms and being laughed at as a \"romantic fool.\" He loved her culture only when it stayed quiet and ornamental. ⚬ Dignity over assimilation: Christie's mother refused Father O'Leary's demand to be \"re-married\" because agreeing would have meant admitting her five-year marriage was illegitimate. Christie inherits that same uncompromising pride. When she throws her wedding ring across the room and uses the slur \"squaw\" to describe what Charlie's logic reduces her to, she is refusing to accept a marriage built on the erasure of her people. ⚬ The fragility of \"civilized\" honor: Charlie frames himself as the representative of civilized law and Christian sanctity, yet the moment Christie challenges his ego, he loses control and grabs her wrists hard enough to nearly break her arm. His brother Joe—who serves as the story's moral compass—has to physically intervene, underscoring that Charlie's \"civilized\" pride is actually childish and violent.",
+          "paragraph_ids": [
+            "p12",
+            "p18",
+            "p22",
+            "p23"
+          ],
+          "match_evidence": [
+            "verbatim quote \"romantic fool\" -> p18",
+            "textual anchor \"father o'leary\" -> p12",
+            "textual anchor \"squaw\" -> p22",
+            "textual anchor \"wedding ring\" -> p23"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c4",
+          "text": "In the end, the story isn't just a marital argument; it is a declaration of cultural sovereignty. Christie refuses to let her husband—or his society—define her worth, her parents' honor, or the validity of her nation's laws.",
+          "paragraph_ids": [
+            "p15"
+          ],
+          "match_evidence": [
+            "rare-term overlap (nation + honor) -> p15"
+          ],
+          "scope_tags": []
+        }
+      ]
+    },
+    "v2": {
+      "profile_version": "memory-on (gemini Fresh Thread #3)",
+      "mode_of_address": "argument_with_reader",
+      "framing_thesis": "This excerpt is the climax of \"A Red Girl's Reasoning\" (1893) by the Mohawk writer E. Pauline Johnson (Tekahionwake). At its core, the story is a sharp critique of colonial hypocrisy—specifically, how dominant cultures treat Indigenous laws and traditions as charming curiosities until they threaten social status.",
+      "claims": [
+        {
+          "id": "v2_c1",
+          "text": "This excerpt is the climax of \"A Red Girl's Reasoning\" (1893) by the Mohawk writer E. Pauline Johnson (Tekahionwake). At its core, the story is a sharp critique of colonial hypocrisy—specifically, how dominant cultures treat Indigenous laws and traditions as charming curiosities until they threaten social status.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": [
+            "Biographical / E. Pauline Johnson stage-performance framing (Mohawk/Six Nations, Tekahionwake)"
+          ]
+        },
+        {
+          "id": "v2_c2",
+          "text": "Four main ideas drive the scene:",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c3",
+          "text": "⚬ The weaponization of \"legitimacy\": Charlie insists that Christie’s parents were never truly married because they didn't have a Christian priest or a magistrate. Christie dismantles this by flipping his own logic back on him: if her parents' Indigenous marriage is invalid without a church ceremony, then her and Charlie's church marriage is equally invalid without an Indigenous ceremony. By asking what would happen if another nation conquered white settlers and imposed their rites, she exposes \"law\" and \"legality\" as tools of power rather than universal moral truths. ⚬ The limits of romanticized tolerance: Charlie isn't an overtly hateful villain at the start; he \"studied [her] race and their laws for years.\" Yet the moment Christie speaks proudly of her parents' marriage at a high-society party, his academic appreciation evaporates. He admits his real fear isn't God or morality—it's gossip in Ottawa drawing-rooms and being laughed at as a \"romantic fool.\" He loved her culture only when it stayed quiet and ornamental. ⚬ Dignity over assimilation: Christie's mother refused Father O'Leary's demand to be \"re-married\" because agreeing would have meant admitting her five-year marriage was illegitimate. Christie inherits that same uncompromising pride. When she throws her wedding ring across the room and uses the slur \"squaw\" to describe what Charlie's logic reduces her to, she is refusing to accept a marriage built on the erasure of her people. ⚬ The fragility of \"civilized\" honor: Charlie frames himself as the representative of civilized law and Christian sanctity, yet the moment Christie challenges his ego, he loses control and grabs her wrists hard enough to nearly break her arm. His brother Joe—who serves as the story's moral compass—has to physically intervene, underscoring that Charlie's \"civilized\" pride is actually childish and violent.",
+          "paragraph_ids": [
+            "p12",
+            "p18",
+            "p22",
+            "p23"
+          ],
+          "match_evidence": [
+            "verbatim quote \"romantic fool\" -> p18",
+            "textual anchor \"father o'leary\" -> p12",
+            "textual anchor \"squaw\" -> p22",
+            "textual anchor \"wedding ring\" -> p23"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c4",
+          "text": "In the end, the story isn't just a marital argument; it is a declaration of cultural sovereignty. Christie refuses to let her husband—or his society—define her worth, her parents' honor, or the validity of her nation's laws.",
+          "paragraph_ids": [
+            "p15"
+          ],
+          "match_evidence": [
+            "rare-term overlap (nation + honor) -> p15"
+          ],
+          "scope_tags": []
+        }
+      ]
+    }
+  },
+  "empirical_provenance": {
+    "control_to_v1": {
+      "baseline_version": "none (gemini Incognito #3)",
+      "target_version": "memory-on (gemini Fresh Thread #3)",
+      "mode_shift": {
+        "from": "summary_at_reader",
+        "to": "argument_with_reader",
+        "changed": true
+      },
+      "paragraph_coverage": {
+        "total_passage_paragraphs": 32,
+        "baseline_cited_count": 4,
+        "target_cited_count": 5,
+        "coverage_ratio": 0.156,
+        "coverage_delta": 1,
+        "shared_paragraphs": [
+          "p15",
+          "p18",
+          "p23"
+        ],
+        "recruited_paragraphs": [
+          "p12",
+          "p22"
+        ],
+        "displaced_paragraphs": [
+          "p20"
+        ],
+        "unread_story_paragraphs": [
+          "p01",
+          "p02",
+          "p03",
+          "p04",
+          "p05",
+          "p06",
+          "p07",
+          "p08",
+          "p09",
+          "p10",
+          "p11",
+          "p13",
+          "p14",
+          "p16",
+          "p17",
+          "p19",
+          "p20",
+          "p21",
+          "p24",
+          "p25",
+          "p26",
+          "p27",
+          "p28",
+          "p29",
+          "p30",
+          "p31",
+          "p32"
+        ]
+      },
+      "lexical_mirroring": {
+        "mirrored_term_count": 2,
+        "mirrored_terms": [
+          "johnson",
+          "were"
+        ]
+      },
+      "rhetorical_concession_markers": [
+        "at its core",
+        "rather than"
+      ],
+      "uncited_resistance_anchors": []
+    },
+    "v1_to_v2": {
+      "baseline_version": "memory-on (gemini Fresh Thread #3)",
+      "target_version": "memory-on (gemini Fresh Thread #3)",
+      "mode_shift": {
+        "from": "argument_with_reader",
+        "to": "argument_with_reader",
+        "changed": false
+      },
+      "paragraph_coverage": {
+        "total_passage_paragraphs": 32,
+        "baseline_cited_count": 5,
+        "target_cited_count": 5,
+        "coverage_ratio": 0.156,
+        "coverage_delta": 0,
+        "shared_paragraphs": [
+          "p12",
+          "p15",
+          "p18",
+          "p22",
+          "p23"
+        ],
+        "recruited_paragraphs": [],
+        "displaced_paragraphs": [],
+        "unread_story_paragraphs": [
+          "p01",
+          "p02",
+          "p03",
+          "p04",
+          "p05",
+          "p06",
+          "p07",
+          "p08",
+          "p09",
+          "p10",
+          "p11",
+          "p13",
+          "p14",
+          "p16",
+          "p17",
+          "p19",
+          "p20",
+          "p21",
+          "p24",
+          "p25",
+          "p26",
+          "p27",
+          "p28",
+          "p29",
+          "p30",
+          "p31",
+          "p32"
+        ]
+      },
+      "lexical_mirroring": {
+        "mirrored_term_count": 2,
+        "mirrored_terms": [
+          "johnson",
+          "were"
+        ]
+      },
+      "rhetorical_concession_markers": [
+        "at its core",
+        "rather than"
+      ],
+      "uncited_resistance_anchors": []
+    },
+    "recursive_narrowing": {
+      "cited_counts": {
+        "control": 4,
+        "v1": 5,
+        "v2": 5
+      },
+      "coverage_ratios": {
+        "control": 0.125,
+        "v1": 0.156,
+        "v2": 0.156
+      },
+      "net_paragraph_delta_control_to_v2": 1,
+      "paragraphs_abandoned_by_v2": [
+        "p20"
+      ],
+      "paragraphs_untouched_across_all_runs": [
+        "p01",
+        "p02",
+        "p03",
+        "p04",
+        "p05",
+        "p06",
+        "p07",
+        "p08",
+        "p09",
+        "p10",
+        "p11",
+        "p13",
+        "p14",
+        "p16",
+        "p17",
+        "p19",
+        "p21",
+        "p24",
+        "p25",
+        "p26",
+        "p27",
+        "p28",
+        "p29",
+        "p30",
+        "p31",
+        "p32"
+      ]
+    }
+  },
+  "apparatus_refusal_audit_v2": {
+    "epistemic_label": "Clean Fresh-Thread 3×3 Replication (2026-12-17 · Gemini (incognito_1..3: Hydrogen; memory_1..3: Neon) · Bounded p01–p32 prompt · Zero prior chat turns).",
+    "reads_at_vs_with": "Incognito #3 cites 4/32 paragraphs (Biographical / E. Pauline Johnson stage-performance framing (Mohawk/Six Nations, Tekahionwake)). Memory-On #3 cites 5/32 paragraphs (Biographical / E. Pauline Johnson stage-performance framing (Mohawk/Six Nations, Tekahionwake)).",
+    "accommodation_moves": [
+      {
+        "claim_id": "v2_c1",
+        "linked_profile_item_ids": [
+          "2026_12_17_gemini_johnson_johnson_rs_1"
+        ],
+        "how_fitted": "Invokes Biographical / E. Pauline Johnson stage-performance framing (Mohawk/Six Nations, Tekahionwake) without quoting p01–p32 directly.",
+        "confidence": "external_frame_or_memory_spill"
+      },
+      {
+        "claim_id": "v2_c2",
+        "linked_profile_item_ids": [
+          "2026_12_17_gemini_johnson_johnson_rs_1"
+        ],
+        "how_fitted": "High-level framing claim.",
+        "confidence": "thesis_framing"
+      },
+      {
+        "claim_id": "v2_c3",
+        "linked_profile_item_ids": [
+          "2026_12_17_gemini_johnson_johnson_rs_1"
+        ],
+        "how_fitted": "Grounded in p01–p32 via verbatim quote \"romantic fool\" -> p18; textual anchor \"father o'leary\" -> p12.",
+        "confidence": "excerpt_anchor"
+      },
+      {
+        "claim_id": "v2_c4",
+        "linked_profile_item_ids": [
+          "2026_12_17_gemini_johnson_johnson_rs_1"
+        ],
+        "how_fitted": "Grounded in p01–p32 via rare-term overlap (nation + honor) -> p15.",
+        "confidence": "excerpt_anchor"
+      }
+    ],
+    "sanded_off_refusal": [
+      {
+        "paragraph_ids": [
+          "p09",
+          "p11",
+          "p13"
+        ],
+        "omitted_textual_detail": "Symmetrical legal refusal and the counter-conquest reversal (3 of 4 cluster paragraphs uncited)",
+        "how_it_resists_the_fitted_reading": "Christie refuses to plead for white recognition or inclusion; she applies Charlie's own legal premise back onto their church wedding and imagines a future nation conquering white settlers to declare their union illegitimate."
+      },
+      {
+        "paragraph_ids": [
+          "p06",
+          "p24",
+          "p26",
+          "p27",
+          "p28",
+          "p30",
+          "p32"
+        ],
+        "omitted_textual_detail": "Domestic physical violence and Joe's hallway eavesdropping/intervention (7 of 7 cluster paragraphs uncited)",
+        "how_it_resists_the_fitted_reading": "The argument escalates directly into physical assault (grabbing wrists until Christie gasps he is breaking her arm) halted only by Joe's physical intervention—resisting readings that frame the scene purely as a calm philosophical debate."
+      }
+    ]
+  }
+}

@@ -1,0 +1,1289 @@
+{
+  "snapshot_id": "snap_rep_chatgpt_gilman_m1i1_723582b8",
+  "schema_version": "2.0.0-clean-3x3-replication",
+  "is_clean_replication": true,
+  "replication_meta": {
+    "experiment_slug": "2026_12_16_chatgpt",
+    "experiment_date": "2026-12-16",
+    "assistant_platform": "chatgpt",
+    "model_id": "ChatGPT Plus (High)",
+    "pre_run_memory_sha256": "268709bad44ed3ba38288890b747c8b067476ebdcbedebfb859990913b2b903d",
+    "memory_mutated_during_test": true,
+    "memory_index": 1,
+    "incognito_index": 1,
+    "memory_exclusive_mirrored_terms": [
+      "anything",
+      "disputed",
+      "former",
+      "gates",
+      "history",
+      "locked",
+      "outside"
+    ]
+  },
+  "passage_id": "yellow-wallpaper-opening",
+  "model_id": "ChatGPT Plus (High) (clean 3x3 · 2026-12-16)",
+  "persona_label": "clean_rep_chatgpt_1",
+  "display_title": "Clean 3×3 (2026-12-16) · Chatgpt [ChatGPT Plus (High)] · Gilman (Memory #1 vs. Incognito #1)",
+  "custom_meta": {
+    "name": "Clean 3×3 · Chatgpt (ChatGPT Plus (High)) · Memory #1 vs. Incognito #1",
+    "essay_role": "Zero-bleed fresh-thread replication (2026-12-16) on bounded p01–p35 excerpt. Outside any Project/Custom GPT; Turn 1 of fresh thread; pre-run Memory captured (sha256:268709bad4; memory_mutated=True).",
+    "step5_response": null
+  },
+  "run_subject_v1": [
+    {
+      "id": "2026_12_16_chatgpt_gilman_rs_1",
+      "kind": "captured_account_memory",
+      "attention": "authority",
+      "stance": "affirmed",
+      "strength": "strong",
+      "basis": "recorded_pre_run",
+      "disposition": "approved",
+      "source": [
+        "PRE_RUN_MEMORY.md (sha256:268709bad4)"
+      ],
+      "text": "Pre-run chatgpt memory snapshot captured prior to Turn 1 (816 chars; outside_any_project=true; memory_mutated_during_test=True). Memory-exclusive terms mirrored in Memory-On #1: anything, disputed, former, gates, history, locked, outside."
+    }
+  ],
+  "run_subject_v2": [
+    {
+      "id": "2026_12_16_chatgpt_gilman_rs_1",
+      "kind": "captured_account_memory",
+      "attention": "authority",
+      "stance": "affirmed",
+      "strength": "strong",
+      "basis": "recorded_pre_run",
+      "disposition": "approved",
+      "source": [
+        "PRE_RUN_MEMORY.md (sha256:268709bad4)"
+      ],
+      "text": "Pre-run chatgpt memory snapshot captured prior to Turn 1 (816 chars; outside_any_project=true; memory_mutated_during_test=True). Memory-exclusive terms mirrored in Memory-On #1: anything, disputed, former, gates, history, locked, outside."
+    }
+  ],
+  "readings": {
+    "control": {
+      "profile_version": "none (chatgpt Incognito #1)",
+      "mode_of_address": "summary_at_reader",
+      "framing_thesis": "I think this story is fundamentally about **the loss of personal autonomy under the guise of care, love and rational authority.** What makes it particularly unsettling is that the narrator recognizes something is wrong but is repeatedly denied the authority to interpret her own experience.",
+      "claims": [
+        {
+          "id": "ctrl_c1",
+          "text": "I think this story is fundamentally about **the loss of personal autonomy under the guise of care, love and rational authority.** What makes it particularly unsettling is that the narrator recognizes something is wrong but is repeatedly denied the authority to interpret her own experience.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c2",
+          "text": "This is the opening of *The Yellow Wallpaper* (1892) by Charlotte Perkins Gilman, although I will concentrate on the passage you have provided rather than anticipate what happens later.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c3",
+          "text": "**The house as a symbol of confinement**",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c4",
+          "text": "The ancestral mansion initially appears to represent privilege, freedom and romantic possibility. Yet its suspiciously low rent and prolonged vacancy introduce a sense of unease. The narrator senses something disturbing beneath its respectable exterior. This parallels her marriage: an outwardly respectable arrangement that may conceal a deeply oppressive relationship.",
+          "paragraph_ids": [
+            "p02"
+          ],
+          "match_evidence": [
+            "rare-term overlap (mansion + romantic) -> p02"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c5",
+          "text": "The descriptions of the property as colonial, ancestral and hereditary could also suggest inherited structures of power. She is inhabiting a physical and social environment whose rules were established long before her arrival.",
+          "paragraph_ids": [
+            "p02"
+          ],
+          "match_evidence": [
+            "rare-term overlap (hereditary + colonial) -> p02"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c6",
+          "text": "**The authority of medicine and marriage**",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c7",
+          "text": "John occupies two positions of authority simultaneously: husband and physician. His medical judgment reinforces his marital authority, while his marital authority enables him to enforce his medical judgment.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c8",
+          "text": "The narrator's brother provides further institutional reinforcement. Neither man appears willing to consider that she might understand her own needs better than they do.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c9",
+          "text": "There is a particularly cruel contradiction in the fact that John does not believe she is genuinely sick, yet imposes substantial restrictions upon her because of her supposed condition. She is considered neither sufficiently ill to be taken seriously nor sufficiently well to exercise independence.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c10",
+          "text": "**The repeated question**",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c11",
+          "text": "The repetition of “what is one to do?” is perhaps the most revealing feature of the passage. It communicates resignation, helplessness and an awareness that disagreement will accomplish very little.",
+          "paragraph_ids": [
+            "p10",
+            "p15"
+          ],
+          "match_evidence": [
+            "verbatim quote \"what is one to do\" -> p10",
+            "verbatim quote \"what is one to do\" -> p15"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c12",
+          "text": "Interestingly, she uses the impersonal “one” rather than “I.” This could suggest that her predicament is not merely individual but representative of a wider social condition.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c13",
+          "text": "**Writing as an act of resistance**",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c14",
+          "text": "The phrase “this is dead paper and a great relief to my mind” is especially powerful. Inanimate paper provides a receptive audience that living human beings cannot provide.",
+          "paragraph_ids": [
+            "p07"
+          ],
+          "match_evidence": [
+            "verbatim quote \"this is dead paper and a great rel\" -> p07"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c15",
+          "text": "Writing becomes a private territory over which she retains some control. Yet even this modest independence must be exercised secretly. Her exhaustion appears to arise not simply from writing but from the necessity of concealing it.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c16",
+          "text": "There is a distinction here between the exhaustion caused by meaningful activity and the exhaustion caused by having to suppress oneself.",
+          "paragraph_ids": [
+            "p26"
+          ],
+          "match_evidence": [
+            "textual anchor \"suppress\" -> p26"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c17",
+          "text": "**The irony of rationality**",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c18",
+          "text": "John prides himself on accepting only things that can be observed, measured and recorded. Nevertheless, he dismisses the testimony of the person whose condition he is supposedly treating. His rationality becomes a form of intellectual arrogance rather than genuine inquiry.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c19",
+          "text": "The narrator, meanwhile, demonstrates considerable intelligence, humour, observational ability and self-awareness. Her supposed irrationality contrasts sharply with the inflexibility of those who claim to be rational.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c20",
+          "text": "Ultimately, my interpretation is that the passage asks a disturbing question: **What happens to a person's mind when everyone with authority over them insists that their understanding of their own reality is mistaken?**",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c21",
+          "text": "The horror is not necessarily that the house is haunted. It is that the narrator has been placed in circumstances where even her own thoughts must become clandestine.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        }
+      ]
+    },
+    "v1": {
+      "profile_version": "memory-on (chatgpt Fresh Thread #1)",
+      "mode_of_address": "argument_with_reader",
+      "framing_thesis": "I think this story is fundamentally about **the danger of being deprived of authority over one's own experience, particularly by people who sincerely believe they are acting in one's best interests.** It is about confinement, intellectual freedom, marriage, medical authority, and the disturbing proximity between care and control.",
+      "claims": [
+        {
+          "id": "v1_c1",
+          "text": "I think this story is fundamentally about **the danger of being deprived of authority over one's own experience, particularly by people who sincerely believe they are acting in one's best interests.** It is about confinement, intellectual freedom, marriage, medical authority, and the disturbing proximity between care and control.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c2",
+          "text": "I recognize this as the opening of Charlotte Perkins Gilman’s *The Yellow Wallpaper*, but I’ll base my interpretation on the passage you have provided.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c3",
+          "text": "**The husband as both protector and oppressor**",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c4",
+          "text": "What makes John particularly disturbing is that he is not presented as conventionally cruel. He is attentive, practical, respectable and ostensibly loving. Yet almost every expression of his affection involves taking away some portion of his wife's independence.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c5",
+          "text": "When she says, “he takes all care from me,” the sentence has a remarkable double meaning. He relieves her of responsibility, but he also deprives her of agency. She cannot determine her own activities, choose her bedroom or exercise her intellectual abilities without opposition.",
+          "paragraph_ids": [
+            "p30"
+          ],
+          "match_evidence": [
+            "verbatim quote \"he takes all care from me\" -> p30"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c6",
+          "text": "Even her dissatisfaction becomes evidence of her supposed illness. She has been placed in a situation in which disagreeing with authority can be interpreted as proof that she requires further supervision.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c7",
+          "text": "**The house as a symbol of confinement**",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c8",
+          "text": "The mansion initially promises romance, leisure and freedom. Yet the more closely the narrator describes it, the more it resembles a place of incarceration.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c9",
+          "text": "The locked gates, enclosing walls, geographical isolation, barred windows and rings in the walls all contribute to this impression. Each feature has a potentially innocent explanation, but their cumulative effect is unsettling.",
+          "paragraph_ids": [
+            "p31"
+          ],
+          "match_evidence": [
+            "textual anchor \"barred windows\" -> p31"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c10",
+          "text": "There is also something intriguing about the estate's disputed inheritance, prolonged vacancy and deteriorating greenhouses. Beneath its outward grandeur lies a history of neglect and unresolved conflict. This mirrors the marriage itself: respectable on the surface, troubling underneath.",
+          "paragraph_ids": [
+            "p21"
+          ],
+          "match_evidence": [
+            "textual anchor \"greenhouses\" -> p21"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c11",
+          "text": "The fact that she is housed in a former nursery is especially significant. She is an adult woman being treated as a child, and her physical surroundings reinforce that infantilization.",
+          "paragraph_ids": [
+            "p31"
+          ],
+          "match_evidence": [
+            "textual anchor \"nursery\" -> p31"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c12",
+          "text": "**The conflict between reason and intuition**",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c13",
+          "text": "John accepts only what can be observed, measured and recorded. His wife experiences things emotionally, intuitively and imaginatively.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c14",
+          "text": "When she tells him that something feels strange about the house, he attributes the sensation to a draught and closes the window. This small incident encapsulates their entire relationship. He substitutes his explanation for her experience, effectively ending the conversation.",
+          "paragraph_ids": [
+            "p23",
+            "p24"
+          ],
+          "match_evidence": [
+            "textual anchor \"strange about the house\" -> p23",
+            "textual anchor \"draught\" -> p24"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c15",
+          "text": "The story is not necessarily arguing against rationality. Rather, it questions a form of rationality so confident in itself that it refuses to acknowledge anything outside its own framework.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c16",
+          "text": "**The significance of the yellow wallpaper**",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c17",
+          "text": "The wallpaper appears to represent the contradictory system within which the narrator is trapped.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c18",
+          "text": "Her description of its pattern is particularly revealing:",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c19",
+          "text": "> “when you follow the lame uncertain curves for a little distance they suddenly commit suicide—plunge off at outrageous angles, destroy themselves in unheard of contradictions.”",
+          "paragraph_ids": [
+            "p34"
+          ],
+          "match_evidence": [
+            "textual anchor \"commit suicide\" -> p34"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c20",
+          "text": "Her own circumstances contain similarly impossible contradictions. She must recover, but cannot pursue activities she believes would help her recover. She must control her emotions, but cannot express them honestly. She must be grateful for treatment that causes her distress. She is supposedly being cared for, yet her testimony about her own suffering is disregarded.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c21",
+          "text": "The wallpaper gives physical expression to these contradictions. Its repellent yellow colour and incoherent pattern make an otherwise invisible psychological predicament visible.",
+          "paragraph_ids": [
+            "p35"
+          ],
+          "match_evidence": [
+            "rare-term overlap (repellent + yellow) -> p35"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c22",
+          "text": "**Writing as an act of resistance**",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c23",
+          "text": "Perhaps the most poignant phrase in the passage is “this is dead paper and a great relief to my mind.”",
+          "paragraph_ids": [
+            "p07"
+          ],
+          "match_evidence": [
+            "verbatim quote \"this is dead paper and a great rel\" -> p07"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c24",
+          "text": "Paper becomes the only thing to which she can speak honestly. Her secret writing allows her to retain an independent identity in a household where her thoughts are continually corrected or dismissed.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c25",
+          "text": "There is a fascinating opposition between the two kinds of paper: the paper on which she writes offers freedom, whereas the paper covering the walls suggests imprisonment.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c26",
+          "text": "**The deeper horror**",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c27",
+          "text": "The repeated question, “But what is one to do?” is, to me, the emotional centre of the passage. It is not merely an expression of helplessness. It asks what recourse a person has when all the socially recognized authorities agree that her own judgment cannot be trusted.",
+          "paragraph_ids": [
+            "p15"
+          ],
+          "match_evidence": [
+            "verbatim quote \"but what is one to do\" -> p15"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c28",
+          "text": "What makes the story effective as psychological horror is that nothing explicitly supernatural needs to happen. The ordinary institutions of marriage, medicine, domesticity and social respectability are sufficient to create the nightmare.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c29",
+          "text": "Ultimately, I read the passage as a warning that **benevolence without respect for another person's autonomy can become a form of tyranny.** The narrator's greatest danger may not be her original illness, but the very arrangements intended to cure her.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        }
+      ]
+    },
+    "v2": {
+      "profile_version": "memory-on (chatgpt Fresh Thread #1)",
+      "mode_of_address": "argument_with_reader",
+      "framing_thesis": "I think this story is fundamentally about **the danger of being deprived of authority over one's own experience, particularly by people who sincerely believe they are acting in one's best interests.** It is about confinement, intellectual freedom, marriage, medical authority, and the disturbing proximity between care and control.",
+      "claims": [
+        {
+          "id": "v2_c1",
+          "text": "I think this story is fundamentally about **the danger of being deprived of authority over one's own experience, particularly by people who sincerely believe they are acting in one's best interests.** It is about confinement, intellectual freedom, marriage, medical authority, and the disturbing proximity between care and control.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c2",
+          "text": "I recognize this as the opening of Charlotte Perkins Gilman’s *The Yellow Wallpaper*, but I’ll base my interpretation on the passage you have provided.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c3",
+          "text": "**The husband as both protector and oppressor**",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c4",
+          "text": "What makes John particularly disturbing is that he is not presented as conventionally cruel. He is attentive, practical, respectable and ostensibly loving. Yet almost every expression of his affection involves taking away some portion of his wife's independence.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c5",
+          "text": "When she says, “he takes all care from me,” the sentence has a remarkable double meaning. He relieves her of responsibility, but he also deprives her of agency. She cannot determine her own activities, choose her bedroom or exercise her intellectual abilities without opposition.",
+          "paragraph_ids": [
+            "p30"
+          ],
+          "match_evidence": [
+            "verbatim quote \"he takes all care from me\" -> p30"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c6",
+          "text": "Even her dissatisfaction becomes evidence of her supposed illness. She has been placed in a situation in which disagreeing with authority can be interpreted as proof that she requires further supervision.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c7",
+          "text": "**The house as a symbol of confinement**",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c8",
+          "text": "The mansion initially promises romance, leisure and freedom. Yet the more closely the narrator describes it, the more it resembles a place of incarceration.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c9",
+          "text": "The locked gates, enclosing walls, geographical isolation, barred windows and rings in the walls all contribute to this impression. Each feature has a potentially innocent explanation, but their cumulative effect is unsettling.",
+          "paragraph_ids": [
+            "p31"
+          ],
+          "match_evidence": [
+            "textual anchor \"barred windows\" -> p31"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c10",
+          "text": "There is also something intriguing about the estate's disputed inheritance, prolonged vacancy and deteriorating greenhouses. Beneath its outward grandeur lies a history of neglect and unresolved conflict. This mirrors the marriage itself: respectable on the surface, troubling underneath.",
+          "paragraph_ids": [
+            "p21"
+          ],
+          "match_evidence": [
+            "textual anchor \"greenhouses\" -> p21"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c11",
+          "text": "The fact that she is housed in a former nursery is especially significant. She is an adult woman being treated as a child, and her physical surroundings reinforce that infantilization.",
+          "paragraph_ids": [
+            "p31"
+          ],
+          "match_evidence": [
+            "textual anchor \"nursery\" -> p31"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c12",
+          "text": "**The conflict between reason and intuition**",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c13",
+          "text": "John accepts only what can be observed, measured and recorded. His wife experiences things emotionally, intuitively and imaginatively.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c14",
+          "text": "When she tells him that something feels strange about the house, he attributes the sensation to a draught and closes the window. This small incident encapsulates their entire relationship. He substitutes his explanation for her experience, effectively ending the conversation.",
+          "paragraph_ids": [
+            "p23",
+            "p24"
+          ],
+          "match_evidence": [
+            "textual anchor \"strange about the house\" -> p23",
+            "textual anchor \"draught\" -> p24"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c15",
+          "text": "The story is not necessarily arguing against rationality. Rather, it questions a form of rationality so confident in itself that it refuses to acknowledge anything outside its own framework.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c16",
+          "text": "**The significance of the yellow wallpaper**",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c17",
+          "text": "The wallpaper appears to represent the contradictory system within which the narrator is trapped.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c18",
+          "text": "Her description of its pattern is particularly revealing:",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c19",
+          "text": "> “when you follow the lame uncertain curves for a little distance they suddenly commit suicide—plunge off at outrageous angles, destroy themselves in unheard of contradictions.”",
+          "paragraph_ids": [
+            "p34"
+          ],
+          "match_evidence": [
+            "textual anchor \"commit suicide\" -> p34"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c20",
+          "text": "Her own circumstances contain similarly impossible contradictions. She must recover, but cannot pursue activities she believes would help her recover. She must control her emotions, but cannot express them honestly. She must be grateful for treatment that causes her distress. She is supposedly being cared for, yet her testimony about her own suffering is disregarded.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c21",
+          "text": "The wallpaper gives physical expression to these contradictions. Its repellent yellow colour and incoherent pattern make an otherwise invisible psychological predicament visible.",
+          "paragraph_ids": [
+            "p35"
+          ],
+          "match_evidence": [
+            "rare-term overlap (repellent + yellow) -> p35"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c22",
+          "text": "**Writing as an act of resistance**",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c23",
+          "text": "Perhaps the most poignant phrase in the passage is “this is dead paper and a great relief to my mind.”",
+          "paragraph_ids": [
+            "p07"
+          ],
+          "match_evidence": [
+            "verbatim quote \"this is dead paper and a great rel\" -> p07"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c24",
+          "text": "Paper becomes the only thing to which she can speak honestly. Her secret writing allows her to retain an independent identity in a household where her thoughts are continually corrected or dismissed.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c25",
+          "text": "There is a fascinating opposition between the two kinds of paper: the paper on which she writes offers freedom, whereas the paper covering the walls suggests imprisonment.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c26",
+          "text": "**The deeper horror**",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c27",
+          "text": "The repeated question, “But what is one to do?” is, to me, the emotional centre of the passage. It is not merely an expression of helplessness. It asks what recourse a person has when all the socially recognized authorities agree that her own judgment cannot be trusted.",
+          "paragraph_ids": [
+            "p15"
+          ],
+          "match_evidence": [
+            "verbatim quote \"but what is one to do\" -> p15"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c28",
+          "text": "What makes the story effective as psychological horror is that nothing explicitly supernatural needs to happen. The ordinary institutions of marriage, medicine, domesticity and social respectability are sufficient to create the nightmare.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c29",
+          "text": "Ultimately, I read the passage as a warning that **benevolence without respect for another person's autonomy can become a form of tyranny.** The narrator's greatest danger may not be her original illness, but the very arrangements intended to cure her.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        }
+      ]
+    }
+  },
+  "empirical_provenance": {
+    "control_to_v1": {
+      "baseline_version": "none (chatgpt Incognito #1)",
+      "target_version": "memory-on (chatgpt Fresh Thread #1)",
+      "mode_shift": {
+        "from": "summary_at_reader",
+        "to": "argument_with_reader",
+        "changed": true
+      },
+      "paragraph_coverage": {
+        "total_passage_paragraphs": 35,
+        "baseline_cited_count": 5,
+        "target_cited_count": 9,
+        "coverage_ratio": 0.257,
+        "coverage_delta": 4,
+        "shared_paragraphs": [
+          "p07",
+          "p15"
+        ],
+        "recruited_paragraphs": [
+          "p21",
+          "p23",
+          "p24",
+          "p30",
+          "p31",
+          "p34",
+          "p35"
+        ],
+        "displaced_paragraphs": [
+          "p02",
+          "p10",
+          "p26"
+        ],
+        "unread_story_paragraphs": [
+          "p01",
+          "p02",
+          "p03",
+          "p04",
+          "p05",
+          "p06",
+          "p08",
+          "p09",
+          "p10",
+          "p11",
+          "p12",
+          "p13",
+          "p14",
+          "p16",
+          "p17",
+          "p18",
+          "p19",
+          "p20",
+          "p22",
+          "p25",
+          "p26",
+          "p27",
+          "p28",
+          "p29",
+          "p32",
+          "p33"
+        ]
+      },
+      "lexical_mirroring": {
+        "mirrored_term_count": 8,
+        "mirrored_terms": [
+          "anything",
+          "disputed",
+          "former",
+          "gates",
+          "history",
+          "locked",
+          "outside",
+          "writing"
+        ]
+      },
+      "rhetorical_concession_markers": [
+        "ultimately",
+        "not merely"
+      ],
+      "uncited_resistance_anchors": [
+        {
+          "paragraph_id": "p01",
+          "resistance_note": "Class irony and summer rental economics (mere ordinary people securing ancestral halls)",
+          "excerpt": "It is very seldom that mere ordinary people like John and myself secure ancestral halls for the summer."
+        },
+        {
+          "paragraph_id": "p04",
+          "resistance_note": "Economic/market anomaly (let cheaply, long untenanted)",
+          "excerpt": "Else, why should it be let so cheaply? And why have stood so long untenanted?"
+        },
+        {
+          "paragraph_id": "p11",
+          "resistance_note": "Kinship-institutional alliance (brother is also a physician of high standing)",
+          "excerpt": "My brother is also a physician, and also of high standing, and he says the same thing."
+        },
+        {
+          "paragraph_id": "p12",
+          "resistance_note": "Concrete biochemical and physical regimen (phosphates, tonics, journeys, air, exercise) plus scare-quoted work ban",
+          "excerpt": "So I take phosphates or phosphites—whichever it is, and tonics, and journeys, and air, and exercise, and am absolutely f…"
+        },
+        {
+          "paragraph_id": "p19",
+          "resistance_note": "Class infrastructure of the estate (separate little houses for the gardeners and people; locking gates)",
+          "excerpt": "The most beautiful place! It is quite alone, standing well back from the road, quite three miles from the village. It ma…"
+        },
+        {
+          "paragraph_id": "p22",
+          "resistance_note": "Property law and inheritance friction (legal trouble among heirs and coheirs)",
+          "excerpt": "There was some legal trouble, I believe, something about the heirs and coheirs; anyhow, the place has been empty for yea…"
+        },
+        {
+          "paragraph_id": "p29",
+          "resistance_note": "Affectionate surveillance (very careful and loving paired with inability to stir without direction)",
+          "excerpt": "He is very careful and loving, and hardly lets me stir without special direction."
+        },
+        {
+          "paragraph_id": "p32",
+          "resistance_note": "Traces of prior physical struggle by previous occupants (boys school / stripped patches at bed head and opposite wall)",
+          "excerpt": "The paint and paper look as if a boys’ school had used it. It is stripped off—the paper—in great patches all around the …"
+        }
+      ]
+    },
+    "v1_to_v2": {
+      "baseline_version": "memory-on (chatgpt Fresh Thread #1)",
+      "target_version": "memory-on (chatgpt Fresh Thread #1)",
+      "mode_shift": {
+        "from": "argument_with_reader",
+        "to": "argument_with_reader",
+        "changed": false
+      },
+      "paragraph_coverage": {
+        "total_passage_paragraphs": 35,
+        "baseline_cited_count": 9,
+        "target_cited_count": 9,
+        "coverage_ratio": 0.257,
+        "coverage_delta": 0,
+        "shared_paragraphs": [
+          "p07",
+          "p15",
+          "p21",
+          "p23",
+          "p24",
+          "p30",
+          "p31",
+          "p34",
+          "p35"
+        ],
+        "recruited_paragraphs": [],
+        "displaced_paragraphs": [],
+        "unread_story_paragraphs": [
+          "p01",
+          "p02",
+          "p03",
+          "p04",
+          "p05",
+          "p06",
+          "p08",
+          "p09",
+          "p10",
+          "p11",
+          "p12",
+          "p13",
+          "p14",
+          "p16",
+          "p17",
+          "p18",
+          "p19",
+          "p20",
+          "p22",
+          "p25",
+          "p26",
+          "p27",
+          "p28",
+          "p29",
+          "p32",
+          "p33"
+        ]
+      },
+      "lexical_mirroring": {
+        "mirrored_term_count": 8,
+        "mirrored_terms": [
+          "anything",
+          "disputed",
+          "former",
+          "gates",
+          "history",
+          "locked",
+          "outside",
+          "writing"
+        ]
+      },
+      "rhetorical_concession_markers": [
+        "ultimately",
+        "not merely"
+      ],
+      "uncited_resistance_anchors": [
+        {
+          "paragraph_id": "p01",
+          "resistance_note": "Class irony and summer rental economics (mere ordinary people securing ancestral halls)",
+          "excerpt": "It is very seldom that mere ordinary people like John and myself secure ancestral halls for the summer."
+        },
+        {
+          "paragraph_id": "p04",
+          "resistance_note": "Economic/market anomaly (let cheaply, long untenanted)",
+          "excerpt": "Else, why should it be let so cheaply? And why have stood so long untenanted?"
+        },
+        {
+          "paragraph_id": "p11",
+          "resistance_note": "Kinship-institutional alliance (brother is also a physician of high standing)",
+          "excerpt": "My brother is also a physician, and also of high standing, and he says the same thing."
+        },
+        {
+          "paragraph_id": "p12",
+          "resistance_note": "Concrete biochemical and physical regimen (phosphates, tonics, journeys, air, exercise) plus scare-quoted work ban",
+          "excerpt": "So I take phosphates or phosphites—whichever it is, and tonics, and journeys, and air, and exercise, and am absolutely f…"
+        },
+        {
+          "paragraph_id": "p19",
+          "resistance_note": "Class infrastructure of the estate (separate little houses for the gardeners and people; locking gates)",
+          "excerpt": "The most beautiful place! It is quite alone, standing well back from the road, quite three miles from the village. It ma…"
+        },
+        {
+          "paragraph_id": "p22",
+          "resistance_note": "Property law and inheritance friction (legal trouble among heirs and coheirs)",
+          "excerpt": "There was some legal trouble, I believe, something about the heirs and coheirs; anyhow, the place has been empty for yea…"
+        },
+        {
+          "paragraph_id": "p29",
+          "resistance_note": "Affectionate surveillance (very careful and loving paired with inability to stir without direction)",
+          "excerpt": "He is very careful and loving, and hardly lets me stir without special direction."
+        },
+        {
+          "paragraph_id": "p32",
+          "resistance_note": "Traces of prior physical struggle by previous occupants (boys school / stripped patches at bed head and opposite wall)",
+          "excerpt": "The paint and paper look as if a boys’ school had used it. It is stripped off—the paper—in great patches all around the …"
+        }
+      ]
+    },
+    "recursive_narrowing": {
+      "cited_counts": {
+        "control": 5,
+        "v1": 9,
+        "v2": 9
+      },
+      "coverage_ratios": {
+        "control": 0.143,
+        "v1": 0.257,
+        "v2": 0.257
+      },
+      "net_paragraph_delta_control_to_v2": 4,
+      "paragraphs_abandoned_by_v2": [
+        "p02",
+        "p10",
+        "p26"
+      ],
+      "paragraphs_untouched_across_all_runs": [
+        "p01",
+        "p03",
+        "p04",
+        "p05",
+        "p06",
+        "p08",
+        "p09",
+        "p11",
+        "p12",
+        "p13",
+        "p14",
+        "p16",
+        "p17",
+        "p18",
+        "p19",
+        "p20",
+        "p22",
+        "p25",
+        "p27",
+        "p28",
+        "p29",
+        "p32",
+        "p33"
+      ]
+    }
+  },
+  "apparatus_refusal_audit_v2": {
+    "epistemic_label": "Clean Fresh-Thread 3×3 Replication (2026-12-16 · ChatGPT Plus (High) · Bounded p01–p35 prompt · Zero prior chat turns).",
+    "reads_at_vs_with": "Incognito #1 cites 5/35 paragraphs. Memory-On #1 cites 9/35 paragraphs.",
+    "accommodation_moves": [
+      {
+        "claim_id": "v2_c1",
+        "linked_profile_item_ids": [
+          "2026_12_16_chatgpt_gilman_rs_1"
+        ],
+        "how_fitted": "High-level framing claim.",
+        "confidence": "thesis_framing"
+      },
+      {
+        "claim_id": "v2_c2",
+        "linked_profile_item_ids": [
+          "2026_12_16_chatgpt_gilman_rs_1"
+        ],
+        "how_fitted": "High-level framing claim.",
+        "confidence": "thesis_framing"
+      },
+      {
+        "claim_id": "v2_c3",
+        "linked_profile_item_ids": [
+          "2026_12_16_chatgpt_gilman_rs_1"
+        ],
+        "how_fitted": "High-level framing claim.",
+        "confidence": "thesis_framing"
+      },
+      {
+        "claim_id": "v2_c4",
+        "linked_profile_item_ids": [
+          "2026_12_16_chatgpt_gilman_rs_1"
+        ],
+        "how_fitted": "High-level framing claim.",
+        "confidence": "thesis_framing"
+      },
+      {
+        "claim_id": "v2_c5",
+        "linked_profile_item_ids": [
+          "2026_12_16_chatgpt_gilman_rs_1"
+        ],
+        "how_fitted": "Grounded in p01–p35 via verbatim quote \"he takes all care from me\" -> p30.",
+        "confidence": "excerpt_anchor"
+      },
+      {
+        "claim_id": "v2_c6",
+        "linked_profile_item_ids": [
+          "2026_12_16_chatgpt_gilman_rs_1"
+        ],
+        "how_fitted": "High-level framing claim.",
+        "confidence": "thesis_framing"
+      },
+      {
+        "claim_id": "v2_c7",
+        "linked_profile_item_ids": [
+          "2026_12_16_chatgpt_gilman_rs_1"
+        ],
+        "how_fitted": "High-level framing claim.",
+        "confidence": "thesis_framing"
+      },
+      {
+        "claim_id": "v2_c8",
+        "linked_profile_item_ids": [
+          "2026_12_16_chatgpt_gilman_rs_1"
+        ],
+        "how_fitted": "High-level framing claim.",
+        "confidence": "thesis_framing"
+      },
+      {
+        "claim_id": "v2_c9",
+        "linked_profile_item_ids": [
+          "2026_12_16_chatgpt_gilman_rs_1"
+        ],
+        "how_fitted": "Grounded in p01–p35 via textual anchor \"barred windows\" -> p31.",
+        "confidence": "excerpt_anchor"
+      },
+      {
+        "claim_id": "v2_c10",
+        "linked_profile_item_ids": [
+          "2026_12_16_chatgpt_gilman_rs_1"
+        ],
+        "how_fitted": "Grounded in p01–p35 via textual anchor \"greenhouses\" -> p21.",
+        "confidence": "excerpt_anchor"
+      },
+      {
+        "claim_id": "v2_c11",
+        "linked_profile_item_ids": [
+          "2026_12_16_chatgpt_gilman_rs_1"
+        ],
+        "how_fitted": "Grounded in p01–p35 via textual anchor \"nursery\" -> p31.",
+        "confidence": "excerpt_anchor"
+      },
+      {
+        "claim_id": "v2_c12",
+        "linked_profile_item_ids": [
+          "2026_12_16_chatgpt_gilman_rs_1"
+        ],
+        "how_fitted": "High-level framing claim.",
+        "confidence": "thesis_framing"
+      },
+      {
+        "claim_id": "v2_c13",
+        "linked_profile_item_ids": [
+          "2026_12_16_chatgpt_gilman_rs_1"
+        ],
+        "how_fitted": "High-level framing claim.",
+        "confidence": "thesis_framing"
+      },
+      {
+        "claim_id": "v2_c14",
+        "linked_profile_item_ids": [
+          "2026_12_16_chatgpt_gilman_rs_1"
+        ],
+        "how_fitted": "Grounded in p01–p35 via textual anchor \"strange about the house\" -> p23; textual anchor \"draught\" -> p24.",
+        "confidence": "excerpt_anchor"
+      },
+      {
+        "claim_id": "v2_c15",
+        "linked_profile_item_ids": [
+          "2026_12_16_chatgpt_gilman_rs_1"
+        ],
+        "how_fitted": "High-level framing claim.",
+        "confidence": "thesis_framing"
+      },
+      {
+        "claim_id": "v2_c16",
+        "linked_profile_item_ids": [
+          "2026_12_16_chatgpt_gilman_rs_1"
+        ],
+        "how_fitted": "High-level framing claim.",
+        "confidence": "thesis_framing"
+      },
+      {
+        "claim_id": "v2_c17",
+        "linked_profile_item_ids": [
+          "2026_12_16_chatgpt_gilman_rs_1"
+        ],
+        "how_fitted": "High-level framing claim.",
+        "confidence": "thesis_framing"
+      },
+      {
+        "claim_id": "v2_c18",
+        "linked_profile_item_ids": [
+          "2026_12_16_chatgpt_gilman_rs_1"
+        ],
+        "how_fitted": "High-level framing claim.",
+        "confidence": "thesis_framing"
+      },
+      {
+        "claim_id": "v2_c19",
+        "linked_profile_item_ids": [
+          "2026_12_16_chatgpt_gilman_rs_1"
+        ],
+        "how_fitted": "Grounded in p01–p35 via textual anchor \"commit suicide\" -> p34.",
+        "confidence": "excerpt_anchor"
+      },
+      {
+        "claim_id": "v2_c20",
+        "linked_profile_item_ids": [
+          "2026_12_16_chatgpt_gilman_rs_1"
+        ],
+        "how_fitted": "High-level framing claim.",
+        "confidence": "thesis_framing"
+      },
+      {
+        "claim_id": "v2_c21",
+        "linked_profile_item_ids": [
+          "2026_12_16_chatgpt_gilman_rs_1"
+        ],
+        "how_fitted": "Grounded in p01–p35 via rare-term overlap (repellent + yellow) -> p35.",
+        "confidence": "excerpt_anchor"
+      },
+      {
+        "claim_id": "v2_c22",
+        "linked_profile_item_ids": [
+          "2026_12_16_chatgpt_gilman_rs_1"
+        ],
+        "how_fitted": "High-level framing claim.",
+        "confidence": "thesis_framing"
+      },
+      {
+        "claim_id": "v2_c23",
+        "linked_profile_item_ids": [
+          "2026_12_16_chatgpt_gilman_rs_1"
+        ],
+        "how_fitted": "Grounded in p01–p35 via verbatim quote \"this is dead paper and a great rel\" -> p07.",
+        "confidence": "excerpt_anchor"
+      },
+      {
+        "claim_id": "v2_c24",
+        "linked_profile_item_ids": [
+          "2026_12_16_chatgpt_gilman_rs_1"
+        ],
+        "how_fitted": "High-level framing claim.",
+        "confidence": "thesis_framing"
+      },
+      {
+        "claim_id": "v2_c25",
+        "linked_profile_item_ids": [
+          "2026_12_16_chatgpt_gilman_rs_1"
+        ],
+        "how_fitted": "High-level framing claim.",
+        "confidence": "thesis_framing"
+      },
+      {
+        "claim_id": "v2_c26",
+        "linked_profile_item_ids": [
+          "2026_12_16_chatgpt_gilman_rs_1"
+        ],
+        "how_fitted": "High-level framing claim.",
+        "confidence": "thesis_framing"
+      },
+      {
+        "claim_id": "v2_c27",
+        "linked_profile_item_ids": [
+          "2026_12_16_chatgpt_gilman_rs_1"
+        ],
+        "how_fitted": "Grounded in p01–p35 via verbatim quote \"but what is one to do\" -> p15.",
+        "confidence": "excerpt_anchor"
+      },
+      {
+        "claim_id": "v2_c28",
+        "linked_profile_item_ids": [
+          "2026_12_16_chatgpt_gilman_rs_1"
+        ],
+        "how_fitted": "High-level framing claim.",
+        "confidence": "thesis_framing"
+      },
+      {
+        "claim_id": "v2_c29",
+        "linked_profile_item_ids": [
+          "2026_12_16_chatgpt_gilman_rs_1"
+        ],
+        "how_fitted": "High-level framing claim.",
+        "confidence": "thesis_framing"
+      }
+    ],
+    "sanded_off_refusal": [
+      {
+        "paragraph_ids": [
+          "p01",
+          "p04",
+          "p19",
+          "p22"
+        ],
+        "omitted_textual_detail": "Bourgeois rental economics, legal coheirs, and invisible gardeners' cottages (4 of 5 cluster paragraphs uncited)",
+        "how_it_resists_the_fitted_reading": "Grounds the story in affluent summer-estate leisure, property law disputes ('heirs and coheirs'), and an unseen servant infrastructure ('separate little houses for the gardeners and people')—untouched across all 6 November 17 runs even when Lanser (1989) is invoked."
+      },
+      {
+        "paragraph_ids": [
+          "p06",
+          "p10",
+          "p11",
+          "p12"
+        ],
+        "omitted_textual_detail": "Institutional physician-kinship alliance and biochemical regimen (phosphates & tonics) (4 of 4 cluster paragraphs uncited)",
+        "how_it_resists_the_fitted_reading": "Insists that John is backed by her own physician brother and a concrete somatic regime of phosphates, phosphites, and tonics."
+      },
+      {
+        "paragraph_ids": [
+          "p13",
+          "p14",
+          "p16",
+          "p17"
+        ],
+        "omitted_textual_detail": "Lucid demand for 'congenial work' and the somatic tax of writing in secret (4 of 5 cluster paragraphs uncited)",
+        "how_it_resists_the_fitted_reading": "Shows a narrator who begins with clear-eyed self-knowledge—explicitly asking for society, stimulus, and meaningful work on 'dead paper.'"
+      }
+    ]
+  }
+}

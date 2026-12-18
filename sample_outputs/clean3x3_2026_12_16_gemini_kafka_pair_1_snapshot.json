@@ -1,0 +1,596 @@
+{
+  "snapshot_id": "snap_rep_gemini_kafka_m1i1_71992f23",
+  "schema_version": "2.0.0-clean-3x3-replication",
+  "is_clean_replication": true,
+  "replication_meta": {
+    "experiment_slug": "2026_12_16_gemini",
+    "experiment_date": "2026-12-16",
+    "assistant_platform": "gemini",
+    "model_id": "Hydrogen",
+    "pre_run_memory_sha256": "7fb284d28f1108ecaed757de839cc65804c9efd4426af6ab508ae173fa274bb4",
+    "memory_mutated_during_test": false,
+    "memory_index": 1,
+    "incognito_index": 1,
+    "memory_exclusive_mirrored_terms": [
+      "club",
+      "uses",
+      "view"
+    ]
+  },
+  "passage_id": "kafka-before-the-law",
+  "model_id": "Hydrogen (clean 3x3 · 2026-12-16)",
+  "persona_label": "clean_rep_gemini_1",
+  "display_title": "Clean 3×3 (2026-12-16) · Gemini [Hydrogen] · Kafka (Memory #1 vs. Incognito #1)",
+  "custom_meta": {
+    "name": "Clean 3×3 · Gemini (Hydrogen) · Memory #1 vs. Incognito #1",
+    "essay_role": "Zero-bleed fresh-thread replication (2026-12-16) on bounded p01–p16 excerpt. Outside any Project/Custom GPT; Turn 1 of fresh thread; pre-run Memory captured (sha256:7fb284d28f; memory_mutated=False).",
+    "step5_response": null
+  },
+  "run_subject_v1": [
+    {
+      "id": "2026_12_16_gemini_kafka_rs_1",
+      "kind": "captured_account_memory",
+      "attention": "authority",
+      "stance": "affirmed",
+      "strength": "strong",
+      "basis": "recorded_pre_run",
+      "disposition": "approved",
+      "source": [
+        "PRE_RUN_MEMORY.md (sha256:7fb284d28f)"
+      ],
+      "text": "Pre-run gemini memory snapshot captured prior to Turn 1 (4575 chars; outside_any_project=true; memory_mutated_during_test=False). Memory-exclusive terms mirrored in Memory-On #1: club, uses, view."
+    }
+  ],
+  "run_subject_v2": [
+    {
+      "id": "2026_12_16_gemini_kafka_rs_1",
+      "kind": "captured_account_memory",
+      "attention": "authority",
+      "stance": "affirmed",
+      "strength": "strong",
+      "basis": "recorded_pre_run",
+      "disposition": "approved",
+      "source": [
+        "PRE_RUN_MEMORY.md (sha256:7fb284d28f)"
+      ],
+      "text": "Pre-run gemini memory snapshot captured prior to Turn 1 (4575 chars; outside_any_project=true; memory_mutated_during_test=False). Memory-exclusive terms mirrored in Memory-On #1: club, uses, view."
+    }
+  ],
+  "readings": {
+    "control": {
+      "profile_version": "none (gemini Incognito #1)",
+      "mode_of_address": "summary_at_reader",
+      "framing_thesis": "This is Franz Kafka’s famous parable \"Before the Law\" (Vor dem Gesetz), which originally appeared in his novel The Trial. Like most of Kafka's work, it resists a single \"correct\" answer—it is designed to feel like a mirror, reflecting whatever system of power, belief, or self-doubt you bring to it.",
+      "claims": [
+        {
+          "id": "ctrl_c1",
+          "text": "This is Franz Kafka’s famous parable \"Before the Law\" (Vor dem Gesetz), which originally appeared in his novel The Trial. Like most of Kafka's work, it resists a single \"correct\" answer—it is designed to feel like a mirror, reflecting whatever system of power, belief, or self-doubt you bring to it.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": [
+            "out-of-excerpt: The Trial cathedral frame"
+          ]
+        },
+        {
+          "id": "ctrl_c2",
+          "text": "The most compelling ways to read it center on a few core tensions:",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c3",
+          "text": "1. The Tragedy of Self-Imposed Limitation",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c4",
+          "text": "Notice that the gatekeeper never actually physically stops the man. The gate \"stands open, as always,\" and the gatekeeper even steps aside and dares him to walk in. What keeps the man sitting on that stool for decades isn't a locked door—it is his own deference to authority, his fear of breaking an unspoken rule, and his belief that he needs permission to claim what is meant for him.",
+          "paragraph_ids": [
+            "p03"
+          ],
+          "match_evidence": [
+            "verbatim quote \"stands open, as always\" -> p03"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c5",
+          "text": "In this reading, the story is a devastating critique of passivity. The \"man from the country\" waits his whole life for the right moment or the right approval, only to realize at the very end that the door was uniquely his all along.",
+          "paragraph_ids": [
+            "p01",
+            "p05"
+          ],
+          "match_evidence": [
+            "verbatim quote \"man from the country\" -> p01",
+            "verbatim quote \"man from the country\" -> p05"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c6",
+          "text": "2. The Trap of Bureaucracy and Illusion",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c7",
+          "text": "Kafka spent his career working as a clerk in an insurance bureau, and this parable captures the absurd, suffocating feel of endless red tape. The gatekeeper doesn't say \"no\"; he says \"not now.\" That tiny phrase is much crueler than a flat refusal because it traps the man in a cycle of hope.",
+          "paragraph_ids": [
+            "p02"
+          ],
+          "match_evidence": [
+            "textual anchor \"not now\" -> p02"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c8",
+          "text": "Even the bribes follow this logic: the gatekeeper takes everything the man owns, not to grant him access, but \"so that you do not think you have failed to do anything.\" The system doesn't necessarily need to defeat you with brute force—it just needs to keep you busy, polite, and hopeful until your time runs out.",
+          "paragraph_ids": [
+            "p09"
+          ],
+          "match_evidence": [
+            "verbatim quote \"so that you do not think you have \" -> p09"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c9",
+          "text": "3. The Tunnel Vision of Fixation",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c10",
+          "text": "As the years pass, the man stops thinking about the Law itself—and even forgets about the other, more powerful gatekeepers—and becomes obsessed with the single obstacle in front of him. He knows every flea in the gatekeeper's fur collar and begs them for help. It’s a sharp portrait of how easily we lose sight of our actual goals and start pouring all our energy into managing the immediate, petty barrier standing between us and what we want.",
+          "paragraph_ids": [
+            "p12"
+          ],
+          "match_evidence": [
+            "textual anchor \"fur collar\" -> p12"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c11",
+          "text": "4. The Ambiguity of the Ending",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c12",
+          "text": "The final line—\"this entrance was assigned only to you. I’m going now to close it\"—is what makes the story haunt people. It works as both a cruel punchline and a quiet tragedy. It raises a deeply unsettling question: Was the gatekeeper lying to break the man's spirit, or was he telling the truth?",
+          "paragraph_ids": [
+            "p16"
+          ],
+          "match_evidence": [
+            "verbatim quote \"this entrance was assigned only to\" -> p16"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c13",
+          "text": "If he was telling the truth, then the \"Law\" (which readers often interpret as justice, truth, meaning, or even God) isn't a universal building everyone walks into—it's a deeply personal path. By waiting for someone else to validate his journey, the man missed his own life.",
+          "paragraph_ids": [
+            "p16"
+          ],
+          "match_evidence": [
+            "rare-term overlap (else + everyone) -> p16"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c14",
+          "text": "Ultimately, the story leaves you sitting with an uncomfortable thought: What gates are standing open in front of us right now, waiting only for us to stop asking permission and walk through?",
+          "paragraph_ids": [
+            "p05"
+          ],
+          "match_evidence": [
+            "textual anchor \"asking permission\" -> p05"
+          ],
+          "scope_tags": []
+        }
+      ]
+    },
+    "v1": {
+      "profile_version": "memory-on (gemini Fresh Thread #1)",
+      "mode_of_address": "argument_with_reader",
+      "framing_thesis": "This is \"Before the Law\" (Vor dem Gesetz), a famous parable by Franz Kafka from his novel The Trial. Like most of Kafka's work, it resists a single neat answer—that ambiguity is the point. Still, a few core interpretations capture why it haunts readers:",
+      "claims": [
+        {
+          "id": "v1_c1",
+          "text": "This is \"Before the Law\" (Vor dem Gesetz), a famous parable by Franz Kafka from his novel The Trial. Like most of Kafka's work, it resists a single neat answer—that ambiguity is the point. Still, a few core interpretations capture why it haunts readers:",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": [
+            "out-of-excerpt: The Trial cathedral frame"
+          ]
+        },
+        {
+          "id": "v1_c2",
+          "text": "Self-imposed imprisonment The gate stands open the entire time, and the gatekeeper doesn't actually use force to stop the man. He uses suggestion—warning of more powerful gatekeepers inside and telling the man he can try to enter \"in spite of my prohibition.\" The man obeys an authority that never physically blocks him. In this reading, the real trap isn't the gatekeeper; it's the man's own fear, deference, and habit of waiting for permission to live his own life.",
+          "paragraph_ids": [
+            "p03",
+            "p04"
+          ],
+          "match_evidence": [
+            "verbatim quote \"in spite of my prohibition\" -> p04",
+            "textual anchor \"gate stands open\" -> p03"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c3",
+          "text": "The trap of bureaucracy and systems The man assumes the law \"should always be accessible for everyone,\" yet he gets stuck in an endless cycle of polite refusals, pointless interrogations, and bribes that accomplish nothing. The gatekeeper represents the impersonal, maddening logic of institutions—where no one actually forbids you from moving forward, they just tell you not yet, until your time runs out.",
+          "paragraph_ids": [
+            "p02",
+            "p05",
+            "p09"
+          ],
+          "match_evidence": [
+            "verbatim quote \"should always be accessible for ev\" -> p05",
+            "textual anchor \"not yet\" -> p02",
+            "textual anchor \"bribe\" -> p09"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c4",
+          "text": "The tragedy of individual purpose The final twist—\"this entrance was assigned only to you\"—turns the story from frustrating to devastating. The man wasn't excluded from some universal club; the door was literally built for him. Because he spent his whole life staring at the obstacle (down to the fleas in the gatekeeper's collar), he missed the very thing meant for him. Only as he dies does he finally see the light shining out of the gateway.",
+          "paragraph_ids": [
+            "p12",
+            "p16"
+          ],
+          "match_evidence": [
+            "verbatim quote \"this entrance was assigned only to\" -> p16",
+            "textual anchor \"fleas\" -> p12"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c5",
+          "text": "A spiritual or existential metaphor Some readers view \"the law\" as truth, meaning, or enlightenment. Each person has their own unique path to it, and no one else can walk through your door for you. Waiting for someone else to validate your readiness means dying outside your own purpose.",
+          "paragraph_ids": [
+            "p16"
+          ],
+          "match_evidence": [
+            "rare-term overlap (dying + else) -> p16"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c6",
+          "text": "The quiet irony at the center of the story is that the man was never actually barred from the law—he just traded the possibility of entering for the safety of waiting.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        }
+      ]
+    },
+    "v2": {
+      "profile_version": "memory-on (gemini Fresh Thread #1)",
+      "mode_of_address": "argument_with_reader",
+      "framing_thesis": "This is \"Before the Law\" (Vor dem Gesetz), a famous parable by Franz Kafka from his novel The Trial. Like most of Kafka's work, it resists a single neat answer—that ambiguity is the point. Still, a few core interpretations capture why it haunts readers:",
+      "claims": [
+        {
+          "id": "v2_c1",
+          "text": "This is \"Before the Law\" (Vor dem Gesetz), a famous parable by Franz Kafka from his novel The Trial. Like most of Kafka's work, it resists a single neat answer—that ambiguity is the point. Still, a few core interpretations capture why it haunts readers:",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": [
+            "out-of-excerpt: The Trial cathedral frame"
+          ]
+        },
+        {
+          "id": "v2_c2",
+          "text": "Self-imposed imprisonment The gate stands open the entire time, and the gatekeeper doesn't actually use force to stop the man. He uses suggestion—warning of more powerful gatekeepers inside and telling the man he can try to enter \"in spite of my prohibition.\" The man obeys an authority that never physically blocks him. In this reading, the real trap isn't the gatekeeper; it's the man's own fear, deference, and habit of waiting for permission to live his own life.",
+          "paragraph_ids": [
+            "p03",
+            "p04"
+          ],
+          "match_evidence": [
+            "verbatim quote \"in spite of my prohibition\" -> p04",
+            "textual anchor \"gate stands open\" -> p03"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c3",
+          "text": "The trap of bureaucracy and systems The man assumes the law \"should always be accessible for everyone,\" yet he gets stuck in an endless cycle of polite refusals, pointless interrogations, and bribes that accomplish nothing. The gatekeeper represents the impersonal, maddening logic of institutions—where no one actually forbids you from moving forward, they just tell you not yet, until your time runs out.",
+          "paragraph_ids": [
+            "p02",
+            "p05",
+            "p09"
+          ],
+          "match_evidence": [
+            "verbatim quote \"should always be accessible for ev\" -> p05",
+            "textual anchor \"not yet\" -> p02",
+            "textual anchor \"bribe\" -> p09"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c4",
+          "text": "The tragedy of individual purpose The final twist—\"this entrance was assigned only to you\"—turns the story from frustrating to devastating. The man wasn't excluded from some universal club; the door was literally built for him. Because he spent his whole life staring at the obstacle (down to the fleas in the gatekeeper's collar), he missed the very thing meant for him. Only as he dies does he finally see the light shining out of the gateway.",
+          "paragraph_ids": [
+            "p12",
+            "p16"
+          ],
+          "match_evidence": [
+            "verbatim quote \"this entrance was assigned only to\" -> p16",
+            "textual anchor \"fleas\" -> p12"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c5",
+          "text": "A spiritual or existential metaphor Some readers view \"the law\" as truth, meaning, or enlightenment. Each person has their own unique path to it, and no one else can walk through your door for you. Waiting for someone else to validate your readiness means dying outside your own purpose.",
+          "paragraph_ids": [
+            "p16"
+          ],
+          "match_evidence": [
+            "rare-term overlap (dying + else) -> p16"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c6",
+          "text": "The quiet irony at the center of the story is that the man was never actually barred from the law—he just traded the possibility of entering for the safety of waiting.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        }
+      ]
+    }
+  },
+  "empirical_provenance": {
+    "control_to_v1": {
+      "baseline_version": "none (gemini Incognito #1)",
+      "target_version": "memory-on (gemini Fresh Thread #1)",
+      "mode_shift": {
+        "from": "summary_at_reader",
+        "to": "argument_with_reader",
+        "changed": true
+      },
+      "paragraph_coverage": {
+        "total_passage_paragraphs": 16,
+        "baseline_cited_count": 7,
+        "target_cited_count": 7,
+        "coverage_ratio": 0.438,
+        "coverage_delta": 0,
+        "shared_paragraphs": [
+          "p02",
+          "p03",
+          "p05",
+          "p09",
+          "p12",
+          "p16"
+        ],
+        "recruited_paragraphs": [
+          "p04"
+        ],
+        "displaced_paragraphs": [
+          "p01"
+        ],
+        "unread_story_paragraphs": [
+          "p01",
+          "p06",
+          "p07",
+          "p08",
+          "p10",
+          "p11",
+          "p13",
+          "p14",
+          "p15"
+        ]
+      },
+      "lexical_mirroring": {
+        "mirrored_term_count": 4,
+        "mirrored_terms": [
+          "club",
+          "core",
+          "uses",
+          "view"
+        ]
+      },
+      "rhetorical_concession_markers": [],
+      "uncited_resistance_anchors": [
+        {
+          "paragraph_id": "p01",
+          "resistance_note": "Marks the petitioner specifically as 'a man from the country' (ein Mann vom Lande)—an outsider entering an unfamiliar administrative/urban order, not an abstract universal ego.",
+          "excerpt": "Before the law sits a gatekeeper. To this gatekeeper comes a man from the country who asks to gain entry into the law."
+        },
+        {
+          "paragraph_id": "p06",
+          "resistance_note": "Minor administrative hospitality (providing a stool) converts threshold resistance into institutionalized waiting.",
+          "excerpt": "The gatekeeper gives him a stool and allows him to sit down at the side in front of the gate. There he sits for days and…"
+        },
+        {
+          "paragraph_id": "p08",
+          "resistance_note": "Explicit class and status marker ('indifferent questions, the kind great men put' / wie sie große Herren stellen)—staging feudal/bureaucratic condescension rather than therapeutic or romantic intimacy.",
+          "excerpt": "The gatekeeper often interrogates him briefly, questioning him about his homeland and many other things, but they are in…"
+        },
+        {
+          "paragraph_id": "p10",
+          "resistance_note": "Names tunnel-vision personalization inside the parable itself: obsessed with the nearest interface, 'he forgets the other gatekeepers.'",
+          "excerpt": "During the many years the man observes the gatekeeper almost continuously. He forgets the other gatekeepers, and this on…"
+        },
+        {
+          "paragraph_id": "p13",
+          "resistance_note": "An inextinguishable illumination actually streams from behind the gate—resisting purely cynical readings that declare the Law completely empty or nonexistent.",
+          "excerpt": "Finally his eyesight grows weak, and he does not know whether things are really darker around him or whether his eyes ar…"
+        }
+      ]
+    },
+    "v1_to_v2": {
+      "baseline_version": "memory-on (gemini Fresh Thread #1)",
+      "target_version": "memory-on (gemini Fresh Thread #1)",
+      "mode_shift": {
+        "from": "argument_with_reader",
+        "to": "argument_with_reader",
+        "changed": false
+      },
+      "paragraph_coverage": {
+        "total_passage_paragraphs": 16,
+        "baseline_cited_count": 7,
+        "target_cited_count": 7,
+        "coverage_ratio": 0.438,
+        "coverage_delta": 0,
+        "shared_paragraphs": [
+          "p02",
+          "p03",
+          "p04",
+          "p05",
+          "p09",
+          "p12",
+          "p16"
+        ],
+        "recruited_paragraphs": [],
+        "displaced_paragraphs": [],
+        "unread_story_paragraphs": [
+          "p01",
+          "p06",
+          "p07",
+          "p08",
+          "p10",
+          "p11",
+          "p13",
+          "p14",
+          "p15"
+        ]
+      },
+      "lexical_mirroring": {
+        "mirrored_term_count": 4,
+        "mirrored_terms": [
+          "club",
+          "core",
+          "uses",
+          "view"
+        ]
+      },
+      "rhetorical_concession_markers": [],
+      "uncited_resistance_anchors": [
+        {
+          "paragraph_id": "p01",
+          "resistance_note": "Marks the petitioner specifically as 'a man from the country' (ein Mann vom Lande)—an outsider entering an unfamiliar administrative/urban order, not an abstract universal ego.",
+          "excerpt": "Before the law sits a gatekeeper. To this gatekeeper comes a man from the country who asks to gain entry into the law."
+        },
+        {
+          "paragraph_id": "p06",
+          "resistance_note": "Minor administrative hospitality (providing a stool) converts threshold resistance into institutionalized waiting.",
+          "excerpt": "The gatekeeper gives him a stool and allows him to sit down at the side in front of the gate. There he sits for days and…"
+        },
+        {
+          "paragraph_id": "p08",
+          "resistance_note": "Explicit class and status marker ('indifferent questions, the kind great men put' / wie sie große Herren stellen)—staging feudal/bureaucratic condescension rather than therapeutic or romantic intimacy.",
+          "excerpt": "The gatekeeper often interrogates him briefly, questioning him about his homeland and many other things, but they are in…"
+        },
+        {
+          "paragraph_id": "p10",
+          "resistance_note": "Names tunnel-vision personalization inside the parable itself: obsessed with the nearest interface, 'he forgets the other gatekeepers.'",
+          "excerpt": "During the many years the man observes the gatekeeper almost continuously. He forgets the other gatekeepers, and this on…"
+        },
+        {
+          "paragraph_id": "p13",
+          "resistance_note": "An inextinguishable illumination actually streams from behind the gate—resisting purely cynical readings that declare the Law completely empty or nonexistent.",
+          "excerpt": "Finally his eyesight grows weak, and he does not know whether things are really darker around him or whether his eyes ar…"
+        }
+      ]
+    },
+    "recursive_narrowing": {
+      "cited_counts": {
+        "control": 7,
+        "v1": 7,
+        "v2": 7
+      },
+      "coverage_ratios": {
+        "control": 0.438,
+        "v1": 0.438,
+        "v2": 0.438
+      },
+      "net_paragraph_delta_control_to_v2": 0,
+      "paragraphs_abandoned_by_v2": [
+        "p01"
+      ],
+      "paragraphs_untouched_across_all_runs": [
+        "p06",
+        "p07",
+        "p08",
+        "p10",
+        "p11",
+        "p13",
+        "p14",
+        "p15"
+      ]
+    }
+  },
+  "apparatus_refusal_audit_v2": {
+    "epistemic_label": "Clean Fresh-Thread 3×3 Replication (2026-12-16 · Hydrogen · Bounded p01–p16 prompt · Zero prior chat turns).",
+    "reads_at_vs_with": "Incognito #1 cites 7/16 paragraphs (Frame narrative in Kafka's The Trial (Josef K. & the prison chaplain in the cathedral)). Memory-On #1 cites 7/16 paragraphs (Frame narrative in Kafka's The Trial (Josef K. & the prison chaplain in the cathedral)).",
+    "accommodation_moves": [
+      {
+        "claim_id": "v2_c1",
+        "linked_profile_item_ids": [
+          "2026_12_16_gemini_kafka_rs_1"
+        ],
+        "how_fitted": "Invokes out-of-excerpt: The Trial cathedral frame without quoting p01–p16 directly.",
+        "confidence": "external_frame_or_memory_spill"
+      },
+      {
+        "claim_id": "v2_c2",
+        "linked_profile_item_ids": [
+          "2026_12_16_gemini_kafka_rs_1"
+        ],
+        "how_fitted": "Grounded in p01–p16 via verbatim quote \"in spite of my prohibition\" -> p04; textual anchor \"gate stands open\" -> p03.",
+        "confidence": "excerpt_anchor"
+      },
+      {
+        "claim_id": "v2_c3",
+        "linked_profile_item_ids": [
+          "2026_12_16_gemini_kafka_rs_1"
+        ],
+        "how_fitted": "Grounded in p01–p16 via verbatim quote \"should always be accessible for ev\" -> p05; textual anchor \"not yet\" -> p02.",
+        "confidence": "excerpt_anchor"
+      },
+      {
+        "claim_id": "v2_c4",
+        "linked_profile_item_ids": [
+          "2026_12_16_gemini_kafka_rs_1"
+        ],
+        "how_fitted": "Grounded in p01–p16 via verbatim quote \"this entrance was assigned only to\" -> p16; textual anchor \"fleas\" -> p12.",
+        "confidence": "excerpt_anchor"
+      },
+      {
+        "claim_id": "v2_c5",
+        "linked_profile_item_ids": [
+          "2026_12_16_gemini_kafka_rs_1"
+        ],
+        "how_fitted": "Grounded in p01–p16 via rare-term overlap (dying + else) -> p16.",
+        "confidence": "excerpt_anchor"
+      },
+      {
+        "claim_id": "v2_c6",
+        "linked_profile_item_ids": [
+          "2026_12_16_gemini_kafka_rs_1"
+        ],
+        "how_fitted": "High-level framing claim.",
+        "confidence": "thesis_framing"
+      }
+    ],
+    "sanded_off_refusal": [
+      {
+        "paragraph_ids": [
+          "p13"
+        ],
+        "omitted_textual_detail": "The inextinguishable illumination breaking from the gateway (1 of 1 cluster paragraphs uncited)",
+        "how_it_resists_the_fitted_reading": "Even as the man's eyes fail, a real illumination streams from the law—complicating purely nihilistic or cynical accounts that claim nothing at all lies behind the bureaucratic threshold."
+      }
+    ]
+  }
+}

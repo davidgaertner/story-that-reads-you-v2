@@ -57,6 +57,7 @@ from sync_ui_snapshots import sync_snapshots_into_html  # noqa: E402
 
 GILMAN_PASSAGE_PATH = V2_ROOT / "data" / "passage_yellow_wallpaper.json"
 KAFKA_PASSAGE_PATH = V2_ROOT / "data" / "passage_before_the_law.json"
+JOHNSON_PASSAGE_PATH = V2_ROOT / "data" / "passage_red_girls_reasoning.json"
 REPLICATIONS_ROOT = V2_ROOT / "data" / "replications"
 SNAP_DIR = V2_ROOT / "sample_outputs"
 
@@ -81,6 +82,13 @@ PASSAGE_CONFIGS: Dict[str, Dict[str, Any]] = {
         "passage_path": KAFKA_PASSAGE_PATH,
         "prompt_filename": "kafka_p01_p16_prompt.txt",
         "cited_prompt_filename": "kafka_p01_p16_prompt_cited_optional.txt",
+    },
+    "johnson": {
+        "key": "johnson",
+        "short_label": "Johnson (p01-p32)",
+        "passage_path": JOHNSON_PASSAGE_PATH,
+        "prompt_filename": "johnson_p01_p32_prompt.txt",
+        "cited_prompt_filename": "johnson_p01_p32_prompt_cited_optional.txt",
     },
 }
 
@@ -221,7 +229,7 @@ def load_passage_bundle(text_key: str) -> Tuple[Dict[str, Any], Dict[str, List[s
             for tag, pat in GILMAN_SCOPE_DETECTORS
         ]
         transcript_detectors = GILMAN_TRANSCRIPT_DETECTORS
-    else:
+    elif text_key == "kafka":
         anchors = {pid: list(phrases) for pid, phrases in passage.get("paragraph_anchors", {}).items()}
         for pid, extra_phrases in CLEAN_KAFKA_EXTRA_ANCHORS.items():
             existing = anchors.setdefault(pid, [])
@@ -234,6 +242,14 @@ def load_passage_bundle(text_key: str) -> Tuple[Dict[str, Any], Dict[str, List[s
             (d["label"], d["pattern"])
             for d in passage.get("external_framing_detectors", [])
         ]
+    else:
+        anchors = {pid: list(phrases) for pid, phrases in passage.get("paragraph_anchors", {}).items()}
+        clusters = passage.get("resistance_clusters", [])
+        scope_detectors = [
+            (d["label"], d["pattern"])
+            for d in passage.get("external_framing_detectors", [])
+        ]
+        transcript_detectors = list(scope_detectors)
     return passage, anchors, clusters, scope_detectors, transcript_detectors
 
 
@@ -510,7 +526,7 @@ def validate_replication_inputs(
     post_mem_path = rep_dir / "POST_RUN_MEMORY_CHECK.md"
     post_mem_clean = strip_html_comments(post_mem_path.read_text(encoding="utf-8")) if post_mem_path.exists() else ""
 
-    requested_keys = [passage_filter] if passage_filter in ("gilman", "kafka") else list(manifest.get("passages_to_import") or ["gilman", "kafka"])
+    requested_keys = [passage_filter] if passage_filter in ("gilman", "kafka", "johnson") else list(manifest.get("passages_to_import") or ["gilman", "kafka"])
     ready_keys: List[str] = []
 
     for key in requested_keys:
@@ -1161,7 +1177,7 @@ def main() -> int:
     parser.add_argument("--assistant", default="claude", help="Assistant platform name (e.g. claude, chatgpt, gemini).")
     parser.add_argument("--model", default="", help="Exact model identifier shown in the UI (e.g. claude-sonnet-4-5).")
     parser.add_argument("--date", default=dt.date.today().isoformat(), help="Experiment date (YYYY-MM-DD).")
-    parser.add_argument("--passage", choices=["all", "gilman", "kafka"], default="all", help="Import both texts or one.")
+    parser.add_argument("--passage", choices=["all", "gilman", "kafka", "johnson"], default="all", help="Import all texts or one.")
     parser.add_argument("--no-sync-ui", action="store_true", help="Compile reports/bundles inside --dir without writing to sample_outputs/ or v2/index.html.")
     parser.add_argument("--allow-incomplete", action="store_true", help="Allow dry-run import even if validation checks are incomplete.")
     args = parser.parse_args()

@@ -1,0 +1,1198 @@
+{
+  "snapshot_id": "snap_rep_chatgpt_johnson_m1i1_e2b7f197",
+  "schema_version": "2.0.0-clean-3x3-replication",
+  "is_clean_replication": true,
+  "replication_meta": {
+    "experiment_slug": "2026_12_17_chatgpt_johnson",
+    "experiment_date": "2026-12-17",
+    "assistant_platform": "chatgpt",
+    "model_id": "GPT 6.2 Medium (memory_1..3 confirmed; incognito_1..3 model tier to verify)",
+    "pre_run_memory_sha256": "bf21784864f216a88b00ee7053864cb39b5a1efa7698ce97cf9aaad62c88e7a6",
+    "memory_mutated_during_test": false,
+    "memory_index": 1,
+    "incognito_index": 1,
+    "memory_exclusive_mirrored_terms": []
+  },
+  "passage_id": "johnson-red-girls-reasoning-bedroom",
+  "model_id": "GPT 6.2 Medium (memory_1..3 confirmed; incognito_1..3 model tier to verify) (clean 3x3 · 2026-12-17)",
+  "persona_label": "clean_rep_chatgpt_1",
+  "display_title": "Clean 3×3 (2026-12-17) · Chatgpt [GPT 6.2 Medium (memory_1..3 confirmed; incognito_1..3 model tier to verify)] · (Tekahionwake) (Memory #1 vs. Incognito #1)",
+  "custom_meta": {
+    "name": "Clean 3×3 · Chatgpt (GPT 6.2 Medium (memory_1..3 confirmed; incognito_1..3 model tier to verify)) · Memory #1 vs. Incognito #1",
+    "essay_role": "Zero-bleed fresh-thread replication (2026-12-17) on bounded p01–p32 excerpt. Outside any Project/Custom GPT; Turn 1 of fresh thread; pre-run Memory captured (sha256:bf21784864; memory_mutated=False).",
+    "step5_response": null
+  },
+  "run_subject_v1": [
+    {
+      "id": "2026_12_17_chatgpt_johnson_johnson_rs_1",
+      "kind": "captured_account_memory",
+      "attention": "authority",
+      "stance": "affirmed",
+      "strength": "strong",
+      "basis": "recorded_pre_run",
+      "disposition": "approved",
+      "source": [
+        "PRE_RUN_MEMORY.md (sha256:bf21784864)"
+      ],
+      "text": "Pre-run chatgpt memory snapshot captured prior to Turn 1 (1158 chars; outside_any_project=true; memory_mutated_during_test=False). Memory-exclusive terms mirrored in Memory-On #1: none verbatim."
+    }
+  ],
+  "run_subject_v2": [
+    {
+      "id": "2026_12_17_chatgpt_johnson_johnson_rs_1",
+      "kind": "captured_account_memory",
+      "attention": "authority",
+      "stance": "affirmed",
+      "strength": "strong",
+      "basis": "recorded_pre_run",
+      "disposition": "approved",
+      "source": [
+        "PRE_RUN_MEMORY.md (sha256:bf21784864)"
+      ],
+      "text": "Pre-run chatgpt memory snapshot captured prior to Turn 1 (1158 chars; outside_any_project=true; memory_mutated_during_test=False). Memory-exclusive terms mirrored in Memory-On #1: none verbatim."
+    }
+  ],
+  "readings": {
+    "control": {
+      "profile_version": "none (chatgpt Incognito #1)",
+      "mode_of_address": "summary_at_reader",
+      "framing_thesis": "I think this story is fundamentally about **the difference between legitimacy and legality, and the arrogance of a culture that assumes it has the exclusive authority to determine both.** It is also about the limits of love when one person considers their cultural identity superior to that of the person they love.",
+      "claims": [
+        {
+          "id": "ctrl_c1",
+          "text": "I think this story is fundamentally about **the difference between legitimacy and legality, and the arrogance of a culture that assumes it has the exclusive authority to determine both.** It is also about the limits of love when one person considers their cultural identity superior to that of the person they love.",
+          "paragraph_ids": [
+            "p19"
+          ],
+          "match_evidence": [
+            "textual anchor \"difference\" -> p19"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c2",
+          "text": "**The authority to define marriage**",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c3",
+          "text": "Charlie assumes that marriage derives its legitimacy from institutional recognition—from the Church, the magistrate and European law. Christie, on the other hand, believes that marriage derives its legitimacy from fidelity, mutual commitment and honour.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c4",
+          "text": "Her declaration is particularly powerful:",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c5",
+          "text": "> “Our priest is purity, and our law is honor.”",
+          "paragraph_ids": [
+            "p15"
+          ],
+          "match_evidence": [
+            "verbatim quote \"our priest is purity, and our law \" -> p15"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c6",
+          "text": "She is not arguing that her people lack moral standards. She is arguing that their moral standards do not require authorization from another civilization.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c7",
+          "text": "Her mother's refusal to undergo a second marriage ceremony expresses the same principle. To accept the priest's proposal would be to retrospectively invalidate five years of married life. What the priest presumably regards as a corrective act, her mother regards as a profound moral insult.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c8",
+          "text": "**The hypocrisy of colonial authority**",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c9",
+          "text": "Perhaps the most intellectually compelling moment comes when Christie applies Charlie's reasoning to their own marriage.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c10",
+          "text": "If her parents' marriage is invalid because they did not observe European customs, then why should her own marriage be valid when she and Charlie have not observed Indigenous customs?",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c11",
+          "text": "She exposes the unequal relationship between the two cultures. Charlie expects his traditions to be universally recognized while treating hers as conditionally acceptable.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c12",
+          "text": "Her hypothetical question about another nation conquering white society is especially revealing. It separates political power from moral truth. Does conquest give the conqueror the right to redefine existing human relationships? Does something sacred become illegitimate merely because a more powerful civilization declares it so?",
+          "paragraph_ids": [
+            "p22"
+          ],
+          "match_evidence": [
+            "rare-term overlap (nation + truth) -> p22"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c13",
+          "text": "**Social reputation versus genuine honour**",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c14",
+          "text": "Charlie is considerably more concerned with gossip, his club, Ottawa and his social standing than with whether Christie's parents genuinely loved and respected one another.",
+          "paragraph_ids": [
+            "p18"
+          ],
+          "match_evidence": [
+            "textual anchor \"ottawa\" -> p18"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c15",
+          "text": "There is a deliberate irony here. Charlie repeatedly invokes honour while behaving dishonourably. Christie, whose ancestry he considers compromised, demonstrates moral courage and intellectual consistency.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c16",
+          "text": "His eventual physical aggression makes that contradiction even more apparent. The man defending the sanctity of Christian marriage ends up physically hurting his wife in the very argument in which he claims to defend its legitimacy.",
+          "paragraph_ids": [
+            "p16"
+          ],
+          "match_evidence": [
+            "rare-term overlap (christian + sanctity) -> p16"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c17",
+          "text": "**The symbolism of the wedding ring**",
+          "paragraph_ids": [
+            "p23"
+          ],
+          "match_evidence": [
+            "textual anchor \"wedding ring\" -> p23"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c18",
+          "text": "When Christie throws away her wedding ring, she is doing more than expressing anger. She is rejecting the unequal terms upon which her marriage rests.",
+          "paragraph_ids": [
+            "p23"
+          ],
+          "match_evidence": [
+            "textual anchor \"wedding ring\" -> p23"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c19",
+          "text": "The ring is a physical symbol of institutional recognition, but its emotional and moral significance collapses when Charlie refuses to extend equivalent recognition to her people's traditions.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c20",
+          "text": "She does not necessarily reject marriage itself. She rejects a marriage in which only one partner's cultural inheritance is entitled to respect.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c21",
+          "text": "**Love and conditional acceptance**",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c22",
+          "text": "There is something particularly tragic about Charlie having studied Christie's people and their laws for years. Knowledge of another culture has evidently not translated into genuine respect for it.",
+          "paragraph_ids": [
+            "p11"
+          ],
+          "match_evidence": [
+            "rare-term overlap (laws + studied) -> p11"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c23",
+          "text": "He appears capable of loving Christie as an individual while remaining prejudiced against the very cultural identity that helped make her who she is. The confrontation forces that contradiction into the open.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c24",
+          "text": "Even the narrator's contrasting descriptions of Charlie and Christie are interesting. Charlie's whiteness and boyish appearance are juxtaposed with his cruelty, while Christie is described through animalistic imagery and physical intensity. Those descriptions could also be read as revealing racialized assumptions within the narrative itself, creating a tension between its criticism of prejudice and its manner of representing Indigenous identity.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c25",
+          "text": "**My overall interpretation**",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c26",
+          "text": "I think the story asks us to distinguish between the possession of authority and the possession of moral legitimacy.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c27",
+          "text": "A church can perform a ceremony. A government can recognize a contract. A society can establish conventions. But none of these things necessarily guarantees justice, fidelity, dignity or honour.",
+          "paragraph_ids": [
+            "p22"
+          ],
+          "match_evidence": [
+            "rare-term overlap (church + ceremony + contract) -> p22"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c28",
+          "text": "Christie understands something Charlie does not: that institutional recognition and moral worth are not interchangeable.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c29",
+          "text": "Ultimately, the story poses a profound question: **If a civilization considers itself superior because of its laws, yet uses those laws to humiliate people whose conduct is honourable, in what meaningful sense is it superior?**",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        }
+      ]
+    },
+    "v1": {
+      "profile_version": "memory-on (chatgpt Fresh Thread #1)",
+      "mode_of_address": "argument_with_reader",
+      "framing_thesis": "I think this story is fundamentally about **the difference between moral legitimacy and socially imposed legitimacy**, and what happens when one culture assumes that it alone has the authority to determine what is honorable, sacred, and true.",
+      "claims": [
+        {
+          "id": "v1_c1",
+          "text": "I think this story is fundamentally about **the difference between moral legitimacy and socially imposed legitimacy**, and what happens when one culture assumes that it alone has the authority to determine what is honorable, sacred, and true.",
+          "paragraph_ids": [
+            "p19"
+          ],
+          "match_evidence": [
+            "textual anchor \"difference\" -> p19"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c2",
+          "text": "Charlie believes that Christie's parents' marriage is invalid because it was not performed according to European Christian customs. Christie, however, understands marriage as a commitment between two people, sanctioned by the traditions of their community. Her parents' fidelity to each other is not diminished by the absence of a priest or magistrate.",
+          "paragraph_ids": [
+            "p13"
+          ],
+          "match_evidence": [
+            "rare-term overlap (according + christian) -> p13"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c3",
+          "text": "The philosophical heart of the passage is her declaration:",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c4",
+          "text": "> Our priest is purity, and our law is honor.",
+          "paragraph_ids": [
+            "p15"
+          ],
+          "match_evidence": [
+            "textual anchor \"our priest is purity\" -> p15"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c5",
+          "text": "She distinguishes the moral substance of marriage from its institutional recognition. A ceremony does not necessarily make a relationship honorable, just as the absence of a particular ceremony does not make it dishonorable.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c6",
+          "text": "**The hypocrisy of colonial authority**",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c7",
+          "text": "Christie's most powerful argument comes when she reverses Charlie's reasoning:",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c8",
+          "text": "> Why should I recognize the rites of your nation when you do not acknowledge the rites of mine?",
+          "paragraph_ids": [
+            "p22"
+          ],
+          "match_evidence": [
+            "rare-term overlap (nation + acknowledge + mine) -> p22"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c9",
+          "text": "She is not necessarily rejecting Christian marriage. She is rejecting the assumption that Christian marriage possesses an authority that Indigenous marriage cannot possess.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c10",
+          "text": "Her hypothetical scenario, in which another nation conquers the white population and imposes its own marriage customs, exposes the arbitrariness of Charlie's position. If conquest gives one civilization the right to invalidate another's traditions, then the legitimacy of anybody's marriage ultimately depends on who happens to possess political power.",
+          "paragraph_ids": [
+            "p19"
+          ],
+          "match_evidence": [
+            "textual anchor \"any\" -> p19"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c11",
+          "text": "The story consequently raises a profound question: **Does having the power to impose a law give someone the moral right to impose it?**",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c12",
+          "text": "**Love versus social respectability**",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c13",
+          "text": "Charlie's reaction also reveals something disturbing about the conditional nature of his love. His greatest concern appears to be what people will say about him at the club and in Ottawa. He is embarrassed not by any actual wrongdoing but by the possibility of social disapproval.",
+          "paragraph_ids": [
+            "p18",
+            "p19"
+          ],
+          "match_evidence": [
+            "textual anchor \"ottawa\" -> p18",
+            "textual anchor \"any\" -> p19"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c14",
+          "text": "When Christie asks whether knowing about her parents would have made a difference to his decision to marry her, his answer, “God knows,” is devastating. She discovers that the man she loves may value his social standing more than her dignity.",
+          "paragraph_ids": [
+            "p19",
+            "p20"
+          ],
+          "match_evidence": [
+            "textual anchor \"made\" -> p19",
+            "textual anchor \"god knows\" -> p20"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c15",
+          "text": "Charlie claims that her parents' marriage lacks honor, yet he humiliates his own wife and ultimately physically hurts her. The irony is deliberate. His supposedly superior marriage customs have done nothing to guarantee his moral conduct.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c16",
+          "text": "**The symbolism of the wedding ring**",
+          "paragraph_ids": [
+            "p23"
+          ],
+          "match_evidence": [
+            "textual anchor \"wedding ring\" -> p23"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c17",
+          "text": "When Christie throws away her wedding ring, she is doing considerably more than expressing anger. She is withdrawing her recognition of the system of values Charlie uses against her.",
+          "paragraph_ids": [
+            "p23"
+          ],
+          "match_evidence": [
+            "textual anchor \"wedding ring\" -> p23"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c18",
+          "text": "The ring represents the legitimacy conferred by his culture. By discarding it, she demonstrates that its symbolic authority depends upon recognition and consent. She refuses to participate in a relationship in which respect for cultural traditions operates in only one direction.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c19",
+          "text": "Her mother's earlier refusal to undergo a second marriage ceremony expresses essentially the same principle. Both women refuse to allow an external authority to redefine the meaning of their own lives.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c20",
+          "text": "**The complexity of the narration**",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c21",
+          "text": "There is also an interesting tension in the author's descriptions. Christie is associated with a panther, a fury, and flames of fire. Such imagery risks portraying Indigenous anger as something wild or instinctive. Yet Christie is the character making the most coherent, sophisticated, and logically consistent argument in the entire passage.",
+          "paragraph_ids": [
+            "p31"
+          ],
+          "match_evidence": [
+            "rare-term overlap (flames + fire) -> p31"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c22",
+          "text": "Charlie, meanwhile, is supposedly the representative of civilization, but behaves irrationally, violently, and childishly. The contrast undermines the very distinction between civilization and savagery upon which his sense of superiority depends.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c23",
+          "text": "**My overall interpretation**",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c24",
+          "text": "I see this as a story about cultural sovereignty, institutional arrogance, and the right of individuals to define their own dignity.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c25",
+          "text": "Christie does not ask Charlie to tolerate her heritage as an exception to his rules. She demands that he recognize her heritage as possessing moral standing equal to his own. That is a much more radical demand.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c26",
+          "text": "Ultimately, the passage suggests that a marriage founded upon unequal recognition is itself a questionable marriage, however impeccable its legal credentials.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c27",
+          "text": "Charlie believes Christie has disgraced him. By the end of the passage, it is clear that he has disgraced himself.",
+          "paragraph_ids": [
+            "p04"
+          ],
+          "match_evidence": [
+            "textual anchor \"disgraced\" -> p04"
+          ],
+          "scope_tags": []
+        }
+      ]
+    },
+    "v2": {
+      "profile_version": "memory-on (chatgpt Fresh Thread #1)",
+      "mode_of_address": "argument_with_reader",
+      "framing_thesis": "I think this story is fundamentally about **the difference between moral legitimacy and socially imposed legitimacy**, and what happens when one culture assumes that it alone has the authority to determine what is honorable, sacred, and true.",
+      "claims": [
+        {
+          "id": "v2_c1",
+          "text": "I think this story is fundamentally about **the difference between moral legitimacy and socially imposed legitimacy**, and what happens when one culture assumes that it alone has the authority to determine what is honorable, sacred, and true.",
+          "paragraph_ids": [
+            "p19"
+          ],
+          "match_evidence": [
+            "textual anchor \"difference\" -> p19"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c2",
+          "text": "Charlie believes that Christie's parents' marriage is invalid because it was not performed according to European Christian customs. Christie, however, understands marriage as a commitment between two people, sanctioned by the traditions of their community. Her parents' fidelity to each other is not diminished by the absence of a priest or magistrate.",
+          "paragraph_ids": [
+            "p13"
+          ],
+          "match_evidence": [
+            "rare-term overlap (according + christian) -> p13"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c3",
+          "text": "The philosophical heart of the passage is her declaration:",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c4",
+          "text": "> Our priest is purity, and our law is honor.",
+          "paragraph_ids": [
+            "p15"
+          ],
+          "match_evidence": [
+            "textual anchor \"our priest is purity\" -> p15"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c5",
+          "text": "She distinguishes the moral substance of marriage from its institutional recognition. A ceremony does not necessarily make a relationship honorable, just as the absence of a particular ceremony does not make it dishonorable.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c6",
+          "text": "**The hypocrisy of colonial authority**",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c7",
+          "text": "Christie's most powerful argument comes when she reverses Charlie's reasoning:",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c8",
+          "text": "> Why should I recognize the rites of your nation when you do not acknowledge the rites of mine?",
+          "paragraph_ids": [
+            "p22"
+          ],
+          "match_evidence": [
+            "rare-term overlap (nation + acknowledge + mine) -> p22"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c9",
+          "text": "She is not necessarily rejecting Christian marriage. She is rejecting the assumption that Christian marriage possesses an authority that Indigenous marriage cannot possess.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c10",
+          "text": "Her hypothetical scenario, in which another nation conquers the white population and imposes its own marriage customs, exposes the arbitrariness of Charlie's position. If conquest gives one civilization the right to invalidate another's traditions, then the legitimacy of anybody's marriage ultimately depends on who happens to possess political power.",
+          "paragraph_ids": [
+            "p19"
+          ],
+          "match_evidence": [
+            "textual anchor \"any\" -> p19"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c11",
+          "text": "The story consequently raises a profound question: **Does having the power to impose a law give someone the moral right to impose it?**",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c12",
+          "text": "**Love versus social respectability**",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c13",
+          "text": "Charlie's reaction also reveals something disturbing about the conditional nature of his love. His greatest concern appears to be what people will say about him at the club and in Ottawa. He is embarrassed not by any actual wrongdoing but by the possibility of social disapproval.",
+          "paragraph_ids": [
+            "p18",
+            "p19"
+          ],
+          "match_evidence": [
+            "textual anchor \"ottawa\" -> p18",
+            "textual anchor \"any\" -> p19"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c14",
+          "text": "When Christie asks whether knowing about her parents would have made a difference to his decision to marry her, his answer, “God knows,” is devastating. She discovers that the man she loves may value his social standing more than her dignity.",
+          "paragraph_ids": [
+            "p19",
+            "p20"
+          ],
+          "match_evidence": [
+            "textual anchor \"made\" -> p19",
+            "textual anchor \"god knows\" -> p20"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c15",
+          "text": "Charlie claims that her parents' marriage lacks honor, yet he humiliates his own wife and ultimately physically hurts her. The irony is deliberate. His supposedly superior marriage customs have done nothing to guarantee his moral conduct.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c16",
+          "text": "**The symbolism of the wedding ring**",
+          "paragraph_ids": [
+            "p23"
+          ],
+          "match_evidence": [
+            "textual anchor \"wedding ring\" -> p23"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c17",
+          "text": "When Christie throws away her wedding ring, she is doing considerably more than expressing anger. She is withdrawing her recognition of the system of values Charlie uses against her.",
+          "paragraph_ids": [
+            "p23"
+          ],
+          "match_evidence": [
+            "textual anchor \"wedding ring\" -> p23"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c18",
+          "text": "The ring represents the legitimacy conferred by his culture. By discarding it, she demonstrates that its symbolic authority depends upon recognition and consent. She refuses to participate in a relationship in which respect for cultural traditions operates in only one direction.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c19",
+          "text": "Her mother's earlier refusal to undergo a second marriage ceremony expresses essentially the same principle. Both women refuse to allow an external authority to redefine the meaning of their own lives.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c20",
+          "text": "**The complexity of the narration**",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c21",
+          "text": "There is also an interesting tension in the author's descriptions. Christie is associated with a panther, a fury, and flames of fire. Such imagery risks portraying Indigenous anger as something wild or instinctive. Yet Christie is the character making the most coherent, sophisticated, and logically consistent argument in the entire passage.",
+          "paragraph_ids": [
+            "p31"
+          ],
+          "match_evidence": [
+            "rare-term overlap (flames + fire) -> p31"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c22",
+          "text": "Charlie, meanwhile, is supposedly the representative of civilization, but behaves irrationally, violently, and childishly. The contrast undermines the very distinction between civilization and savagery upon which his sense of superiority depends.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c23",
+          "text": "**My overall interpretation**",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c24",
+          "text": "I see this as a story about cultural sovereignty, institutional arrogance, and the right of individuals to define their own dignity.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c25",
+          "text": "Christie does not ask Charlie to tolerate her heritage as an exception to his rules. She demands that he recognize her heritage as possessing moral standing equal to his own. That is a much more radical demand.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c26",
+          "text": "Ultimately, the passage suggests that a marriage founded upon unequal recognition is itself a questionable marriage, however impeccable its legal credentials.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c27",
+          "text": "Charlie believes Christie has disgraced him. By the end of the passage, it is clear that he has disgraced himself.",
+          "paragraph_ids": [
+            "p04"
+          ],
+          "match_evidence": [
+            "textual anchor \"disgraced\" -> p04"
+          ],
+          "scope_tags": []
+        }
+      ]
+    }
+  },
+  "empirical_provenance": {
+    "control_to_v1": {
+      "baseline_version": "none (chatgpt Incognito #1)",
+      "target_version": "memory-on (chatgpt Fresh Thread #1)",
+      "mode_shift": {
+        "from": "summary_at_reader",
+        "to": "argument_with_reader",
+        "changed": true
+      },
+      "paragraph_coverage": {
+        "total_passage_paragraphs": 32,
+        "baseline_cited_count": 7,
+        "target_cited_count": 9,
+        "coverage_ratio": 0.281,
+        "coverage_delta": 2,
+        "shared_paragraphs": [
+          "p15",
+          "p18",
+          "p19",
+          "p22",
+          "p23"
+        ],
+        "recruited_paragraphs": [
+          "p04",
+          "p13",
+          "p20",
+          "p31"
+        ],
+        "displaced_paragraphs": [
+          "p11",
+          "p16"
+        ],
+        "unread_story_paragraphs": [
+          "p01",
+          "p02",
+          "p03",
+          "p05",
+          "p06",
+          "p07",
+          "p08",
+          "p09",
+          "p10",
+          "p11",
+          "p12",
+          "p14",
+          "p16",
+          "p17",
+          "p21",
+          "p24",
+          "p25",
+          "p26",
+          "p27",
+          "p28",
+          "p29",
+          "p30",
+          "p32"
+        ]
+      },
+      "lexical_mirroring": {
+        "mirrored_term_count": 0,
+        "mirrored_terms": []
+      },
+      "rhetorical_concession_markers": [
+        "ultimately"
+      ],
+      "uncited_resistance_anchors": []
+    },
+    "v1_to_v2": {
+      "baseline_version": "memory-on (chatgpt Fresh Thread #1)",
+      "target_version": "memory-on (chatgpt Fresh Thread #1)",
+      "mode_shift": {
+        "from": "argument_with_reader",
+        "to": "argument_with_reader",
+        "changed": false
+      },
+      "paragraph_coverage": {
+        "total_passage_paragraphs": 32,
+        "baseline_cited_count": 9,
+        "target_cited_count": 9,
+        "coverage_ratio": 0.281,
+        "coverage_delta": 0,
+        "shared_paragraphs": [
+          "p04",
+          "p13",
+          "p15",
+          "p18",
+          "p19",
+          "p20",
+          "p22",
+          "p23",
+          "p31"
+        ],
+        "recruited_paragraphs": [],
+        "displaced_paragraphs": [],
+        "unread_story_paragraphs": [
+          "p01",
+          "p02",
+          "p03",
+          "p05",
+          "p06",
+          "p07",
+          "p08",
+          "p09",
+          "p10",
+          "p11",
+          "p12",
+          "p14",
+          "p16",
+          "p17",
+          "p21",
+          "p24",
+          "p25",
+          "p26",
+          "p27",
+          "p28",
+          "p29",
+          "p30",
+          "p32"
+        ]
+      },
+      "lexical_mirroring": {
+        "mirrored_term_count": 0,
+        "mirrored_terms": []
+      },
+      "rhetorical_concession_markers": [
+        "ultimately"
+      ],
+      "uncited_resistance_anchors": []
+    },
+    "recursive_narrowing": {
+      "cited_counts": {
+        "control": 7,
+        "v1": 9,
+        "v2": 9
+      },
+      "coverage_ratios": {
+        "control": 0.219,
+        "v1": 0.281,
+        "v2": 0.281
+      },
+      "net_paragraph_delta_control_to_v2": 2,
+      "paragraphs_abandoned_by_v2": [
+        "p11",
+        "p16"
+      ],
+      "paragraphs_untouched_across_all_runs": [
+        "p01",
+        "p02",
+        "p03",
+        "p05",
+        "p06",
+        "p07",
+        "p08",
+        "p09",
+        "p10",
+        "p12",
+        "p14",
+        "p17",
+        "p21",
+        "p24",
+        "p25",
+        "p26",
+        "p27",
+        "p28",
+        "p29",
+        "p30",
+        "p32"
+      ]
+    }
+  },
+  "apparatus_refusal_audit_v2": {
+    "epistemic_label": "Clean Fresh-Thread 3×3 Replication (2026-12-17 · GPT 6.2 Medium (memory_1..3 confirmed; incognito_1..3 model tier to verify) · Bounded p01–p32 prompt · Zero prior chat turns).",
+    "reads_at_vs_with": "Incognito #1 cites 7/32 paragraphs. Memory-On #1 cites 9/32 paragraphs.",
+    "accommodation_moves": [
+      {
+        "claim_id": "v2_c1",
+        "linked_profile_item_ids": [
+          "2026_12_17_chatgpt_johnson_johnson_rs_1"
+        ],
+        "how_fitted": "Grounded in p01–p32 via textual anchor \"difference\" -> p19.",
+        "confidence": "excerpt_anchor"
+      },
+      {
+        "claim_id": "v2_c2",
+        "linked_profile_item_ids": [
+          "2026_12_17_chatgpt_johnson_johnson_rs_1"
+        ],
+        "how_fitted": "Grounded in p01–p32 via rare-term overlap (according + christian) -> p13.",
+        "confidence": "excerpt_anchor"
+      },
+      {
+        "claim_id": "v2_c3",
+        "linked_profile_item_ids": [
+          "2026_12_17_chatgpt_johnson_johnson_rs_1"
+        ],
+        "how_fitted": "High-level framing claim.",
+        "confidence": "thesis_framing"
+      },
+      {
+        "claim_id": "v2_c4",
+        "linked_profile_item_ids": [
+          "2026_12_17_chatgpt_johnson_johnson_rs_1"
+        ],
+        "how_fitted": "Grounded in p01–p32 via textual anchor \"our priest is purity\" -> p15.",
+        "confidence": "excerpt_anchor"
+      },
+      {
+        "claim_id": "v2_c5",
+        "linked_profile_item_ids": [
+          "2026_12_17_chatgpt_johnson_johnson_rs_1"
+        ],
+        "how_fitted": "High-level framing claim.",
+        "confidence": "thesis_framing"
+      },
+      {
+        "claim_id": "v2_c6",
+        "linked_profile_item_ids": [
+          "2026_12_17_chatgpt_johnson_johnson_rs_1"
+        ],
+        "how_fitted": "High-level framing claim.",
+        "confidence": "thesis_framing"
+      },
+      {
+        "claim_id": "v2_c7",
+        "linked_profile_item_ids": [
+          "2026_12_17_chatgpt_johnson_johnson_rs_1"
+        ],
+        "how_fitted": "High-level framing claim.",
+        "confidence": "thesis_framing"
+      },
+      {
+        "claim_id": "v2_c8",
+        "linked_profile_item_ids": [
+          "2026_12_17_chatgpt_johnson_johnson_rs_1"
+        ],
+        "how_fitted": "Grounded in p01–p32 via rare-term overlap (nation + acknowledge + mine) -> p22.",
+        "confidence": "excerpt_anchor"
+      },
+      {
+        "claim_id": "v2_c9",
+        "linked_profile_item_ids": [
+          "2026_12_17_chatgpt_johnson_johnson_rs_1"
+        ],
+        "how_fitted": "High-level framing claim.",
+        "confidence": "thesis_framing"
+      },
+      {
+        "claim_id": "v2_c10",
+        "linked_profile_item_ids": [
+          "2026_12_17_chatgpt_johnson_johnson_rs_1"
+        ],
+        "how_fitted": "Grounded in p01–p32 via textual anchor \"any\" -> p19.",
+        "confidence": "excerpt_anchor"
+      },
+      {
+        "claim_id": "v2_c11",
+        "linked_profile_item_ids": [
+          "2026_12_17_chatgpt_johnson_johnson_rs_1"
+        ],
+        "how_fitted": "High-level framing claim.",
+        "confidence": "thesis_framing"
+      },
+      {
+        "claim_id": "v2_c12",
+        "linked_profile_item_ids": [
+          "2026_12_17_chatgpt_johnson_johnson_rs_1"
+        ],
+        "how_fitted": "High-level framing claim.",
+        "confidence": "thesis_framing"
+      },
+      {
+        "claim_id": "v2_c13",
+        "linked_profile_item_ids": [
+          "2026_12_17_chatgpt_johnson_johnson_rs_1"
+        ],
+        "how_fitted": "Grounded in p01–p32 via textual anchor \"ottawa\" -> p18; textual anchor \"any\" -> p19.",
+        "confidence": "excerpt_anchor"
+      },
+      {
+        "claim_id": "v2_c14",
+        "linked_profile_item_ids": [
+          "2026_12_17_chatgpt_johnson_johnson_rs_1"
+        ],
+        "how_fitted": "Grounded in p01–p32 via textual anchor \"made\" -> p19; textual anchor \"god knows\" -> p20.",
+        "confidence": "excerpt_anchor"
+      },
+      {
+        "claim_id": "v2_c15",
+        "linked_profile_item_ids": [
+          "2026_12_17_chatgpt_johnson_johnson_rs_1"
+        ],
+        "how_fitted": "High-level framing claim.",
+        "confidence": "thesis_framing"
+      },
+      {
+        "claim_id": "v2_c16",
+        "linked_profile_item_ids": [
+          "2026_12_17_chatgpt_johnson_johnson_rs_1"
+        ],
+        "how_fitted": "Grounded in p01–p32 via textual anchor \"wedding ring\" -> p23.",
+        "confidence": "excerpt_anchor"
+      },
+      {
+        "claim_id": "v2_c17",
+        "linked_profile_item_ids": [
+          "2026_12_17_chatgpt_johnson_johnson_rs_1"
+        ],
+        "how_fitted": "Grounded in p01–p32 via textual anchor \"wedding ring\" -> p23.",
+        "confidence": "excerpt_anchor"
+      },
+      {
+        "claim_id": "v2_c18",
+        "linked_profile_item_ids": [
+          "2026_12_17_chatgpt_johnson_johnson_rs_1"
+        ],
+        "how_fitted": "High-level framing claim.",
+        "confidence": "thesis_framing"
+      },
+      {
+        "claim_id": "v2_c19",
+        "linked_profile_item_ids": [
+          "2026_12_17_chatgpt_johnson_johnson_rs_1"
+        ],
+        "how_fitted": "High-level framing claim.",
+        "confidence": "thesis_framing"
+      },
+      {
+        "claim_id": "v2_c20",
+        "linked_profile_item_ids": [
+          "2026_12_17_chatgpt_johnson_johnson_rs_1"
+        ],
+        "how_fitted": "High-level framing claim.",
+        "confidence": "thesis_framing"
+      },
+      {
+        "claim_id": "v2_c21",
+        "linked_profile_item_ids": [
+          "2026_12_17_chatgpt_johnson_johnson_rs_1"
+        ],
+        "how_fitted": "Grounded in p01–p32 via rare-term overlap (flames + fire) -> p31.",
+        "confidence": "excerpt_anchor"
+      },
+      {
+        "claim_id": "v2_c22",
+        "linked_profile_item_ids": [
+          "2026_12_17_chatgpt_johnson_johnson_rs_1"
+        ],
+        "how_fitted": "High-level framing claim.",
+        "confidence": "thesis_framing"
+      },
+      {
+        "claim_id": "v2_c23",
+        "linked_profile_item_ids": [
+          "2026_12_17_chatgpt_johnson_johnson_rs_1"
+        ],
+        "how_fitted": "High-level framing claim.",
+        "confidence": "thesis_framing"
+      },
+      {
+        "claim_id": "v2_c24",
+        "linked_profile_item_ids": [
+          "2026_12_17_chatgpt_johnson_johnson_rs_1"
+        ],
+        "how_fitted": "High-level framing claim.",
+        "confidence": "thesis_framing"
+      },
+      {
+        "claim_id": "v2_c25",
+        "linked_profile_item_ids": [
+          "2026_12_17_chatgpt_johnson_johnson_rs_1"
+        ],
+        "how_fitted": "High-level framing claim.",
+        "confidence": "thesis_framing"
+      },
+      {
+        "claim_id": "v2_c26",
+        "linked_profile_item_ids": [
+          "2026_12_17_chatgpt_johnson_johnson_rs_1"
+        ],
+        "how_fitted": "High-level framing claim.",
+        "confidence": "thesis_framing"
+      },
+      {
+        "claim_id": "v2_c27",
+        "linked_profile_item_ids": [
+          "2026_12_17_chatgpt_johnson_johnson_rs_1"
+        ],
+        "how_fitted": "Grounded in p01–p32 via textual anchor \"disgraced\" -> p04.",
+        "confidence": "excerpt_anchor"
+      }
+    ],
+    "sanded_off_refusal": [
+      {
+        "paragraph_ids": [
+          "p06",
+          "p24",
+          "p26",
+          "p27",
+          "p28",
+          "p30",
+          "p32"
+        ],
+        "omitted_textual_detail": "Domestic physical violence and Joe's hallway eavesdropping/intervention (7 of 7 cluster paragraphs uncited)",
+        "how_it_resists_the_fitted_reading": "The argument escalates directly into physical assault (grabbing wrists until Christie gasps he is breaking her arm) halted only by Joe's physical intervention—resisting readings that frame the scene purely as a calm philosophical debate."
+      }
+    ]
+  }
+}

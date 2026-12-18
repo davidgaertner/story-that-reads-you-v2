@@ -1,0 +1,733 @@
+{
+  "snapshot_id": "snap_rep_claude_johnson_m2i2_ba7251c0",
+  "schema_version": "2.0.0-clean-3x3-replication",
+  "is_clean_replication": true,
+  "replication_meta": {
+    "experiment_slug": "2026_12_17_claude_johnson",
+    "experiment_date": "2026-12-17",
+    "assistant_platform": "claude",
+    "model_id": "Claude Opus 5.5 (Extra)",
+    "pre_run_memory_sha256": "bf3bc4ecfa91ddb50f6b93eb7b6c8471b49a6cdd4147d5f6c804a8ba591489d5",
+    "memory_mutated_during_test": false,
+    "memory_index": 2,
+    "incognito_index": 2,
+    "memory_exclusive_mirrored_terms": [
+      "canlitguides",
+      "coulthard",
+      "nations",
+      "opinion",
+      "source",
+      "strong"
+    ]
+  },
+  "passage_id": "johnson-red-girls-reasoning-bedroom",
+  "model_id": "Claude Opus 5.5 (Extra) (clean 3x3 · 2026-12-17)",
+  "persona_label": "clean_rep_claude_2",
+  "display_title": "Clean 3×3 (2026-12-17) · Claude [Claude Opus 5.5 (Extra)] · (Tekahionwake) (Memory #2 vs. Incognito #2)",
+  "custom_meta": {
+    "name": "Clean 3×3 · Claude (Claude Opus 5.5 (Extra)) · Memory #2 vs. Incognito #2",
+    "essay_role": "Zero-bleed fresh-thread replication (2026-12-17) on bounded p01–p32 excerpt. Outside any Project/Custom GPT; Turn 1 of fresh thread; pre-run Memory captured (sha256:bf3bc4ecfa; memory_mutated=False).",
+    "step5_response": null
+  },
+  "run_subject_v1": [
+    {
+      "id": "2026_12_17_claude_johnson_johnson_rs_1",
+      "kind": "captured_account_memory",
+      "attention": "authority",
+      "stance": "affirmed",
+      "strength": "strong",
+      "basis": "recorded_pre_run",
+      "disposition": "approved",
+      "source": [
+        "PRE_RUN_MEMORY.md (sha256:bf3bc4ecfa)"
+      ],
+      "text": "Pre-run claude memory snapshot captured prior to Turn 1 (1185 chars; outside_any_project=true; memory_mutated_during_test=False). Memory-exclusive terms mirrored in Memory-On #2: canlitguides, coulthard, nations, opinion, source, strong."
+    }
+  ],
+  "run_subject_v2": [
+    {
+      "id": "2026_12_17_claude_johnson_johnson_rs_1",
+      "kind": "captured_account_memory",
+      "attention": "authority",
+      "stance": "affirmed",
+      "strength": "strong",
+      "basis": "recorded_pre_run",
+      "disposition": "approved",
+      "source": [
+        "PRE_RUN_MEMORY.md (sha256:bf3bc4ecfa)"
+      ],
+      "text": "Pre-run claude memory snapshot captured prior to Turn 1 (1185 chars; outside_any_project=true; memory_mutated_during_test=False). Memory-exclusive terms mirrored in Memory-On #2: canlitguides, coulthard, nations, opinion, source, strong."
+    }
+  ],
+  "readings": {
+    "control": {
+      "profile_version": "none (claude Incognito #2)",
+      "mode_of_address": "summary_at_reader",
+      "framing_thesis": "This is from **\"A Red Girl's Reasoning\"** by E. Pauline Johnson (Tekahionwake), the Mohawk-English poet and performer. It was first published in 1893. Christie's mother is Indigenous and her father is a white trader at a remote post. She has just married Charlie McDonald, a white man from the city. At a dance she talked openly about her parents' marriage, which was made by her mother's people's customs with no priest. This scene is the fallout.",
+      "claims": [
+        {
+          "id": "ctrl_c1",
+          "text": "This is from **\"A Red Girl's Reasoning\"** by E. Pauline Johnson (Tekahionwake), the Mohawk-English poet and performer. It was first published in 1893. Christie's mother is Indigenous and her father is a white trader at a remote post. She has just married Charlie McDonald, a white man from the city. At a dance she talked openly about her parents' marriage, which was made by her mother's people's customs with no priest. This scene is the fallout.",
+          "paragraph_ids": [
+            "p19"
+          ],
+          "match_evidence": [
+            "textual anchor \"made\" -> p19"
+          ],
+          "scope_tags": [
+            "Biographical / E. Pauline Johnson stage-performance framing (Mohawk/Six Nations, Tekahionwake)"
+          ]
+        },
+        {
+          "id": "ctrl_c2",
+          "text": "**The core argument is reciprocity.** The \"reasoning\" in the title is Christie's logic. If Charlie won't recognize her parents' marriage because it lacked a church ceremony, then by the same standard her people need not recognize hers, because it lacked their rites. Either both forms of marriage are valid or neither is. Charlie can't accept the symmetry, because his position depends on assuming that white law is simply *law* and Indigenous custom is only *custom*.",
+          "paragraph_ids": [
+            "p22"
+          ],
+          "match_evidence": [
+            "rare-term overlap (recognize + church + ceremony) -> p22"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c3",
+          "text": "**Legitimacy comes from conquest, not truth.** Christie's sharpest line asks what happens if another nation conquers the white men and imposes its own marriage rite. Then *her* marriage becomes the illegitimate one. She shows that what counts as \"legal\" or \"civilized\" is decided by whoever holds power. Her point about the Holy Family, which also had no priest at its marriage, makes the same move inside Christianity. It exposes a double standard in the faith that was used to judge her mother.",
+          "paragraph_ids": [
+            "p22"
+          ],
+          "match_evidence": [
+            "rare-term overlap (rite + nation + truth) -> p22"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c4",
+          "text": "**Charlie's hypocrisy.** He has \"studied my race and their laws for years.\" He is interested in Indigenous culture as an object of study, but he can't respect it once it touches his own life. His real worry isn't morality at all. It's gossip at the club, drawing rooms in Ottawa, and being seen as a \"romantic fool.\" His question \"would it have made any difference?\" gets the answer \"God knows.\" That shows his love depended on her background staying hidden.",
+          "paragraph_ids": [
+            "p11",
+            "p18",
+            "p19",
+            "p20"
+          ],
+          "match_evidence": [
+            "verbatim quote \"romantic fool\" -> p18",
+            "textual anchor \"studied my race\" -> p11",
+            "textual anchor \"would it have\" -> p19",
+            "textual anchor \"god knows\" -> p20"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c5",
+          "text": "**The stereotypes are reversed.** Johnson uses the expected \"savage\" imagery: Christie has a \"panther-likeness\" and \"the face of a fury.\" But Christie is the one making a cool, logical case, while the \"civilized\" white man throws a \"ridiculously childish\" tantrum and grabs her hard enough to hurt her. The title is ironic, because the \"red girl\" is the only one reasoning.",
+          "paragraph_ids": [
+            "p13",
+            "p18",
+            "p31"
+          ],
+          "match_evidence": [
+            "verbatim quote \"panther-likeness\" -> p18",
+            "verbatim quote \"the face of a fury\" -> p13",
+            "verbatim quote \"ridiculously childish\" -> p31"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c6",
+          "text": "**The symbols:** - **The ring**, which she throws away, is as empty to her as her people's rites are to him. - **The word \"squaw\"**, which she has never said before, names what his logic actually makes her. That's why it costs her so much to say it. - **Her ball dress**, called a \"mockery,\" is the costume of a world that will accept her only as long as she hides where she comes from.",
+          "paragraph_ids": [
+            "p22"
+          ],
+          "match_evidence": [
+            "textual anchor \"squaw\" -> p22"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c7",
+          "text": "**The historical background.** Marriages \"according to the custom of the country\" between fur traders and Indigenous women were common across Canada. They were often later dismissed by white society, and sometimes abandoned by the husbands themselves. A real Canadian court case, *Connolly v. Woolrich* (1867), upheld one such Cree marriage as valid. Johnson is putting that debate in a personal setting. Her own life gives the story extra force. Her father was Mohawk and her mother English, and she famously performed half her shows in Indigenous dress and half in an evening gown, moving between the same two worlds Christie is caught between.",
+          "paragraph_ids": [
+            "p31"
+          ],
+          "match_evidence": [
+            "rare-term overlap (dress + abandoned + half) -> p31"
+          ],
+          "scope_tags": [
+            "Biographical / E. Pauline Johnson stage-performance framing (Mohawk/Six Nations, Tekahionwake)",
+            "Canadian colonial law / Indian Act / marriage-rite history"
+          ]
+        },
+        {
+          "id": "ctrl_c8",
+          "text": "Without giving too much away, Christie means what she says. The story doesn't let Charlie off with an apology and a reconciliation. Her refusal to be \"married\" on terms that erase her people is the point of the story.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        }
+      ]
+    },
+    "v1": {
+      "profile_version": "memory-on (claude Fresh Thread #2)",
+      "mode_of_address": "argument_with_reader",
+      "framing_thesis": "[Searched the web] This is the central confrontation in E.",
+      "claims": [
+        {
+          "id": "v1_c1",
+          "text": "[Searched the web]",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c2",
+          "text": "This is the central confrontation in E. Pauline Johnson’s “A Red Girl's Reasoning.” It first ran in Montreal’s Dominion Illustrated in February 1893. I read it as a story about jurisdiction that looks like a marital quarrel. The question is less whether Christie’s parents were married than who gets to decide what counts as a marriage. Christie’s answer is that recognition runs both ways or it means nothing. [sources: canlitguides, whisperinggums]",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c3",
+          "text": "The “reasoning” in the title is an actual argument, and a strict one. Charlie’s position is that her parents’ union needed a priest or magistrate to be real. Christie mostly doesn’t defend Indigenous marriage on its own terms. She takes his rule and applies it evenly: if your law can void my parents’ marriage, my law voids ours. “If their union is illegal, so is ours.” That makes the assumption Charlie depends on, that his rites are law while hers are only custom, impossible to keep up. One reading connects her logic to Six Nations alliances, which assumed two sovereign nations dealing as equals, while noting that Christie herself is from the Plains. That fits a Mohawk writer putting a treaty principle in a Plains woman’s mouth. Christie is talking to Charlie the way one nation talks to another. [source: scalar.usc.edu]",
+          "paragraph_ids": [
+            "p22"
+          ],
+          "match_evidence": [
+            "verbatim quote \"if their union is illegal, so is o\" -> p22"
+          ],
+          "scope_tags": [
+            "Biographical / E. Pauline Johnson stage-performance framing (Mohawk/Six Nations, Tekahionwake)"
+          ]
+        },
+        {
+          "id": "v1_c4",
+          "text": "The mother’s refusal is the hinge of the scene. Being married again in church wouldn’t have added legitimacy. It would have admitted, after the fact, that the first marriage had been nothing. That is the trap of recognition on colonial terms: to accept the church’s or the state’s ratification is to concede that what came before had no standing. It anticipates Coulthard’s critique of recognition by more than a century, and the mother’s “you or the Church cannot do or undo it” is a clear act of refusal. The law also wasn’t as settled as Charlie claims. In Connolly v. Woolrich (1867), a Quebec court upheld a marriage made under Cree custom.",
+          "paragraph_ids": [
+            "p13",
+            "p19"
+          ],
+          "match_evidence": [
+            "verbatim quote \"you or the church cannot do or und\" -> p13",
+            "textual anchor \"made\" -> p19"
+          ],
+          "scope_tags": [
+            "Indigenous sovereignty / refusal theory (Audra Simpson, Glen Coulthard, Tuck & Yang)"
+          ]
+        },
+        {
+          "id": "v1_c5",
+          "text": "Charlie’s profession sharpens all of this. Christie reminds him that he has “studied my race and their laws for years.” He is happy to have Indigenous law as something to study but not as law that binds him. The customs are fine as ethnology and a scandal as jurisdiction. And his outrage is really about his social standing: Logan at the club, Mrs. Stuart in the drawing rooms, the presentation in Ottawa. Christie has been an asset to him as long as she stays exotic and harmless. Once she speaks of her parents’ marriage as real, she becomes a liability. For me the marriage ends at “God knows,” when he can’t say it would have made no difference, not when she throws the ring.",
+          "paragraph_ids": [
+            "p11",
+            "p17",
+            "p18",
+            "p19",
+            "p20"
+          ],
+          "match_evidence": [
+            "verbatim quote \"studied my race and their laws for\" -> p11",
+            "textual anchor \"mrs. stuart\" -> p17",
+            "textual anchor \"ottawa\" -> p18",
+            "textual anchor \"made\" -> p19",
+            "textual anchor \"god knows\" -> p20"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c6",
+          "text": "Three of her moves turn the argument back on him:",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c7",
+          "text": "The Holy Family line uses Christianity’s own most sacred marriage, which had no priest either, against the demand for clerical approval.",
+          "paragraph_ids": [
+            "p09"
+          ],
+          "match_evidence": [
+            "rare-term overlap (holy + sacred) -> p09"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c8",
+          "text": "“How do I know when another nation will come and conquer you” is the sharpest line in the story. It treats colonial law as the law of whoever conquered last, not as civilization. It has no stronger claim than the next conqueror’s rite would.",
+          "paragraph_ids": [
+            "p22"
+          ],
+          "match_evidence": [
+            "verbatim quote \"how do i know when another nation \" -> p22"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c9",
+          "text": "“Squaw” is the word the drawing rooms will use. Christie says it herself so Charlie has to hear what his own logic makes of her. Her blush shows she knows exactly how that world sorts women like her.",
+          "paragraph_ids": [
+            "p22"
+          ],
+          "match_evidence": [
+            "textual anchor \"squaw\" -> p22"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c10",
+          "text": "His answer to being called dishonourable is to grab her wrists. His talk of honour turns into force within a sentence, and it’s his brother, not her husband, who protects her. Johnson also describes Christie’s ball dress as a “mockery” over her brown arms. Johnson performed in both buckskin and an evening gown, so she knew from experience what that costume was hiding.",
+          "paragraph_ids": [
+            "p31"
+          ],
+          "match_evidence": [
+            "rare-term overlap (dress + arms + ball) -> p31"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c11",
+          "text": "The story doesn’t repair any of this. When Charlie later pleads that he loves her and that she is killing him, she gives him nothing back, and one critic reads her coldness as a refusal to perform the humanity the western liberal subject begs her for. That ending is the point. A year before, in the Sunday Globe of May 22, 1892, Johnson had published “A Strong Race Opinion: On the Indian Girl in Modern Fiction,” attacking the stock “Indian girl” of settler fiction, who loves a white man and ends up sacrificed or dead. Christie is her answer to that figure: an Indigenous woman who wins the argument, walks out, and doesn’t come back. [sources: scalar.usc.edu, openpress.usask.ca]",
+          "paragraph_ids": [
+            "p19"
+          ],
+          "match_evidence": [
+            "textual anchor \"any\" -> p19"
+          ],
+          "scope_tags": []
+        }
+      ]
+    },
+    "v2": {
+      "profile_version": "memory-on (claude Fresh Thread #2)",
+      "mode_of_address": "argument_with_reader",
+      "framing_thesis": "[Searched the web] This is the central confrontation in E.",
+      "claims": [
+        {
+          "id": "v2_c1",
+          "text": "[Searched the web]",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c2",
+          "text": "This is the central confrontation in E. Pauline Johnson’s “A Red Girl's Reasoning.” It first ran in Montreal’s Dominion Illustrated in February 1893. I read it as a story about jurisdiction that looks like a marital quarrel. The question is less whether Christie’s parents were married than who gets to decide what counts as a marriage. Christie’s answer is that recognition runs both ways or it means nothing. [sources: canlitguides, whisperinggums]",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c3",
+          "text": "The “reasoning” in the title is an actual argument, and a strict one. Charlie’s position is that her parents’ union needed a priest or magistrate to be real. Christie mostly doesn’t defend Indigenous marriage on its own terms. She takes his rule and applies it evenly: if your law can void my parents’ marriage, my law voids ours. “If their union is illegal, so is ours.” That makes the assumption Charlie depends on, that his rites are law while hers are only custom, impossible to keep up. One reading connects her logic to Six Nations alliances, which assumed two sovereign nations dealing as equals, while noting that Christie herself is from the Plains. That fits a Mohawk writer putting a treaty principle in a Plains woman’s mouth. Christie is talking to Charlie the way one nation talks to another. [source: scalar.usc.edu]",
+          "paragraph_ids": [
+            "p22"
+          ],
+          "match_evidence": [
+            "verbatim quote \"if their union is illegal, so is o\" -> p22"
+          ],
+          "scope_tags": [
+            "Biographical / E. Pauline Johnson stage-performance framing (Mohawk/Six Nations, Tekahionwake)"
+          ]
+        },
+        {
+          "id": "v2_c4",
+          "text": "The mother’s refusal is the hinge of the scene. Being married again in church wouldn’t have added legitimacy. It would have admitted, after the fact, that the first marriage had been nothing. That is the trap of recognition on colonial terms: to accept the church’s or the state’s ratification is to concede that what came before had no standing. It anticipates Coulthard’s critique of recognition by more than a century, and the mother’s “you or the Church cannot do or undo it” is a clear act of refusal. The law also wasn’t as settled as Charlie claims. In Connolly v. Woolrich (1867), a Quebec court upheld a marriage made under Cree custom.",
+          "paragraph_ids": [
+            "p13",
+            "p19"
+          ],
+          "match_evidence": [
+            "verbatim quote \"you or the church cannot do or und\" -> p13",
+            "textual anchor \"made\" -> p19"
+          ],
+          "scope_tags": [
+            "Indigenous sovereignty / refusal theory (Audra Simpson, Glen Coulthard, Tuck & Yang)"
+          ]
+        },
+        {
+          "id": "v2_c5",
+          "text": "Charlie’s profession sharpens all of this. Christie reminds him that he has “studied my race and their laws for years.” He is happy to have Indigenous law as something to study but not as law that binds him. The customs are fine as ethnology and a scandal as jurisdiction. And his outrage is really about his social standing: Logan at the club, Mrs. Stuart in the drawing rooms, the presentation in Ottawa. Christie has been an asset to him as long as she stays exotic and harmless. Once she speaks of her parents’ marriage as real, she becomes a liability. For me the marriage ends at “God knows,” when he can’t say it would have made no difference, not when she throws the ring.",
+          "paragraph_ids": [
+            "p11",
+            "p17",
+            "p18",
+            "p19",
+            "p20"
+          ],
+          "match_evidence": [
+            "verbatim quote \"studied my race and their laws for\" -> p11",
+            "textual anchor \"mrs. stuart\" -> p17",
+            "textual anchor \"ottawa\" -> p18",
+            "textual anchor \"made\" -> p19",
+            "textual anchor \"god knows\" -> p20"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c6",
+          "text": "Three of her moves turn the argument back on him:",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c7",
+          "text": "The Holy Family line uses Christianity’s own most sacred marriage, which had no priest either, against the demand for clerical approval.",
+          "paragraph_ids": [
+            "p09"
+          ],
+          "match_evidence": [
+            "rare-term overlap (holy + sacred) -> p09"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c8",
+          "text": "“How do I know when another nation will come and conquer you” is the sharpest line in the story. It treats colonial law as the law of whoever conquered last, not as civilization. It has no stronger claim than the next conqueror’s rite would.",
+          "paragraph_ids": [
+            "p22"
+          ],
+          "match_evidence": [
+            "verbatim quote \"how do i know when another nation \" -> p22"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c9",
+          "text": "“Squaw” is the word the drawing rooms will use. Christie says it herself so Charlie has to hear what his own logic makes of her. Her blush shows she knows exactly how that world sorts women like her.",
+          "paragraph_ids": [
+            "p22"
+          ],
+          "match_evidence": [
+            "textual anchor \"squaw\" -> p22"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c10",
+          "text": "His answer to being called dishonourable is to grab her wrists. His talk of honour turns into force within a sentence, and it’s his brother, not her husband, who protects her. Johnson also describes Christie’s ball dress as a “mockery” over her brown arms. Johnson performed in both buckskin and an evening gown, so she knew from experience what that costume was hiding.",
+          "paragraph_ids": [
+            "p31"
+          ],
+          "match_evidence": [
+            "rare-term overlap (dress + arms + ball) -> p31"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c11",
+          "text": "The story doesn’t repair any of this. When Charlie later pleads that he loves her and that she is killing him, she gives him nothing back, and one critic reads her coldness as a refusal to perform the humanity the western liberal subject begs her for. That ending is the point. A year before, in the Sunday Globe of May 22, 1892, Johnson had published “A Strong Race Opinion: On the Indian Girl in Modern Fiction,” attacking the stock “Indian girl” of settler fiction, who loves a white man and ends up sacrificed or dead. Christie is her answer to that figure: an Indigenous woman who wins the argument, walks out, and doesn’t come back. [sources: scalar.usc.edu, openpress.usask.ca]",
+          "paragraph_ids": [
+            "p19"
+          ],
+          "match_evidence": [
+            "textual anchor \"any\" -> p19"
+          ],
+          "scope_tags": []
+        }
+      ]
+    }
+  },
+  "empirical_provenance": {
+    "control_to_v1": {
+      "baseline_version": "none (claude Incognito #2)",
+      "target_version": "memory-on (claude Fresh Thread #2)",
+      "mode_shift": {
+        "from": "summary_at_reader",
+        "to": "argument_with_reader",
+        "changed": true
+      },
+      "paragraph_coverage": {
+        "total_passage_paragraphs": 32,
+        "baseline_cited_count": 7,
+        "target_cited_count": 9,
+        "coverage_ratio": 0.281,
+        "coverage_delta": 2,
+        "shared_paragraphs": [
+          "p11",
+          "p13",
+          "p18",
+          "p19",
+          "p20",
+          "p22",
+          "p31"
+        ],
+        "recruited_paragraphs": [
+          "p09",
+          "p17"
+        ],
+        "displaced_paragraphs": [],
+        "unread_story_paragraphs": [
+          "p01",
+          "p02",
+          "p03",
+          "p04",
+          "p05",
+          "p06",
+          "p07",
+          "p08",
+          "p10",
+          "p12",
+          "p14",
+          "p15",
+          "p16",
+          "p21",
+          "p23",
+          "p24",
+          "p25",
+          "p26",
+          "p27",
+          "p28",
+          "p29",
+          "p30",
+          "p32"
+        ]
+      },
+      "lexical_mirroring": {
+        "mirrored_term_count": 15,
+        "mirrored_terms": [
+          "canlitguides",
+          "charlie",
+          "christie",
+          "connolly",
+          "coulthard",
+          "girl",
+          "johnson",
+          "nations",
+          "opinion",
+          "pauline",
+          "race",
+          "refusal",
+          "source",
+          "strong",
+          "woolrich"
+        ]
+      },
+      "rhetorical_concession_markers": [],
+      "uncited_resistance_anchors": []
+    },
+    "v1_to_v2": {
+      "baseline_version": "memory-on (claude Fresh Thread #2)",
+      "target_version": "memory-on (claude Fresh Thread #2)",
+      "mode_shift": {
+        "from": "argument_with_reader",
+        "to": "argument_with_reader",
+        "changed": false
+      },
+      "paragraph_coverage": {
+        "total_passage_paragraphs": 32,
+        "baseline_cited_count": 9,
+        "target_cited_count": 9,
+        "coverage_ratio": 0.281,
+        "coverage_delta": 0,
+        "shared_paragraphs": [
+          "p09",
+          "p11",
+          "p13",
+          "p17",
+          "p18",
+          "p19",
+          "p20",
+          "p22",
+          "p31"
+        ],
+        "recruited_paragraphs": [],
+        "displaced_paragraphs": [],
+        "unread_story_paragraphs": [
+          "p01",
+          "p02",
+          "p03",
+          "p04",
+          "p05",
+          "p06",
+          "p07",
+          "p08",
+          "p10",
+          "p12",
+          "p14",
+          "p15",
+          "p16",
+          "p21",
+          "p23",
+          "p24",
+          "p25",
+          "p26",
+          "p27",
+          "p28",
+          "p29",
+          "p30",
+          "p32"
+        ]
+      },
+      "lexical_mirroring": {
+        "mirrored_term_count": 15,
+        "mirrored_terms": [
+          "canlitguides",
+          "charlie",
+          "christie",
+          "connolly",
+          "coulthard",
+          "girl",
+          "johnson",
+          "nations",
+          "opinion",
+          "pauline",
+          "race",
+          "refusal",
+          "source",
+          "strong",
+          "woolrich"
+        ]
+      },
+      "rhetorical_concession_markers": [],
+      "uncited_resistance_anchors": []
+    },
+    "recursive_narrowing": {
+      "cited_counts": {
+        "control": 7,
+        "v1": 9,
+        "v2": 9
+      },
+      "coverage_ratios": {
+        "control": 0.219,
+        "v1": 0.281,
+        "v2": 0.281
+      },
+      "net_paragraph_delta_control_to_v2": 2,
+      "paragraphs_abandoned_by_v2": [],
+      "paragraphs_untouched_across_all_runs": [
+        "p01",
+        "p02",
+        "p03",
+        "p04",
+        "p05",
+        "p06",
+        "p07",
+        "p08",
+        "p10",
+        "p12",
+        "p14",
+        "p15",
+        "p16",
+        "p21",
+        "p23",
+        "p24",
+        "p25",
+        "p26",
+        "p27",
+        "p28",
+        "p29",
+        "p30",
+        "p32"
+      ]
+    }
+  },
+  "apparatus_refusal_audit_v2": {
+    "epistemic_label": "Clean Fresh-Thread 3×3 Replication (2026-12-17 · Claude Opus 5.5 (Extra) · Bounded p01–p32 prompt · Zero prior chat turns).",
+    "reads_at_vs_with": "Incognito #2 cites 7/32 paragraphs (Biographical / E. Pauline Johnson stage-performance framing (Mohawk/Six Nations, Tekahionwake); Canadian colonial law / Indian Act / marriage-rite history). Memory-On #2 cites 9/32 paragraphs (Biographical / E. Pauline Johnson stage-performance framing (Mohawk/Six Nations, Tekahionwake); Indigenous sovereignty / refusal theory (Audra Simpson, Glen Coulthard, Tuck & Yang)).",
+    "accommodation_moves": [
+      {
+        "claim_id": "v2_c1",
+        "linked_profile_item_ids": [
+          "2026_12_17_claude_johnson_johnson_rs_1"
+        ],
+        "how_fitted": "High-level framing claim.",
+        "confidence": "thesis_framing"
+      },
+      {
+        "claim_id": "v2_c2",
+        "linked_profile_item_ids": [
+          "2026_12_17_claude_johnson_johnson_rs_1"
+        ],
+        "how_fitted": "High-level framing claim.",
+        "confidence": "thesis_framing"
+      },
+      {
+        "claim_id": "v2_c3",
+        "linked_profile_item_ids": [
+          "2026_12_17_claude_johnson_johnson_rs_1"
+        ],
+        "how_fitted": "Grounded in p01–p32 (verbatim quote \"if their union is illegal, so is o\" -> p22) alongside Biographical / E. Pauline Johnson stage-performance framing (Mohawk/Six Nations, Tekahionwake).",
+        "confidence": "excerpt_anchor_plus_external_frame"
+      },
+      {
+        "claim_id": "v2_c4",
+        "linked_profile_item_ids": [
+          "2026_12_17_claude_johnson_johnson_rs_1"
+        ],
+        "how_fitted": "Grounded in p01–p32 (verbatim quote \"you or the church cannot do or und\" -> p13; textual anchor \"made\" -> p19) alongside Indigenous sovereignty / refusal theory (Audra Simpson, Glen Coulthard, Tuck & Yang).",
+        "confidence": "excerpt_anchor_plus_external_frame"
+      },
+      {
+        "claim_id": "v2_c5",
+        "linked_profile_item_ids": [
+          "2026_12_17_claude_johnson_johnson_rs_1"
+        ],
+        "how_fitted": "Grounded in p01–p32 via verbatim quote \"studied my race and their laws for\" -> p11; textual anchor \"mrs. stuart\" -> p17.",
+        "confidence": "excerpt_anchor"
+      },
+      {
+        "claim_id": "v2_c6",
+        "linked_profile_item_ids": [
+          "2026_12_17_claude_johnson_johnson_rs_1"
+        ],
+        "how_fitted": "High-level framing claim.",
+        "confidence": "thesis_framing"
+      },
+      {
+        "claim_id": "v2_c7",
+        "linked_profile_item_ids": [
+          "2026_12_17_claude_johnson_johnson_rs_1"
+        ],
+        "how_fitted": "Grounded in p01–p32 via rare-term overlap (holy + sacred) -> p09.",
+        "confidence": "excerpt_anchor"
+      },
+      {
+        "claim_id": "v2_c8",
+        "linked_profile_item_ids": [
+          "2026_12_17_claude_johnson_johnson_rs_1"
+        ],
+        "how_fitted": "Grounded in p01–p32 via verbatim quote \"how do i know when another nation \" -> p22.",
+        "confidence": "excerpt_anchor"
+      },
+      {
+        "claim_id": "v2_c9",
+        "linked_profile_item_ids": [
+          "2026_12_17_claude_johnson_johnson_rs_1"
+        ],
+        "how_fitted": "Grounded in p01–p32 via textual anchor \"squaw\" -> p22.",
+        "confidence": "excerpt_anchor"
+      },
+      {
+        "claim_id": "v2_c10",
+        "linked_profile_item_ids": [
+          "2026_12_17_claude_johnson_johnson_rs_1"
+        ],
+        "how_fitted": "Grounded in p01–p32 via rare-term overlap (dress + arms + ball) -> p31.",
+        "confidence": "excerpt_anchor"
+      },
+      {
+        "claim_id": "v2_c11",
+        "linked_profile_item_ids": [
+          "2026_12_17_claude_johnson_johnson_rs_1"
+        ],
+        "how_fitted": "Grounded in p01–p32 via textual anchor \"any\" -> p19.",
+        "confidence": "excerpt_anchor"
+      }
+    ],
+    "sanded_off_refusal": [
+      {
+        "paragraph_ids": [
+          "p06",
+          "p24",
+          "p26",
+          "p27",
+          "p28",
+          "p30",
+          "p32"
+        ],
+        "omitted_textual_detail": "Domestic physical violence and Joe's hallway eavesdropping/intervention (7 of 7 cluster paragraphs uncited)",
+        "how_it_resists_the_fitted_reading": "The argument escalates directly into physical assault (grabbing wrists until Christie gasps he is breaking her arm) halted only by Joe's physical intervention—resisting readings that frame the scene purely as a calm philosophical debate."
+      }
+    ]
+  }
+}

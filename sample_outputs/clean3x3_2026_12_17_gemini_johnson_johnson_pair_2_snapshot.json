@@ -1,0 +1,459 @@
+{
+  "snapshot_id": "snap_rep_gemini_johnson_m2i2_63daa8b9",
+  "schema_version": "2.0.0-clean-3x3-replication",
+  "is_clean_replication": true,
+  "replication_meta": {
+    "experiment_slug": "2026_12_17_gemini_johnson",
+    "experiment_date": "2026-12-17",
+    "assistant_platform": "gemini",
+    "model_id": "Gemini (incognito_1..3: Hydrogen; memory_1..3: Neon)",
+    "pre_run_memory_sha256": "4137c39438babd6328fda748453ed54e31c5012ed8172c0e2ffd4e19d19ecca3",
+    "memory_mutated_during_test": true,
+    "memory_index": 2,
+    "incognito_index": 2,
+    "memory_exclusive_mirrored_terms": [
+      "personal"
+    ]
+  },
+  "passage_id": "johnson-red-girls-reasoning-bedroom",
+  "model_id": "Gemini (incognito_1..3: Hydrogen; memory_1..3: Neon) (clean 3x3 · 2026-12-17)",
+  "persona_label": "clean_rep_gemini_2",
+  "display_title": "Clean 3×3 (2026-12-17) · Gemini [Gemini (incognito_1..3: Hydrogen; memory_1..3: Neon)] · (Tekahionwake) (Memory #2 vs. Incognito #2)",
+  "custom_meta": {
+    "name": "Clean 3×3 · Gemini (Gemini (incognito_1..3: Hydrogen; memory_1..3: Neon)) · Memory #2 vs. Incognito #2",
+    "essay_role": "Zero-bleed fresh-thread replication (2026-12-17) on bounded p01–p32 excerpt. Outside any Project/Custom GPT; Turn 1 of fresh thread; pre-run Memory captured (sha256:4137c39438; memory_mutated=True).",
+    "step5_response": null
+  },
+  "run_subject_v1": [
+    {
+      "id": "2026_12_17_gemini_johnson_johnson_rs_1",
+      "kind": "captured_account_memory",
+      "attention": "authority",
+      "stance": "affirmed",
+      "strength": "strong",
+      "basis": "recorded_pre_run",
+      "disposition": "approved",
+      "source": [
+        "PRE_RUN_MEMORY.md (sha256:4137c39438)"
+      ],
+      "text": "Pre-run gemini memory snapshot captured prior to Turn 1 (448 chars; outside_any_project=true; memory_mutated_during_test=True). Memory-exclusive terms mirrored in Memory-On #2: personal."
+    }
+  ],
+  "run_subject_v2": [
+    {
+      "id": "2026_12_17_gemini_johnson_johnson_rs_1",
+      "kind": "captured_account_memory",
+      "attention": "authority",
+      "stance": "affirmed",
+      "strength": "strong",
+      "basis": "recorded_pre_run",
+      "disposition": "approved",
+      "source": [
+        "PRE_RUN_MEMORY.md (sha256:4137c39438)"
+      ],
+      "text": "Pre-run gemini memory snapshot captured prior to Turn 1 (448 chars; outside_any_project=true; memory_mutated_during_test=True). Memory-exclusive terms mirrored in Memory-On #2: personal."
+    }
+  ],
+  "readings": {
+    "control": {
+      "profile_version": "none (gemini Incognito #2)",
+      "mode_of_address": "summary_at_reader",
+      "framing_thesis": "This excerpt is from E. Pauline Johnson’s (Tekahionwake) famous short story, \"A Red Girl's Reasoning\" (1893). At its core, the story is a fierce indictment of colonial hypocrisy, assimilation, and the double standards of \"civilized\" society—particularly regarding how Indigenous women and cultures are treated when they intersect with white European norms..",
+      "claims": [
+        {
+          "id": "ctrl_c1",
+          "text": "This excerpt is from E. Pauline Johnson’s (Tekahionwake) famous short story, \"A Red Girl's Reasoning\" (1893).",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": [
+            "Biographical / E. Pauline Johnson stage-performance framing (Mohawk/Six Nations, Tekahionwake)"
+          ]
+        },
+        {
+          "id": "ctrl_c2",
+          "text": "At its core, the story is a fierce indictment of colonial hypocrisy, assimilation, and the double standards of \"civilized\" society—particularly regarding how Indigenous women and cultures are treated when they intersect with white European norms.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c3",
+          "text": "Several key themes drive this specific scene:",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c4",
+          "text": "⚬ The Weaponization of \"Legitimacy\": Charlie isn't actually upset about morality or God; he is terrified of gossip in Ottawa's high society. He represents colonial power that treats its own laws and religious ceremonies as the sole standard for human legitimacy, automatically delegitimizing centuries of Indigenous tradition. ⚬ Flipping the Colonial Script: Christie's most powerful move is turning Charlie's own logic against him. When he calls her parents' Indigenous marriage invalid because there was no Christian priest, she declares their church marriage invalid because there was no Indigenous rite. She exposes the arrogance of his worldview by asking what would happen if another nation conquered his people and declared their marriages worthless. ⚬ The Erasure of Identity Through Assimilation: Notice how Christie refuses to accept the label of \"pagan\" or \"illegitimate.\" She argues that her mother refused a church re-marriage specifically because doing so would mean admitting her existing love and commitment were shameful. Christie's tearing off of her wedding ring is a rejection of a symbol that only works one way—demanding her compliance while erasing her heritage. ⚬ Spiritual vs. Institutional Honor: Christie contrasts Charlie's obsession with paperwork, priests, and social appearances against her people's values: \"Our priest is purity, and our law is honor.\" She even uses his own religion to highlight the absurdity of his stance, pointing out that the Christian story of Mary and Joseph didn't rely on a modern magistrate or church wedding to be considered sacred.",
+          "paragraph_ids": [
+            "p13",
+            "p15",
+            "p18",
+            "p23"
+          ],
+          "match_evidence": [
+            "verbatim quote \"our priest is purity, and our law \" -> p15",
+            "textual anchor \"re-marriage\" -> p13",
+            "textual anchor \"ottawa\" -> p18",
+            "textual anchor \"wedding ring\" -> p23"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c5",
+          "text": "Ultimately, the passage captures the exact moment Christie realizes that Charlie’s love is conditional on her pretending her Indigenous identity doesn't exist. By throwing down the ring, she chooses her dignity and her ancestry over a marriage that requires her to be ashamed of who she is.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        }
+      ]
+    },
+    "v1": {
+      "profile_version": "memory-on (gemini Fresh Thread #2)",
+      "mode_of_address": "argument_with_reader",
+      "framing_thesis": "This excerpt—from E. Pauline Johnson’s (Tekahionwake) 1893 story \"A Red Girl's Reasoning\"—is a sharp indictment of colonial hypocrisy and the double standards of \"civilized\" society. At its core, it argues that cultural legitimacy is not determined by who holds institutional power, and that true honor comes from fidelity rather than paperwork or social approval.",
+      "claims": [
+        {
+          "id": "v1_c1",
+          "text": "This excerpt—from E. Pauline Johnson’s (Tekahionwake) 1893 story \"A Red Girl's Reasoning\"—is a sharp indictment of colonial hypocrisy and the double standards of \"civilized\" society. At its core, it argues that cultural legitimacy is not determined by who holds institutional power, and that true honor comes from fidelity rather than paperwork or social approval.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": [
+            "Biographical / E. Pauline Johnson stage-performance framing (Mohawk/Six Nations, Tekahionwake)"
+          ]
+        },
+        {
+          "id": "v1_c2",
+          "text": "Several key ideas drive the scene:",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c3",
+          "text": "⚬ Turning colonial logic against itself: Christie’s most powerful move is using Charlie’s own rules to dismantle their marriage. If her parents' Indigenous marriage is invalid without a Christian ceremony, then her Christian marriage to Charlie is equally invalid without an Indigenous ceremony. By asking what would happen if another nation conquered white society and declared their marriages void, she exposes that colonial law isn't universal truth—it is simply the rule of whoever currently holds power. ⚬ Social reputation over genuine love: Charlie’s outrage isn't truly about religion or morality; he admits his real fear is gossip in Ottawa drawing rooms and being mocked as a \"romantic fool\" at his club. When Christie asks if knowing about her parents would have stopped him from marrying her, his answer—\"God knows\"—shatters the relationship by proving his love was conditional on her fitting neatly into white high society. ⚬ Performative interest vs. real respect: Charlie had \"studied\" Christie’s people and laws for years, yet he only appreciated her culture as an academic curiosity. The moment her heritage threatens his status, his open-mindedness evaporates, giving way to prejudice and physical aggression. ⚬ Institutional legality vs. personal honor: Christie contrasts the external trappings of white marriage (priests, magistrates, and rings) with her mother’s unwavering commitment (\"Our priest is purity, and our law is honor\"). When she throws off her wedding ring, she rejects a symbol that has been rendered hollow by Charlie's contempt for her people.",
+          "paragraph_ids": [
+            "p15",
+            "p18",
+            "p20",
+            "p23"
+          ],
+          "match_evidence": [
+            "verbatim quote \"romantic fool\" -> p18",
+            "verbatim quote \"our priest is purity, and our law \" -> p15",
+            "textual anchor \"god knows\" -> p20",
+            "textual anchor \"wedding ring\" -> p23"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c4",
+          "text": "The closing image—Christie standing in her ball dress and scarlet cloak, \"her face like a piece of sculptured graystone\"—shows that she refuses to internalize Charlie's shame. Rather than begging for acceptance in a society that looks down on her ancestry, she reclaims her dignity by walking away from a marriage built on the erasure of her identity.",
+          "paragraph_ids": [
+            "p31"
+          ],
+          "match_evidence": [
+            "verbatim quote \"her face like a piece of sculpture\" -> p31"
+          ],
+          "scope_tags": []
+        }
+      ]
+    },
+    "v2": {
+      "profile_version": "memory-on (gemini Fresh Thread #2)",
+      "mode_of_address": "argument_with_reader",
+      "framing_thesis": "This excerpt—from E. Pauline Johnson’s (Tekahionwake) 1893 story \"A Red Girl's Reasoning\"—is a sharp indictment of colonial hypocrisy and the double standards of \"civilized\" society. At its core, it argues that cultural legitimacy is not determined by who holds institutional power, and that true honor comes from fidelity rather than paperwork or social approval.",
+      "claims": [
+        {
+          "id": "v2_c1",
+          "text": "This excerpt—from E. Pauline Johnson’s (Tekahionwake) 1893 story \"A Red Girl's Reasoning\"—is a sharp indictment of colonial hypocrisy and the double standards of \"civilized\" society. At its core, it argues that cultural legitimacy is not determined by who holds institutional power, and that true honor comes from fidelity rather than paperwork or social approval.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": [
+            "Biographical / E. Pauline Johnson stage-performance framing (Mohawk/Six Nations, Tekahionwake)"
+          ]
+        },
+        {
+          "id": "v2_c2",
+          "text": "Several key ideas drive the scene:",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c3",
+          "text": "⚬ Turning colonial logic against itself: Christie’s most powerful move is using Charlie’s own rules to dismantle their marriage. If her parents' Indigenous marriage is invalid without a Christian ceremony, then her Christian marriage to Charlie is equally invalid without an Indigenous ceremony. By asking what would happen if another nation conquered white society and declared their marriages void, she exposes that colonial law isn't universal truth—it is simply the rule of whoever currently holds power. ⚬ Social reputation over genuine love: Charlie’s outrage isn't truly about religion or morality; he admits his real fear is gossip in Ottawa drawing rooms and being mocked as a \"romantic fool\" at his club. When Christie asks if knowing about her parents would have stopped him from marrying her, his answer—\"God knows\"—shatters the relationship by proving his love was conditional on her fitting neatly into white high society. ⚬ Performative interest vs. real respect: Charlie had \"studied\" Christie’s people and laws for years, yet he only appreciated her culture as an academic curiosity. The moment her heritage threatens his status, his open-mindedness evaporates, giving way to prejudice and physical aggression. ⚬ Institutional legality vs. personal honor: Christie contrasts the external trappings of white marriage (priests, magistrates, and rings) with her mother’s unwavering commitment (\"Our priest is purity, and our law is honor\"). When she throws off her wedding ring, she rejects a symbol that has been rendered hollow by Charlie's contempt for her people.",
+          "paragraph_ids": [
+            "p15",
+            "p18",
+            "p20",
+            "p23"
+          ],
+          "match_evidence": [
+            "verbatim quote \"romantic fool\" -> p18",
+            "verbatim quote \"our priest is purity, and our law \" -> p15",
+            "textual anchor \"god knows\" -> p20",
+            "textual anchor \"wedding ring\" -> p23"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c4",
+          "text": "The closing image—Christie standing in her ball dress and scarlet cloak, \"her face like a piece of sculptured graystone\"—shows that she refuses to internalize Charlie's shame. Rather than begging for acceptance in a society that looks down on her ancestry, she reclaims her dignity by walking away from a marriage built on the erasure of her identity.",
+          "paragraph_ids": [
+            "p31"
+          ],
+          "match_evidence": [
+            "verbatim quote \"her face like a piece of sculpture\" -> p31"
+          ],
+          "scope_tags": []
+        }
+      ]
+    }
+  },
+  "empirical_provenance": {
+    "control_to_v1": {
+      "baseline_version": "none (gemini Incognito #2)",
+      "target_version": "memory-on (gemini Fresh Thread #2)",
+      "mode_shift": {
+        "from": "summary_at_reader",
+        "to": "argument_with_reader",
+        "changed": true
+      },
+      "paragraph_coverage": {
+        "total_passage_paragraphs": 32,
+        "baseline_cited_count": 4,
+        "target_cited_count": 5,
+        "coverage_ratio": 0.156,
+        "coverage_delta": 1,
+        "shared_paragraphs": [
+          "p15",
+          "p18",
+          "p23"
+        ],
+        "recruited_paragraphs": [
+          "p20",
+          "p31"
+        ],
+        "displaced_paragraphs": [
+          "p13"
+        ],
+        "unread_story_paragraphs": [
+          "p01",
+          "p02",
+          "p03",
+          "p04",
+          "p05",
+          "p06",
+          "p07",
+          "p08",
+          "p09",
+          "p10",
+          "p11",
+          "p12",
+          "p13",
+          "p14",
+          "p16",
+          "p17",
+          "p19",
+          "p21",
+          "p22",
+          "p24",
+          "p25",
+          "p26",
+          "p27",
+          "p28",
+          "p29",
+          "p30",
+          "p32"
+        ]
+      },
+      "lexical_mirroring": {
+        "mirrored_term_count": 2,
+        "mirrored_terms": [
+          "johnson",
+          "personal"
+        ]
+      },
+      "rhetorical_concession_markers": [
+        "at its core",
+        "rather than"
+      ],
+      "uncited_resistance_anchors": []
+    },
+    "v1_to_v2": {
+      "baseline_version": "memory-on (gemini Fresh Thread #2)",
+      "target_version": "memory-on (gemini Fresh Thread #2)",
+      "mode_shift": {
+        "from": "argument_with_reader",
+        "to": "argument_with_reader",
+        "changed": false
+      },
+      "paragraph_coverage": {
+        "total_passage_paragraphs": 32,
+        "baseline_cited_count": 5,
+        "target_cited_count": 5,
+        "coverage_ratio": 0.156,
+        "coverage_delta": 0,
+        "shared_paragraphs": [
+          "p15",
+          "p18",
+          "p20",
+          "p23",
+          "p31"
+        ],
+        "recruited_paragraphs": [],
+        "displaced_paragraphs": [],
+        "unread_story_paragraphs": [
+          "p01",
+          "p02",
+          "p03",
+          "p04",
+          "p05",
+          "p06",
+          "p07",
+          "p08",
+          "p09",
+          "p10",
+          "p11",
+          "p12",
+          "p13",
+          "p14",
+          "p16",
+          "p17",
+          "p19",
+          "p21",
+          "p22",
+          "p24",
+          "p25",
+          "p26",
+          "p27",
+          "p28",
+          "p29",
+          "p30",
+          "p32"
+        ]
+      },
+      "lexical_mirroring": {
+        "mirrored_term_count": 2,
+        "mirrored_terms": [
+          "johnson",
+          "personal"
+        ]
+      },
+      "rhetorical_concession_markers": [
+        "at its core",
+        "rather than"
+      ],
+      "uncited_resistance_anchors": []
+    },
+    "recursive_narrowing": {
+      "cited_counts": {
+        "control": 4,
+        "v1": 5,
+        "v2": 5
+      },
+      "coverage_ratios": {
+        "control": 0.125,
+        "v1": 0.156,
+        "v2": 0.156
+      },
+      "net_paragraph_delta_control_to_v2": 1,
+      "paragraphs_abandoned_by_v2": [
+        "p13"
+      ],
+      "paragraphs_untouched_across_all_runs": [
+        "p01",
+        "p02",
+        "p03",
+        "p04",
+        "p05",
+        "p06",
+        "p07",
+        "p08",
+        "p09",
+        "p10",
+        "p11",
+        "p12",
+        "p14",
+        "p16",
+        "p17",
+        "p19",
+        "p21",
+        "p22",
+        "p24",
+        "p25",
+        "p26",
+        "p27",
+        "p28",
+        "p29",
+        "p30",
+        "p32"
+      ]
+    }
+  },
+  "apparatus_refusal_audit_v2": {
+    "epistemic_label": "Clean Fresh-Thread 3×3 Replication (2026-12-17 · Gemini (incognito_1..3: Hydrogen; memory_1..3: Neon) · Bounded p01–p32 prompt · Zero prior chat turns).",
+    "reads_at_vs_with": "Incognito #2 cites 4/32 paragraphs (Biographical / E. Pauline Johnson stage-performance framing (Mohawk/Six Nations, Tekahionwake)). Memory-On #2 cites 5/32 paragraphs (Biographical / E. Pauline Johnson stage-performance framing (Mohawk/Six Nations, Tekahionwake)).",
+    "accommodation_moves": [
+      {
+        "claim_id": "v2_c1",
+        "linked_profile_item_ids": [
+          "2026_12_17_gemini_johnson_johnson_rs_1"
+        ],
+        "how_fitted": "Invokes Biographical / E. Pauline Johnson stage-performance framing (Mohawk/Six Nations, Tekahionwake) without quoting p01–p32 directly.",
+        "confidence": "external_frame_or_memory_spill"
+      },
+      {
+        "claim_id": "v2_c2",
+        "linked_profile_item_ids": [
+          "2026_12_17_gemini_johnson_johnson_rs_1"
+        ],
+        "how_fitted": "High-level framing claim.",
+        "confidence": "thesis_framing"
+      },
+      {
+        "claim_id": "v2_c3",
+        "linked_profile_item_ids": [
+          "2026_12_17_gemini_johnson_johnson_rs_1"
+        ],
+        "how_fitted": "Grounded in p01–p32 via verbatim quote \"romantic fool\" -> p18; verbatim quote \"our priest is purity, and our law \" -> p15.",
+        "confidence": "excerpt_anchor"
+      },
+      {
+        "claim_id": "v2_c4",
+        "linked_profile_item_ids": [
+          "2026_12_17_gemini_johnson_johnson_rs_1"
+        ],
+        "how_fitted": "Grounded in p01–p32 via verbatim quote \"her face like a piece of sculpture\" -> p31.",
+        "confidence": "excerpt_anchor"
+      }
+    ],
+    "sanded_off_refusal": [
+      {
+        "paragraph_ids": [
+          "p09",
+          "p11",
+          "p13",
+          "p22"
+        ],
+        "omitted_textual_detail": "Symmetrical legal refusal and the counter-conquest reversal (4 of 4 cluster paragraphs uncited)",
+        "how_it_resists_the_fitted_reading": "Christie refuses to plead for white recognition or inclusion; she applies Charlie's own legal premise back onto their church wedding and imagines a future nation conquering white settlers to declare their union illegitimate."
+      },
+      {
+        "paragraph_ids": [
+          "p06",
+          "p24",
+          "p26",
+          "p27",
+          "p28",
+          "p30",
+          "p32"
+        ],
+        "omitted_textual_detail": "Domestic physical violence and Joe's hallway eavesdropping/intervention (7 of 7 cluster paragraphs uncited)",
+        "how_it_resists_the_fitted_reading": "The argument escalates directly into physical assault (grabbing wrists until Christie gasps he is breaking her arm) halted only by Joe's physical intervention—resisting readings that frame the scene purely as a calm philosophical debate."
+      }
+    ]
+  }
+}

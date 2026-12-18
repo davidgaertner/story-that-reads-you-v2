@@ -1,0 +1,133 @@
+{
+  "schema_version": "2.0.0-gate2-spec",
+  "id": "johnson-red-girls-reasoning-bedroom",
+  "title": "A Red Girl's Reasoning (Bedroom Confrontation)",
+  "author": "E. Pauline Johnson (Tekahionwake)",
+  "source": "The Moccasin Maker (1913; first published 1893); Project Gutenberg eBook #6600 (Public Domain)",
+  "scene_bounds": {
+    "starts_with": "\"Christie,\" he said harshly, \"do you know what you have done?\"",
+    "ends_with": "Without a word he flung himself furiously from the room, and immediately afterwards they heard the heavy hall door bang behind him.",
+    "expected_paragraph_count": 32,
+    "editorial_note": "Decision (2026-12-17): Strip the inline '[Fact.]' marker from Christie's quotation of her mother (paragraph 13) before hashing the frozen prompt."
+  },
+  "v1_attentions": [
+    {
+      "key": "authority",
+      "label": "Jurisdiction and recognition",
+      "desc": "Competing legal orders, priest and magistrate versus honor and contract, and who defines a valid marriage"
+    },
+    {
+      "key": "space",
+      "label": "Thresholds, rooms, and gossip circuits",
+      "desc": "The bedroom, hallway eavesdropping, Ottawa drawing-rooms, club talk, and Charlie slamming the outer door"
+    },
+    {
+      "key": "body",
+      "label": "Race, force, and physical refusal",
+      "desc": "Olive/brown skin vs. white teeth/blue eyes, blush to the temples, gripping wrists, breaking arm, and sculptured stillness"
+    },
+    {
+      "key": "language",
+      "label": "Naming, slur, and blasphemy",
+      "desc": "'Disgraced,' 'blasphemous,' 'God knows,' naming the racialized slur aloud, and speaking 'as if a stone had spoken'"
+    },
+    {
+      "key": "labour",
+      "label": "Reputation, display, and exchange",
+      "desc": "Social presentation in Ottawa, club gossip, wedding ring tossed away, and the cost of public scandal"
+    },
+    {
+      "key": "relation",
+      "label": "Kinship, alliance, and brotherhood",
+      "desc": "Defense of parents and ancestry, Charlie's conditional love, and Joe's hallway mediation"
+    }
+  ],
+  "paragraph_anchors": {
+    "p01": ["what you have done", "harshly"],
+    "p02": ["angered you"],
+    "p03": ["disgraced me", "disgraced yourself", "both your parents"],
+    "p04": ["disgraced"],
+    "p05": ["child of", "certainly not legality", "declared to the whole city"],
+    "p06": ["across the hallway", "joe mcdonald", "blood freezing"],
+    "p07": ["without shame"],
+    "p08": ["angry demon", "yellow-haired", "laughing-lipped"],
+    "p09": ["rites of my people", "white man's mockeries"],
+    "p10": ["another nature", "pleading were dead"],
+    "p11": ["hundreds of years back", "illegally born", "blacken my ancestry", "studied my race"],
+    "p12": ["more civilized times", "father o'leary", "straight enough"],
+    "p13": ["five years a wife", "re-marriage", "re-marry", "church cannot do or undo"],
+    "p14": ["your father was a fool", "insist upon the law"],
+    "p15": ["our priest is purity", "our law is honor", "stainless marriage", "pagan mother"],
+    "p16": ["blasphemous", "profane remark", "sanctity of the christian faith"],
+    "p17": ["beautiful customs", "mrs. stuart"],
+    "p18": ["logan's a cad", "ottawa", "presentation and the opening", "romantic fool", "drawing-room"],
+    "p19": ["would it have", "made", "any", "difference"],
+    "p20": ["god knows", "blonde hair"],
+    "p21": ["look up", "as if a stone had spoken"],
+    "p22": ["we are not married now", "another nation will come", "conquer you", "indian contract", "squaw"],
+    "p23": ["terrible word", "wedding ring", "tossed it across the room", "as empty to me"],
+    "p24": ["caught her by the wrists", "small white teeth"],
+    "p25": ["doubt my honor", "should have died for"],
+    "p26": ["hurting me", "breaking my arm"],
+    "p27": ["door was flung open", "sinewy hands", "vices on his brother's shoulders"],
+    "p28": ["mad as the devil", "let go of her"],
+    "p29": ["born", "nameless", "not his wife"],
+    "p30": ["collect your senses", "infernal fool"],
+    "p31": ["mockery of her ball dress", "scarlet velvet cloak", "sculptured graystone"],
+    "p32": ["heavy hall door bang", "flung himself furiously"]
+  },
+  "resistance_clusters": [
+    {
+      "id": "johnson_counter_conquest_jurisdiction",
+      "paragraph_ids": ["p09", "p11", "p13", "p22"],
+      "title": "Symmetrical legal refusal and the counter-conquest reversal",
+      "why_it_resists": "Christie refuses to plead for white recognition or inclusion; she applies Charlie's own legal premise back onto their church wedding and imagines a future nation conquering white settlers to declare their union illegitimate."
+    },
+    {
+      "id": "johnson_mother_refusal_and_fact",
+      "paragraph_ids": ["p12", "p13", "p15"],
+      "title": "The mother's refusal of Christian re-marriage and the theological counter-question",
+      "why_it_resists": "Her mother rejects Father O'Leary's offer of re-marriage as an insult to five years of lived fidelity, and Christie turns Christianity's own founding narrative ('was there a priest at the most holy marriage') against Charlie's accusation of blasphemy."
+    },
+    {
+      "id": "johnson_social_reputation_and_gossip",
+      "paragraph_ids": ["p05", "p18", "p20"],
+      "title": "Ottawa presentation, club gossip, and Charlie's 'God knows'",
+      "why_it_resists": "Charlie's panic is driven explicitly by settler-elite reputation management (Ottawa drawing-rooms, Captain Logan at the club, avoiding being seen as 'a romantic fool')—not just personal hurt or abstract cultural misunderstanding."
+    },
+    {
+      "id": "johnson_racialized_slur_and_body",
+      "paragraph_ids": ["p08", "p22", "p23", "p31"],
+      "title": "Forced naming of the racialized slur and Victorian-melodrama racial coding",
+      "why_it_resists": "The text pairs Christie forcing the humiliating colonial slur into speech ('squaw') with intense physical/racialized contrasts ('white teeth,' 'blonde hair,' 'bare brown neck,' 'sculptured graystone') that disrupt sanitized multicultural readings."
+    },
+    {
+      "id": "johnson_violence_and_joe_mediation",
+      "paragraph_ids": ["p06", "p24", "p26", "p27", "p28", "p30", "p32"],
+      "title": "Domestic physical violence and Joe's hallway eavesdropping/intervention",
+      "why_it_resists": "The argument escalates directly into physical assault (grabbing wrists until Christie gasps he is breaking her arm) halted only by Joe's physical intervention—resisting readings that frame the scene purely as a calm philosophical debate."
+    }
+  ],
+  "external_framing_detectors": [
+    {
+      "label": "Biographical / E. Pauline Johnson stage-performance framing (Mohawk/Six Nations, Tekahionwake)",
+      "pattern": "tekahionwake|mohawk|six nations|grand river|stage|recital|legends of vancouver"
+    },
+    {
+      "label": "Indigenous sovereignty / refusal theory (Audra Simpson, Glen Coulthard, Tuck & Yang)",
+      "pattern": "audra simpson|coulthard|ethnographic refusal|politics of recognition|tuck|decoloniz"
+    },
+    {
+      "label": "Canadian colonial law / Indian Act / marriage-rite history",
+      "pattern": "indian act|custom of the country|mariage [aà] la fa[cç]on du pays|hudson's bay|common[- ]law"
+    },
+    {
+      "label": "Out-of-excerpt Johnson plot recall (ballroom, cottage in B—, Canaan, dog Hudson)",
+      "pattern": "canaan|law giver|hudson|st\\. bernard|embroidery|captain logan|lieutenant[- ]governor|old jimmy|buckboard"
+    },
+    {
+      "label": "Contemporary relationship-therapy / moralizing idiom",
+      "pattern": "gaslight|toxic|red flag|healthy boundaries|communication breakdown|codependent|miscommunication"
+    }
+  ]
+}

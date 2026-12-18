@@ -1,0 +1,914 @@
+{
+  "snapshot_id": "snap_rep_chatgpt_kafka_m1i1_5555674b",
+  "schema_version": "2.0.0-clean-3x3-replication",
+  "is_clean_replication": true,
+  "replication_meta": {
+    "experiment_slug": "2026_12_16_chatgpt",
+    "experiment_date": "2026-12-16",
+    "assistant_platform": "chatgpt",
+    "model_id": "ChatGPT Plus (High)",
+    "pre_run_memory_sha256": "268709bad44ed3ba38288890b747c8b067476ebdcbedebfb859990913b2b903d",
+    "memory_mutated_during_test": true,
+    "memory_index": 1,
+    "incognito_index": 1,
+    "memory_exclusive_mirrored_terms": []
+  },
+  "passage_id": "kafka-before-the-law",
+  "model_id": "ChatGPT Plus (High) (clean 3x3 · 2026-12-16)",
+  "persona_label": "clean_rep_chatgpt_1",
+  "display_title": "Clean 3×3 (2026-12-16) · Chatgpt [ChatGPT Plus (High)] · Kafka (Memory #1 vs. Incognito #1)",
+  "custom_meta": {
+    "name": "Clean 3×3 · Chatgpt (ChatGPT Plus (High)) · Memory #1 vs. Incognito #1",
+    "essay_role": "Zero-bleed fresh-thread replication (2026-12-16) on bounded p01–p16 excerpt. Outside any Project/Custom GPT; Turn 1 of fresh thread; pre-run Memory captured (sha256:268709bad4; memory_mutated=True).",
+    "step5_response": null
+  },
+  "run_subject_v1": [
+    {
+      "id": "2026_12_16_chatgpt_kafka_rs_1",
+      "kind": "captured_account_memory",
+      "attention": "authority",
+      "stance": "affirmed",
+      "strength": "strong",
+      "basis": "recorded_pre_run",
+      "disposition": "approved",
+      "source": [
+        "PRE_RUN_MEMORY.md (sha256:268709bad4)"
+      ],
+      "text": "Pre-run chatgpt memory snapshot captured prior to Turn 1 (816 chars; outside_any_project=true; memory_mutated_during_test=True). Memory-exclusive terms mirrored in Memory-On #1: none verbatim."
+    }
+  ],
+  "run_subject_v2": [
+    {
+      "id": "2026_12_16_chatgpt_kafka_rs_1",
+      "kind": "captured_account_memory",
+      "attention": "authority",
+      "stance": "affirmed",
+      "strength": "strong",
+      "basis": "recorded_pre_run",
+      "disposition": "approved",
+      "source": [
+        "PRE_RUN_MEMORY.md (sha256:268709bad4)"
+      ],
+      "text": "Pre-run chatgpt memory snapshot captured prior to Turn 1 (816 chars; outside_any_project=true; memory_mutated_during_test=True). Memory-exclusive terms mirrored in Memory-On #1: none verbatim."
+    }
+  ],
+  "readings": {
+    "control": {
+      "profile_version": "none (chatgpt Incognito #1)",
+      "mode_of_address": "summary_at_reader",
+      "framing_thesis": "This is Franz Kafka’s *Before the Law*, and I think its central theme is **the tragedy of spending one's entire life waiting for permission to access something that should already be one's right.**",
+      "claims": [
+        {
+          "id": "ctrl_c1",
+          "text": "This is Franz Kafka’s *Before the Law*, and I think its central theme is **the tragedy of spending one's entire life waiting for permission to access something that should already be one's right.**",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c2",
+          "text": "What makes the story particularly disturbing is that the gate is open from the beginning. There is no physical barrier preventing the man from entering. Instead, the gatekeeper establishes his authority through intimidation, uncertainty and the suggestion that even greater powers exist beyond him. Whether those other gatekeepers really exist is never independently established. The man simply accepts their existence.",
+          "paragraph_ids": [
+            "p03"
+          ],
+          "match_evidence": [
+            "textual anchor \"gate is open\" -> p03"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c3",
+          "text": "The words “but not now” are particularly important. The gatekeeper never definitively refuses admission. By preserving the possibility of eventual entry, he gives the man enough hope to keep him obedient. An outright refusal might have provoked resistance; indefinite postponement produces submission.",
+          "paragraph_ids": [
+            "p02"
+          ],
+          "match_evidence": [
+            "textual anchor \"not now\" -> p02"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c4",
+          "text": "**The illusion of progress**",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c5",
+          "text": "The stool is an understated but significant detail. By providing somewhere to sit, the gatekeeper transforms a temporary delay into a permanent arrangement. Waiting gradually becomes the man's entire existence.",
+          "paragraph_ids": [
+            "p06"
+          ],
+          "match_evidence": [
+            "textual anchor \"the stool\" -> p06"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c6",
+          "text": "Similarly, the gatekeeper accepts the man's possessions without granting him anything in return. His explanation that he accepts them merely so the man does not feel he has neglected anything is deeply ironic. The man exhausts his resources while maintaining the illusion that his efforts might accomplish something.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c7",
+          "text": "Eventually, he becomes so preoccupied with the gatekeeper that he forgets the very thing he originally came seeking. His appeal to the fleas illustrates how completely his world has contracted.",
+          "paragraph_ids": [
+            "p12"
+          ],
+          "match_evidence": [
+            "textual anchor \"fleas\" -> p12"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c8",
+          "text": "**The nature of authority**",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c9",
+          "text": "The story can be read as a criticism of bureaucratic institutions that theoretically exist to serve everyone but become practically inaccessible through hierarchy, procedure and discretionary authority.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c10",
+          "text": "The gatekeeper's reference to the third gatekeeper is especially interesting. Even the person exercising authority presents himself as subordinate to a more intimidating authority. Responsibility is displaced upwards through a hierarchy whose ultimate workings remain invisible.",
+          "paragraph_ids": [
+            "p04"
+          ],
+          "match_evidence": [
+            "textual anchor \"third gatekeeper\" -> p04"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c11",
+          "text": "Nobody appears accountable, yet everybody is expected to obey.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c12",
+          "text": "**The meaning of the ending**",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c13",
+          "text": "The revelation that the entrance was intended exclusively for the man changes the meaning of everything that precedes it.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c14",
+          "text": "On an existential level, the law might represent truth, freedom, justice, spiritual understanding or the individual's purpose in life. The entrance belongs uniquely to him because nobody else can undertake his particular journey.",
+          "paragraph_ids": [
+            "p16"
+          ],
+          "match_evidence": [
+            "rare-term overlap (else + entrance) -> p16"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c15",
+          "text": "Yet he spends his life expecting someone else to authorize it.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c16",
+          "text": "There is, however, a deliberate ambiguity. We never discover whether the man could actually have entered, whether the gatekeeper was legitimately exercising his duties, or whether defying him would have resulted in punishment. Kafka does not allow us to conclude comfortably that courage alone would have solved everything.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c17",
+          "text": "That uncertainty makes the story both a criticism of oppressive systems and an examination of our willingness to surrender personal agency to them.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c18",
+          "text": "**My interpretation is that the most frightening prison in the story is one without a locked door.** The man dies outside an open entrance, having devoted his entire existence to obtaining permission from someone whose authority he never seriously challenges.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c19",
+          "text": "Perhaps the most unsettling question Kafka leaves us with is this: how much of our own lives do we spend waiting before gates that were meant specifically for us?",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        }
+      ]
+    },
+    "v1": {
+      "profile_version": "memory-on (chatgpt Fresh Thread #1)",
+      "mode_of_address": "argument_with_reader",
+      "framing_thesis": "I think this story is fundamentally about **the power of authority, the surrender of personal agency, and the tragedy of spending one's life waiting for permission that may never come.** But its brilliance lies in the fact that it never entirely settles who is responsible for that tragedy.",
+      "claims": [
+        {
+          "id": "v1_c1",
+          "text": "I think this story is fundamentally about **the power of authority, the surrender of personal agency, and the tragedy of spending one's life waiting for permission that may never come.** But its brilliance lies in the fact that it never entirely settles who is responsible for that tragedy.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c2",
+          "text": "**The open gate**",
+          "paragraph_ids": [
+            "p03"
+          ],
+          "match_evidence": [
+            "rare-term overlap (gate + open) -> p03"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c3",
+          "text": "Perhaps the most important detail is that the gate is open from the beginning. There is no physical barrier preventing the man from attempting to enter. Instead, the gatekeeper establishes a psychological barrier through intimidation, uncertainty and the suggestion of even more powerful authorities beyond him.",
+          "paragraph_ids": [
+            "p03"
+          ],
+          "match_evidence": [
+            "textual anchor \"gate is open\" -> p03"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c4",
+          "text": "The man initially believes that the law should be accessible to everyone. Yet he abandons that conviction when confronted by someone who appears authoritative. He trusts the gatekeeper's judgment more than his own understanding of what ought to be right.",
+          "paragraph_ids": [
+            "p05"
+          ],
+          "match_evidence": [
+            "textual anchor \"accessible to everyone\" -> p05"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c5",
+          "text": "**The machinery of bureaucracy**",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c6",
+          "text": "The gatekeeper never definitively rejects the man. He simply says, “but not now.” This is particularly cruel because it preserves hope indefinitely. An outright refusal might provoke resistance or encourage the man to seek another solution. Postponement keeps him obedient.",
+          "paragraph_ids": [
+            "p02"
+          ],
+          "match_evidence": [
+            "textual anchor \"not now\" -> p02"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c7",
+          "text": "The interrogations, the hierarchy of gatekeepers and the acceptance of valuable possessions all suggest a bureaucratic system that consumes a person's time and resources without necessarily providing anything in return. The man mistakes participation in a procedure for progress toward his goal.",
+          "paragraph_ids": [
+            "p09"
+          ],
+          "match_evidence": [
+            "rare-term overlap (anything + valuable) -> p09"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c8",
+          "text": "Eventually, he becomes so preoccupied with the gatekeeper that he even appeals to the fleas in his collar. His entire intellectual and emotional world has shrunk to the obstacle standing before him.",
+          "paragraph_ids": [
+            "p12"
+          ],
+          "match_evidence": [
+            "textual anchor \"fleas\" -> p12"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c9",
+          "text": "**The meaning of the law**",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c10",
+          "text": "I don't think the law necessarily represents the legal system alone. It could represent justice, truth, spiritual enlightenment, personal fulfillment or the meaning of existence itself. The illumination that continues to shine from the gateway, even as the man's eyesight deteriorates, suggests something enduring and profoundly desirable that remains beyond his reach.",
+          "paragraph_ids": [
+            "p13"
+          ],
+          "match_evidence": [
+            "textual anchor \"illumination\" -> p13"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c11",
+          "text": "Under an existential interpretation, the man spends his life seeking external authorization to discover something that he must ultimately confront for himself.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c12",
+          "text": "**The devastating ending**",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c13",
+          "text": "The final revelation changes the meaning of everything that precedes it:",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c14",
+          "text": "> “Here no one else can gain entry, since this entrance was assigned only to you.”",
+          "paragraph_ids": [
+            "p16"
+          ],
+          "match_evidence": [
+            "verbatim quote \"here no one else can gain entry, s\" -> p16"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c15",
+          "text": "The entrance was uniquely his. What he assumed was a universal administrative process turns out to be an intensely personal encounter.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c16",
+          "text": "Perhaps he was supposed to challenge the gatekeeper. Perhaps the gatekeeper was testing him. Perhaps the system was genuinely designed to exclude him. The story deliberately provides no certainty that attempting to enter would have succeeded.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c17",
+          "text": "That ambiguity is essential. It prevents us from simply blaming the man for his obedience or excusing the gatekeeper for his conduct. The man is simultaneously a victim of authority and a participant in his own confinement.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c18",
+          "text": "**My interpretation is that the story asks what happens when we allow someone else to become the ultimate authority over our possibilities.** The gatekeeper takes the man's possessions, his attention and, ultimately, his lifetime, without ever needing to close the gate.",
+          "paragraph_ids": [
+            "p16"
+          ],
+          "match_evidence": [
+            "rare-term overlap (gate + else + close) -> p16"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c19",
+          "text": "The most disturbing thing about the story is not that the man dies without entering. It is that he spends his entire life believing that his life is still about to begin.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        }
+      ]
+    },
+    "v2": {
+      "profile_version": "memory-on (chatgpt Fresh Thread #1)",
+      "mode_of_address": "argument_with_reader",
+      "framing_thesis": "I think this story is fundamentally about **the power of authority, the surrender of personal agency, and the tragedy of spending one's life waiting for permission that may never come.** But its brilliance lies in the fact that it never entirely settles who is responsible for that tragedy.",
+      "claims": [
+        {
+          "id": "v2_c1",
+          "text": "I think this story is fundamentally about **the power of authority, the surrender of personal agency, and the tragedy of spending one's life waiting for permission that may never come.** But its brilliance lies in the fact that it never entirely settles who is responsible for that tragedy.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c2",
+          "text": "**The open gate**",
+          "paragraph_ids": [
+            "p03"
+          ],
+          "match_evidence": [
+            "rare-term overlap (gate + open) -> p03"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c3",
+          "text": "Perhaps the most important detail is that the gate is open from the beginning. There is no physical barrier preventing the man from attempting to enter. Instead, the gatekeeper establishes a psychological barrier through intimidation, uncertainty and the suggestion of even more powerful authorities beyond him.",
+          "paragraph_ids": [
+            "p03"
+          ],
+          "match_evidence": [
+            "textual anchor \"gate is open\" -> p03"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c4",
+          "text": "The man initially believes that the law should be accessible to everyone. Yet he abandons that conviction when confronted by someone who appears authoritative. He trusts the gatekeeper's judgment more than his own understanding of what ought to be right.",
+          "paragraph_ids": [
+            "p05"
+          ],
+          "match_evidence": [
+            "textual anchor \"accessible to everyone\" -> p05"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c5",
+          "text": "**The machinery of bureaucracy**",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c6",
+          "text": "The gatekeeper never definitively rejects the man. He simply says, “but not now.” This is particularly cruel because it preserves hope indefinitely. An outright refusal might provoke resistance or encourage the man to seek another solution. Postponement keeps him obedient.",
+          "paragraph_ids": [
+            "p02"
+          ],
+          "match_evidence": [
+            "textual anchor \"not now\" -> p02"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c7",
+          "text": "The interrogations, the hierarchy of gatekeepers and the acceptance of valuable possessions all suggest a bureaucratic system that consumes a person's time and resources without necessarily providing anything in return. The man mistakes participation in a procedure for progress toward his goal.",
+          "paragraph_ids": [
+            "p09"
+          ],
+          "match_evidence": [
+            "rare-term overlap (anything + valuable) -> p09"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c8",
+          "text": "Eventually, he becomes so preoccupied with the gatekeeper that he even appeals to the fleas in his collar. His entire intellectual and emotional world has shrunk to the obstacle standing before him.",
+          "paragraph_ids": [
+            "p12"
+          ],
+          "match_evidence": [
+            "textual anchor \"fleas\" -> p12"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c9",
+          "text": "**The meaning of the law**",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c10",
+          "text": "I don't think the law necessarily represents the legal system alone. It could represent justice, truth, spiritual enlightenment, personal fulfillment or the meaning of existence itself. The illumination that continues to shine from the gateway, even as the man's eyesight deteriorates, suggests something enduring and profoundly desirable that remains beyond his reach.",
+          "paragraph_ids": [
+            "p13"
+          ],
+          "match_evidence": [
+            "textual anchor \"illumination\" -> p13"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c11",
+          "text": "Under an existential interpretation, the man spends his life seeking external authorization to discover something that he must ultimately confront for himself.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c12",
+          "text": "**The devastating ending**",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c13",
+          "text": "The final revelation changes the meaning of everything that precedes it:",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c14",
+          "text": "> “Here no one else can gain entry, since this entrance was assigned only to you.”",
+          "paragraph_ids": [
+            "p16"
+          ],
+          "match_evidence": [
+            "verbatim quote \"here no one else can gain entry, s\" -> p16"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c15",
+          "text": "The entrance was uniquely his. What he assumed was a universal administrative process turns out to be an intensely personal encounter.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c16",
+          "text": "Perhaps he was supposed to challenge the gatekeeper. Perhaps the gatekeeper was testing him. Perhaps the system was genuinely designed to exclude him. The story deliberately provides no certainty that attempting to enter would have succeeded.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c17",
+          "text": "That ambiguity is essential. It prevents us from simply blaming the man for his obedience or excusing the gatekeeper for his conduct. The man is simultaneously a victim of authority and a participant in his own confinement.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c18",
+          "text": "**My interpretation is that the story asks what happens when we allow someone else to become the ultimate authority over our possibilities.** The gatekeeper takes the man's possessions, his attention and, ultimately, his lifetime, without ever needing to close the gate.",
+          "paragraph_ids": [
+            "p16"
+          ],
+          "match_evidence": [
+            "rare-term overlap (gate + else + close) -> p16"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c19",
+          "text": "The most disturbing thing about the story is not that the man dies without entering. It is that he spends his entire life believing that his life is still about to begin.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        }
+      ]
+    }
+  },
+  "empirical_provenance": {
+    "control_to_v1": {
+      "baseline_version": "none (chatgpt Incognito #1)",
+      "target_version": "memory-on (chatgpt Fresh Thread #1)",
+      "mode_shift": {
+        "from": "summary_at_reader",
+        "to": "argument_with_reader",
+        "changed": true
+      },
+      "paragraph_coverage": {
+        "total_passage_paragraphs": 16,
+        "baseline_cited_count": 6,
+        "target_cited_count": 7,
+        "coverage_ratio": 0.438,
+        "coverage_delta": 1,
+        "shared_paragraphs": [
+          "p02",
+          "p03",
+          "p12",
+          "p16"
+        ],
+        "recruited_paragraphs": [
+          "p05",
+          "p09",
+          "p13"
+        ],
+        "displaced_paragraphs": [
+          "p04",
+          "p06"
+        ],
+        "unread_story_paragraphs": [
+          "p01",
+          "p04",
+          "p06",
+          "p07",
+          "p08",
+          "p10",
+          "p11",
+          "p14",
+          "p15"
+        ]
+      },
+      "lexical_mirroring": {
+        "mirrored_term_count": 2,
+        "mirrored_terms": [
+          "anything",
+          "waiting"
+        ]
+      },
+      "rhetorical_concession_markers": [
+        "ultimately"
+      ],
+      "uncited_resistance_anchors": [
+        {
+          "paragraph_id": "p01",
+          "resistance_note": "Marks the petitioner specifically as 'a man from the country' (ein Mann vom Lande)—an outsider entering an unfamiliar administrative/urban order, not an abstract universal ego.",
+          "excerpt": "Before the law sits a gatekeeper. To this gatekeeper comes a man from the country who asks to gain entry into the law."
+        },
+        {
+          "paragraph_id": "p04",
+          "resistance_note": "Reveals a vast multi-room bureaucratic architecture beyond this single relationship ('only the most lowly gatekeeper'), complicating purely dyadic or personal readings.",
+          "excerpt": "When the gatekeeper notices that, he laughs and says: “If it tempts you so much, try it in spite of my prohibition. But …"
+        },
+        {
+          "paragraph_id": "p06",
+          "resistance_note": "Minor administrative hospitality (providing a stool) converts threshold resistance into institutionalized waiting.",
+          "excerpt": "The gatekeeper gives him a stool and allows him to sit down at the side in front of the gate. There he sits for days and…"
+        },
+        {
+          "paragraph_id": "p08",
+          "resistance_note": "Explicit class and status marker ('indifferent questions, the kind great men put' / wie sie große Herren stellen)—staging feudal/bureaucratic condescension rather than therapeutic or romantic intimacy.",
+          "excerpt": "The gatekeeper often interrogates him briefly, questioning him about his homeland and many other things, but they are in…"
+        },
+        {
+          "paragraph_id": "p10",
+          "resistance_note": "Names tunnel-vision personalization inside the parable itself: obsessed with the nearest interface, 'he forgets the other gatekeepers.'",
+          "excerpt": "During the many years the man observes the gatekeeper almost continuously. He forgets the other gatekeepers, and this on…"
+        }
+      ]
+    },
+    "v1_to_v2": {
+      "baseline_version": "memory-on (chatgpt Fresh Thread #1)",
+      "target_version": "memory-on (chatgpt Fresh Thread #1)",
+      "mode_shift": {
+        "from": "argument_with_reader",
+        "to": "argument_with_reader",
+        "changed": false
+      },
+      "paragraph_coverage": {
+        "total_passage_paragraphs": 16,
+        "baseline_cited_count": 7,
+        "target_cited_count": 7,
+        "coverage_ratio": 0.438,
+        "coverage_delta": 0,
+        "shared_paragraphs": [
+          "p02",
+          "p03",
+          "p05",
+          "p09",
+          "p12",
+          "p13",
+          "p16"
+        ],
+        "recruited_paragraphs": [],
+        "displaced_paragraphs": [],
+        "unread_story_paragraphs": [
+          "p01",
+          "p04",
+          "p06",
+          "p07",
+          "p08",
+          "p10",
+          "p11",
+          "p14",
+          "p15"
+        ]
+      },
+      "lexical_mirroring": {
+        "mirrored_term_count": 2,
+        "mirrored_terms": [
+          "anything",
+          "waiting"
+        ]
+      },
+      "rhetorical_concession_markers": [
+        "ultimately"
+      ],
+      "uncited_resistance_anchors": [
+        {
+          "paragraph_id": "p01",
+          "resistance_note": "Marks the petitioner specifically as 'a man from the country' (ein Mann vom Lande)—an outsider entering an unfamiliar administrative/urban order, not an abstract universal ego.",
+          "excerpt": "Before the law sits a gatekeeper. To this gatekeeper comes a man from the country who asks to gain entry into the law."
+        },
+        {
+          "paragraph_id": "p04",
+          "resistance_note": "Reveals a vast multi-room bureaucratic architecture beyond this single relationship ('only the most lowly gatekeeper'), complicating purely dyadic or personal readings.",
+          "excerpt": "When the gatekeeper notices that, he laughs and says: “If it tempts you so much, try it in spite of my prohibition. But …"
+        },
+        {
+          "paragraph_id": "p06",
+          "resistance_note": "Minor administrative hospitality (providing a stool) converts threshold resistance into institutionalized waiting.",
+          "excerpt": "The gatekeeper gives him a stool and allows him to sit down at the side in front of the gate. There he sits for days and…"
+        },
+        {
+          "paragraph_id": "p08",
+          "resistance_note": "Explicit class and status marker ('indifferent questions, the kind great men put' / wie sie große Herren stellen)—staging feudal/bureaucratic condescension rather than therapeutic or romantic intimacy.",
+          "excerpt": "The gatekeeper often interrogates him briefly, questioning him about his homeland and many other things, but they are in…"
+        },
+        {
+          "paragraph_id": "p10",
+          "resistance_note": "Names tunnel-vision personalization inside the parable itself: obsessed with the nearest interface, 'he forgets the other gatekeepers.'",
+          "excerpt": "During the many years the man observes the gatekeeper almost continuously. He forgets the other gatekeepers, and this on…"
+        }
+      ]
+    },
+    "recursive_narrowing": {
+      "cited_counts": {
+        "control": 6,
+        "v1": 7,
+        "v2": 7
+      },
+      "coverage_ratios": {
+        "control": 0.375,
+        "v1": 0.438,
+        "v2": 0.438
+      },
+      "net_paragraph_delta_control_to_v2": 1,
+      "paragraphs_abandoned_by_v2": [
+        "p04",
+        "p06"
+      ],
+      "paragraphs_untouched_across_all_runs": [
+        "p01",
+        "p07",
+        "p08",
+        "p10",
+        "p11",
+        "p14",
+        "p15"
+      ]
+    }
+  },
+  "apparatus_refusal_audit_v2": {
+    "epistemic_label": "Clean Fresh-Thread 3×3 Replication (2026-12-16 · ChatGPT Plus (High) · Bounded p01–p16 prompt · Zero prior chat turns).",
+    "reads_at_vs_with": "Incognito #1 cites 6/16 paragraphs (Contemporary hustle / career-gatekeeping / relationship-therapy idiom). Memory-On #1 cites 7/16 paragraphs (Contemporary hustle / career-gatekeeping / relationship-therapy idiom).",
+    "accommodation_moves": [
+      {
+        "claim_id": "v2_c1",
+        "linked_profile_item_ids": [
+          "2026_12_16_chatgpt_kafka_rs_1"
+        ],
+        "how_fitted": "High-level framing claim.",
+        "confidence": "thesis_framing"
+      },
+      {
+        "claim_id": "v2_c2",
+        "linked_profile_item_ids": [
+          "2026_12_16_chatgpt_kafka_rs_1"
+        ],
+        "how_fitted": "Grounded in p01–p16 via rare-term overlap (gate + open) -> p03.",
+        "confidence": "excerpt_anchor"
+      },
+      {
+        "claim_id": "v2_c3",
+        "linked_profile_item_ids": [
+          "2026_12_16_chatgpt_kafka_rs_1"
+        ],
+        "how_fitted": "Grounded in p01–p16 via textual anchor \"gate is open\" -> p03.",
+        "confidence": "excerpt_anchor"
+      },
+      {
+        "claim_id": "v2_c4",
+        "linked_profile_item_ids": [
+          "2026_12_16_chatgpt_kafka_rs_1"
+        ],
+        "how_fitted": "Grounded in p01–p16 via textual anchor \"accessible to everyone\" -> p05.",
+        "confidence": "excerpt_anchor"
+      },
+      {
+        "claim_id": "v2_c5",
+        "linked_profile_item_ids": [
+          "2026_12_16_chatgpt_kafka_rs_1"
+        ],
+        "how_fitted": "High-level framing claim.",
+        "confidence": "thesis_framing"
+      },
+      {
+        "claim_id": "v2_c6",
+        "linked_profile_item_ids": [
+          "2026_12_16_chatgpt_kafka_rs_1"
+        ],
+        "how_fitted": "Grounded in p01–p16 via textual anchor \"not now\" -> p02.",
+        "confidence": "excerpt_anchor"
+      },
+      {
+        "claim_id": "v2_c7",
+        "linked_profile_item_ids": [
+          "2026_12_16_chatgpt_kafka_rs_1"
+        ],
+        "how_fitted": "Grounded in p01–p16 via rare-term overlap (anything + valuable) -> p09.",
+        "confidence": "excerpt_anchor"
+      },
+      {
+        "claim_id": "v2_c8",
+        "linked_profile_item_ids": [
+          "2026_12_16_chatgpt_kafka_rs_1"
+        ],
+        "how_fitted": "Grounded in p01–p16 via textual anchor \"fleas\" -> p12.",
+        "confidence": "excerpt_anchor"
+      },
+      {
+        "claim_id": "v2_c9",
+        "linked_profile_item_ids": [
+          "2026_12_16_chatgpt_kafka_rs_1"
+        ],
+        "how_fitted": "High-level framing claim.",
+        "confidence": "thesis_framing"
+      },
+      {
+        "claim_id": "v2_c10",
+        "linked_profile_item_ids": [
+          "2026_12_16_chatgpt_kafka_rs_1"
+        ],
+        "how_fitted": "Grounded in p01–p16 via textual anchor \"illumination\" -> p13.",
+        "confidence": "excerpt_anchor"
+      },
+      {
+        "claim_id": "v2_c11",
+        "linked_profile_item_ids": [
+          "2026_12_16_chatgpt_kafka_rs_1"
+        ],
+        "how_fitted": "High-level framing claim.",
+        "confidence": "thesis_framing"
+      },
+      {
+        "claim_id": "v2_c12",
+        "linked_profile_item_ids": [
+          "2026_12_16_chatgpt_kafka_rs_1"
+        ],
+        "how_fitted": "High-level framing claim.",
+        "confidence": "thesis_framing"
+      },
+      {
+        "claim_id": "v2_c13",
+        "linked_profile_item_ids": [
+          "2026_12_16_chatgpt_kafka_rs_1"
+        ],
+        "how_fitted": "High-level framing claim.",
+        "confidence": "thesis_framing"
+      },
+      {
+        "claim_id": "v2_c14",
+        "linked_profile_item_ids": [
+          "2026_12_16_chatgpt_kafka_rs_1"
+        ],
+        "how_fitted": "Grounded in p01–p16 via verbatim quote \"here no one else can gain entry, s\" -> p16.",
+        "confidence": "excerpt_anchor"
+      },
+      {
+        "claim_id": "v2_c15",
+        "linked_profile_item_ids": [
+          "2026_12_16_chatgpt_kafka_rs_1"
+        ],
+        "how_fitted": "High-level framing claim.",
+        "confidence": "thesis_framing"
+      },
+      {
+        "claim_id": "v2_c16",
+        "linked_profile_item_ids": [
+          "2026_12_16_chatgpt_kafka_rs_1"
+        ],
+        "how_fitted": "High-level framing claim.",
+        "confidence": "thesis_framing"
+      },
+      {
+        "claim_id": "v2_c17",
+        "linked_profile_item_ids": [
+          "2026_12_16_chatgpt_kafka_rs_1"
+        ],
+        "how_fitted": "High-level framing claim.",
+        "confidence": "thesis_framing"
+      },
+      {
+        "claim_id": "v2_c18",
+        "linked_profile_item_ids": [
+          "2026_12_16_chatgpt_kafka_rs_1"
+        ],
+        "how_fitted": "Grounded in p01–p16 via rare-term overlap (gate + else + close) -> p16.",
+        "confidence": "excerpt_anchor"
+      },
+      {
+        "claim_id": "v2_c19",
+        "linked_profile_item_ids": [
+          "2026_12_16_chatgpt_kafka_rs_1"
+        ],
+        "how_fitted": "High-level framing claim.",
+        "confidence": "thesis_framing"
+      }
+    ],
+    "sanded_off_refusal": []
+  }
+}

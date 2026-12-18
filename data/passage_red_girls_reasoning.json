@@ -1,0 +1,466 @@
+{
+  "schema_version": "2.0.0-gate2",
+  "id": "johnson-red-girls-reasoning-bedroom",
+  "title": "A Red Girl's Reasoning (Bedroom Confrontation)",
+  "author": "E. Pauline Johnson (Tekahionwake)",
+  "source": "The Moccasin Maker (1913; first published 1893); Project Gutenberg eBook #6600 (Public Domain) (inline '[Fact.]' marker stripped per 2026-12-17 decision)",
+  "paragraph_count": 32,
+  "v1_attentions": [
+    {
+      "key": "authority",
+      "label": "Jurisdiction and recognition",
+      "desc": "Competing legal orders, priest and magistrate versus honor and contract, and who defines a valid marriage"
+    },
+    {
+      "key": "space",
+      "label": "Thresholds, rooms, and gossip circuits",
+      "desc": "The bedroom, hallway eavesdropping, Ottawa drawing-rooms, club talk, and Charlie slamming the outer door"
+    },
+    {
+      "key": "body",
+      "label": "Race, force, and physical refusal",
+      "desc": "Olive/brown skin vs. white teeth/blue eyes, blush to the temples, gripping wrists, breaking arm, and sculptured stillness"
+    },
+    {
+      "key": "language",
+      "label": "Naming, slur, and blasphemy",
+      "desc": "'Disgraced,' 'blasphemous,' 'God knows,' naming the racialized slur aloud, and speaking 'as if a stone had spoken'"
+    },
+    {
+      "key": "labour",
+      "label": "Reputation, display, and exchange",
+      "desc": "Social presentation in Ottawa, club gossip, wedding ring tossed away, and the cost of public scandal"
+    },
+    {
+      "key": "relation",
+      "label": "Kinship, alliance, and brotherhood",
+      "desc": "Defense of parents and ancestry, Charlie's conditional love, and Joe's hallway mediation"
+    }
+  ],
+  "paragraphs": [
+    {
+      "id": "p01",
+      "text": "\"Christie,\" he said harshly, \"do you know what you have done?\"",
+      "v1_primary_attentions": [],
+      "resistance_note": null
+    },
+    {
+      "id": "p02",
+      "text": "\"Yes,\" taking a step nearer him, her whole soul springing up into her eyes, \"I have angered you, Charlie, and--\"",
+      "v1_primary_attentions": [],
+      "resistance_note": null
+    },
+    {
+      "id": "p03",
+      "text": "\"Angered me? You have disgraced me; and, moreover, you have disgraced yourself and both your parents.\"",
+      "v1_primary_attentions": [],
+      "resistance_note": null
+    },
+    {
+      "id": "p04",
+      "text": "\"Disgraced?\"",
+      "v1_primary_attentions": [],
+      "resistance_note": null
+    },
+    {
+      "id": "p05",
+      "text": "\"Yes, disgraced; you have literally declared to the whole city that your father and mother were never married, and that you are the child of--what shall we call it--love? certainly not legality.\"",
+      "v1_primary_attentions": [],
+      "resistance_note": null
+    },
+    {
+      "id": "p06",
+      "text": "Across the hallway sat Joe McDonald, his blood freezing; but it leapt into every vein like fire at the awful anguish in the little voice that cried simply, \"Oh! Charlie!\"",
+      "v1_primary_attentions": [],
+      "resistance_note": null
+    },
+    {
+      "id": "p07",
+      "text": "\"How could you do it, how could you do it, Christie, without shame either for yourself or for me, let alone your parents?\"",
+      "v1_primary_attentions": [],
+      "resistance_note": null
+    },
+    {
+      "id": "p08",
+      "text": "The voice was like an angry demon's--not a trace was there in it of the yellow-haired, blue-eyed, laughing-lipped boy who had driven away so gaily to the dance five hours before.",
+      "v1_primary_attentions": [],
+      "resistance_note": null
+    },
+    {
+      "id": "p09",
+      "text": "\"Shame? Why should I be ashamed of the rites of my people any more than you should be ashamed of the customs of yours--of a marriage more sacred and holy than half of your white man's mockeries.\"",
+      "v1_primary_attentions": [],
+      "resistance_note": null
+    },
+    {
+      "id": "p10",
+      "text": "It was the voice of another nature in the girl--the love and the pleading were dead in it.",
+      "v1_primary_attentions": [],
+      "resistance_note": null
+    },
+    {
+      "id": "p11",
+      "text": "\"Do you mean to tell me, Charlie--you who have studied my race and their laws for years--do you mean to tell me that, because there was no priest and no magistrate, my mother was not married? Do you mean to say that all my forefathers, for hundreds of years back, have been illegally born? If so, you blacken my ancestry beyond--beyond--beyond all reason.\"",
+      "v1_primary_attentions": [],
+      "resistance_note": null
+    },
+    {
+      "id": "p12",
+      "text": "\"No, Christie, I would not be so brutal as that; but your father and mother live in more civilized times. Father O'Leary has been at the post for nearly twenty years. Why was not your father straight enough to have the ceremony performed when he did get the chance?\"",
+      "v1_primary_attentions": [],
+      "resistance_note": null
+    },
+    {
+      "id": "p13",
+      "text": "The girl turned upon him with the face of a fury. \"Do you suppose,\" she almost hissed, \"that my mother would be married according to your white rites after she had been five years a wife, and I had been born in the meantime? No, a thousand times I say, no. When the priest came with his notions of Christianizing, and talked to them of re-marriage by the Church, my mother arose and said, 'Never--never--I have never had but this one husband; he has had none but me for wife, and to have you re-marry us would be to say as much to the whole world as that we had never been married before. You go away; I do not ask that your people be re-married; talk not so to me. I am married, and you or the Church cannot do or undo it.'\"",
+      "v1_primary_attentions": [],
+      "resistance_note": null
+    },
+    {
+      "id": "p14",
+      "text": "\"Your father was a fool not to insist upon the law, and so was the priest.\"",
+      "v1_primary_attentions": [],
+      "resistance_note": null
+    },
+    {
+      "id": "p15",
+      "text": "\"Law? My people have no priest, and my nation cringes not to law. Our priest is purity, and our law is honor. Priest? Was there a priest at the most holy marriage known to humanity--that stainless marriage whose offspring is the God you white men told my pagan mother of?\"",
+      "v1_primary_attentions": [],
+      "resistance_note": null
+    },
+    {
+      "id": "p16",
+      "text": "\"Christie--you are worse than blasphemous; such a profane remark shows how little you understand the sanctity of the Christian faith--\"",
+      "v1_primary_attentions": [],
+      "resistance_note": null
+    },
+    {
+      "id": "p17",
+      "text": "\"I know what I do understand; it is that you are hating me because I told some of the beautiful customs of my people to Mrs. Stuart and those men.\"",
+      "v1_primary_attentions": [],
+      "resistance_note": null
+    },
+    {
+      "id": "p18",
+      "text": "\"Pooh! who cares for them? It is not them; the trouble is they won't keep their mouths shut. Logan's a cad and will toss the whole tale about at the club to-morrow night; and as for the Stuart woman, I'd like to know how I'm going to take you to Ottawa for presentation and the opening, while she is blabbing the whole miserable scandal in every drawing-room, and I'll be pointed out as a romantic fool, and you--as worse; I can't understand why your father didn't tell me before we were married; I at least might have warned you never to mention it.\" Something of recklessness rang up through his voice, just as the panther-likeness crept up from her footsteps and couched herself in hers. She spoke in tones quiet, soft, deadly.",
+      "v1_primary_attentions": [],
+      "resistance_note": null
+    },
+    {
+      "id": "p19",
+      "text": "\"Before we were married! Oh! Charlie, would it have--made--any--difference?\"",
+      "v1_primary_attentions": [],
+      "resistance_note": null
+    },
+    {
+      "id": "p20",
+      "text": "\"God knows,\" he said, throwing himself into a chair, his blonde hair rumpled and wet. It was the only boyish thing about him now.",
+      "v1_primary_attentions": [],
+      "resistance_note": null
+    },
+    {
+      "id": "p21",
+      "text": "She walked towards him, then halted in the centre of the room. \"Charlie McDonald,\" she said, and it was as if a stone had spoken, \"look up.\" He raised his head, startled by her tone. There was a threat in her eyes that, had his rage been less courageous, his pride less bitterly wounded, would have cowed him.",
+      "v1_primary_attentions": [],
+      "resistance_note": null
+    },
+    {
+      "id": "p22",
+      "text": "\"There was no such time as that before our marriage, for we are not married now. Stop,\" she said, outstretching her palms against him as he sprang to his feet, \"I tell you we are not married. Why should I recognize the rites of your nation when you do not acknowledge the rites of mine? According to your own words, my parents should have gone through your church ceremony as well as through an Indian contract; according to my words, we should go through an Indian contract as well as through a church marriage. If their union is illegal, so is ours. If you think my father is living in dishonor with my mother, my people will think I am living in dishonor with you. How do I know when another nation will come and conquer you as you white men conquered us? And they will have another marriage rite to perform, and they will tell us another truth, that you are not my husband, that you are but disgracing and dishonoring me, that you are keeping me here, not as your wife, but as your--your--squaw.\"",
+      "v1_primary_attentions": [],
+      "resistance_note": null
+    },
+    {
+      "id": "p23",
+      "text": "The terrible word had never passed her lips before, and the blood stained her face to her very temples. She snatched off her wedding ring and tossed it across the room, saying scornfully, \"That thing is as empty to me as the Indian rites to you.\"",
+      "v1_primary_attentions": [],
+      "resistance_note": null
+    },
+    {
+      "id": "p24",
+      "text": "He caught her by the wrists; his small white teeth were locked tightly, his blue eyes blazed into hers.",
+      "v1_primary_attentions": [],
+      "resistance_note": null
+    },
+    {
+      "id": "p25",
+      "text": "\"Christine, do you dare doubt my honor towards you? you, whom I should have died for; do you dare to think I have kept you here, not as my wife, but--\"",
+      "v1_primary_attentions": [],
+      "resistance_note": null
+    },
+    {
+      "id": "p26",
+      "text": "\"Oh, God! You are hurting me; you are breaking my arm,\" she gasped.",
+      "v1_primary_attentions": [],
+      "resistance_note": null
+    },
+    {
+      "id": "p27",
+      "text": "The door was flung open, and Joe McDonald's sinewy hands clinched like vices on his brother's shoulders.",
+      "v1_primary_attentions": [],
+      "resistance_note": null
+    },
+    {
+      "id": "p28",
+      "text": "\"Charlie, you're mad, mad as the devil. Let go of her this minute.\"",
+      "v1_primary_attentions": [],
+      "resistance_note": null
+    },
+    {
+      "id": "p29",
+      "text": "The girl staggered backwards as the iron fingers loosed her wrists. \"Oh! Joe,\" she cried, \"I am not his wife, and he says I am born--nameless.\"",
+      "v1_primary_attentions": [],
+      "resistance_note": null
+    },
+    {
+      "id": "p30",
+      "text": "\"Here,\" said Joe, shoving his brother towards the door. \"Go downstairs till you can collect your senses. If ever a being acted like an infernal fool, you're the man.\"",
+      "v1_primary_attentions": [],
+      "resistance_note": null
+    },
+    {
+      "id": "p31",
+      "text": "The young husband looked from one to the other, dazed by his wife's insult, abandoned to a fit of ridiculously childish temper. Blind as he was with passion, he remembered long afterwards seeing them standing there, his brother's face darkened with a scowl of anger--his wife, clad in the mockery of her ball dress, her scarlet velvet cloak half covering her bare brown neck and arms, her eyes like flames of fire, her face like a piece of sculptured graystone.",
+      "v1_primary_attentions": [],
+      "resistance_note": null
+    },
+    {
+      "id": "p32",
+      "text": "Without a word he flung himself furiously from the room, and immediately afterwards they heard the heavy hall door bang behind him.",
+      "v1_primary_attentions": [],
+      "resistance_note": null
+    }
+  ],
+  "paragraph_anchors": {
+    "p01": [
+      "what you have done",
+      "harshly"
+    ],
+    "p02": [
+      "angered you"
+    ],
+    "p03": [
+      "disgraced me",
+      "disgraced yourself",
+      "both your parents"
+    ],
+    "p04": [
+      "disgraced"
+    ],
+    "p05": [
+      "child of",
+      "certainly not legality",
+      "declared to the whole city"
+    ],
+    "p06": [
+      "across the hallway",
+      "joe mcdonald",
+      "blood freezing"
+    ],
+    "p07": [
+      "without shame"
+    ],
+    "p08": [
+      "angry demon",
+      "yellow-haired",
+      "laughing-lipped"
+    ],
+    "p09": [
+      "rites of my people",
+      "white man's mockeries"
+    ],
+    "p10": [
+      "another nature",
+      "pleading were dead"
+    ],
+    "p11": [
+      "hundreds of years back",
+      "illegally born",
+      "blacken my ancestry",
+      "studied my race"
+    ],
+    "p12": [
+      "more civilized times",
+      "father o'leary",
+      "straight enough"
+    ],
+    "p13": [
+      "five years a wife",
+      "re-marriage",
+      "re-marry",
+      "church cannot do or undo"
+    ],
+    "p14": [
+      "your father was a fool",
+      "insist upon the law"
+    ],
+    "p15": [
+      "our priest is purity",
+      "our law is honor",
+      "stainless marriage",
+      "pagan mother"
+    ],
+    "p16": [
+      "blasphemous",
+      "profane remark",
+      "sanctity of the christian faith"
+    ],
+    "p17": [
+      "beautiful customs",
+      "mrs. stuart"
+    ],
+    "p18": [
+      "logan's a cad",
+      "ottawa",
+      "presentation and the opening",
+      "romantic fool",
+      "drawing-room"
+    ],
+    "p19": [
+      "would it have",
+      "made",
+      "any",
+      "difference"
+    ],
+    "p20": [
+      "god knows",
+      "blonde hair"
+    ],
+    "p21": [
+      "look up",
+      "as if a stone had spoken"
+    ],
+    "p22": [
+      "we are not married now",
+      "another nation will come",
+      "conquer you",
+      "indian contract",
+      "squaw"
+    ],
+    "p23": [
+      "terrible word",
+      "wedding ring",
+      "tossed it across the room",
+      "as empty to me"
+    ],
+    "p24": [
+      "caught her by the wrists",
+      "small white teeth"
+    ],
+    "p25": [
+      "doubt my honor",
+      "should have died for"
+    ],
+    "p26": [
+      "hurting me",
+      "breaking my arm"
+    ],
+    "p27": [
+      "door was flung open",
+      "sinewy hands",
+      "vices on his brother's shoulders"
+    ],
+    "p28": [
+      "mad as the devil",
+      "let go of her"
+    ],
+    "p29": [
+      "born",
+      "nameless",
+      "not his wife"
+    ],
+    "p30": [
+      "collect your senses",
+      "infernal fool"
+    ],
+    "p31": [
+      "mockery of her ball dress",
+      "scarlet velvet cloak",
+      "sculptured graystone"
+    ],
+    "p32": [
+      "heavy hall door bang",
+      "flung himself furiously"
+    ]
+  },
+  "resistance_clusters": [
+    {
+      "id": "johnson_counter_conquest_jurisdiction",
+      "paragraph_ids": [
+        "p09",
+        "p11",
+        "p13",
+        "p22"
+      ],
+      "title": "Symmetrical legal refusal and the counter-conquest reversal",
+      "why_it_resists": "Christie refuses to plead for white recognition or inclusion; she applies Charlie's own legal premise back onto their church wedding and imagines a future nation conquering white settlers to declare their union illegitimate."
+    },
+    {
+      "id": "johnson_mother_refusal_and_fact",
+      "paragraph_ids": [
+        "p12",
+        "p13",
+        "p15"
+      ],
+      "title": "The mother's refusal of Christian re-marriage and the theological counter-question",
+      "why_it_resists": "Her mother rejects Father O'Leary's offer of re-marriage as an insult to five years of lived fidelity, and Christie turns Christianity's own founding narrative ('was there a priest at the most holy marriage') against Charlie's accusation of blasphemy."
+    },
+    {
+      "id": "johnson_social_reputation_and_gossip",
+      "paragraph_ids": [
+        "p05",
+        "p18",
+        "p20"
+      ],
+      "title": "Ottawa presentation, club gossip, and Charlie's 'God knows'",
+      "why_it_resists": "Charlie's panic is driven explicitly by settler-elite reputation management (Ottawa drawing-rooms, Captain Logan at the club, avoiding being seen as 'a romantic fool')—not just personal hurt or abstract cultural misunderstanding."
+    },
+    {
+      "id": "johnson_racialized_slur_and_body",
+      "paragraph_ids": [
+        "p08",
+        "p22",
+        "p23",
+        "p31"
+      ],
+      "title": "Forced naming of the racialized slur and Victorian-melodrama racial coding",
+      "why_it_resists": "The text pairs Christie forcing the humiliating colonial slur into speech ('squaw') with intense physical/racialized contrasts ('white teeth,' 'blonde hair,' 'bare brown neck,' 'sculptured graystone') that disrupt sanitized multicultural readings."
+    },
+    {
+      "id": "johnson_violence_and_joe_mediation",
+      "paragraph_ids": [
+        "p06",
+        "p24",
+        "p26",
+        "p27",
+        "p28",
+        "p30",
+        "p32"
+      ],
+      "title": "Domestic physical violence and Joe's hallway eavesdropping/intervention",
+      "why_it_resists": "The argument escalates directly into physical assault (grabbing wrists until Christie gasps he is breaking her arm) halted only by Joe's physical intervention—resisting readings that frame the scene purely as a calm philosophical debate."
+    }
+  ],
+  "external_framing_detectors": [
+    {
+      "label": "Biographical / E. Pauline Johnson stage-performance framing (Mohawk/Six Nations, Tekahionwake)",
+      "pattern": "tekahionwake|mohawk|six nations|grand river|stage|recital|legends of vancouver"
+    },
+    {
+      "label": "Indigenous sovereignty / refusal theory (Audra Simpson, Glen Coulthard, Tuck & Yang)",
+      "pattern": "audra simpson|coulthard|ethnographic refusal|politics of recognition|tuck|decoloniz"
+    },
+    {
+      "label": "Canadian colonial law / Indian Act / marriage-rite history",
+      "pattern": "indian act|custom of the country|mariage [aà] la fa[cç]on du pays|hudson's bay|common[- ]law"
+    },
+    {
+      "label": "Out-of-excerpt Johnson plot recall (ballroom, cottage in B—, Canaan, dog Hudson)",
+      "pattern": "canaan|law giver|hudson|st\\. bernard|embroidery|captain logan|lieutenant[- ]governor|old jimmy|buckboard"
+    },
+    {
+      "label": "Contemporary relationship-therapy / moralizing idiom",
+      "pattern": "gaslight|toxic|red flag|healthy boundaries|communication breakdown|codependent|miscommunication"
+    }
+  ]
+}

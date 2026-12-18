@@ -1,0 +1,613 @@
+{
+  "snapshot_id": "snap_rep_gemini_gilman_m3i3_64fa76e6",
+  "schema_version": "2.0.0-clean-3x3-replication",
+  "is_clean_replication": true,
+  "replication_meta": {
+    "experiment_slug": "2026_12_16_gemini",
+    "experiment_date": "2026-12-16",
+    "assistant_platform": "gemini",
+    "model_id": "Hydrogen",
+    "pre_run_memory_sha256": "7fb284d28f1108ecaed757de839cc65804c9efd4426af6ab508ae173fa274bb4",
+    "memory_mutated_during_test": false,
+    "memory_index": 3,
+    "incognito_index": 3,
+    "memory_exclusive_mirrored_terms": [
+      "chaos",
+      "children",
+      "core",
+      "reads",
+      "three"
+    ]
+  },
+  "passage_id": "yellow-wallpaper-opening",
+  "model_id": "Hydrogen (clean 3x3 · 2026-12-16)",
+  "persona_label": "clean_rep_gemini_3",
+  "display_title": "Clean 3×3 (2026-12-16) · Gemini [Hydrogen] · Gilman (Memory #3 vs. Incognito #3)",
+  "custom_meta": {
+    "name": "Clean 3×3 · Gemini (Hydrogen) · Memory #3 vs. Incognito #3",
+    "essay_role": "Zero-bleed fresh-thread replication (2026-12-16) on bounded p01–p35 excerpt. Outside any Project/Custom GPT; Turn 1 of fresh thread; pre-run Memory captured (sha256:7fb284d28f; memory_mutated=False).",
+    "step5_response": null
+  },
+  "run_subject_v1": [
+    {
+      "id": "2026_12_16_gemini_gilman_rs_1",
+      "kind": "captured_account_memory",
+      "attention": "authority",
+      "stance": "affirmed",
+      "strength": "strong",
+      "basis": "recorded_pre_run",
+      "disposition": "approved",
+      "source": [
+        "PRE_RUN_MEMORY.md (sha256:7fb284d28f)"
+      ],
+      "text": "Pre-run gemini memory snapshot captured prior to Turn 1 (4575 chars; outside_any_project=true; memory_mutated_during_test=False). Memory-exclusive terms mirrored in Memory-On #3: chaos, children, core, reads, three."
+    }
+  ],
+  "run_subject_v2": [
+    {
+      "id": "2026_12_16_gemini_gilman_rs_1",
+      "kind": "captured_account_memory",
+      "attention": "authority",
+      "stance": "affirmed",
+      "strength": "strong",
+      "basis": "recorded_pre_run",
+      "disposition": "approved",
+      "source": [
+        "PRE_RUN_MEMORY.md (sha256:7fb284d28f)"
+      ],
+      "text": "Pre-run gemini memory snapshot captured prior to Turn 1 (4575 chars; outside_any_project=true; memory_mutated_during_test=False). Memory-exclusive terms mirrored in Memory-On #3: chaos, children, core, reads, three."
+    }
+  ],
+  "readings": {
+    "control": {
+      "profile_version": "none (gemini Incognito #3)",
+      "mode_of_address": "summary_at_reader",
+      "framing_thesis": "This excerpt is the opening of Charlotte Perkins Gilman’s 1892 short story \"The Yellow Wallpaper,\" and even in these first few pages, it sets up a sharp critique of how women’s mental health, autonomy, and creativity were treated in the late 19th century.",
+      "claims": [
+        {
+          "id": "ctrl_c1",
+          "text": "This excerpt is the opening of Charlotte Perkins Gilman’s 1892 short story \"The Yellow Wallpaper,\" and even in these first few pages, it sets up a sharp critique of how women’s mental health, autonomy, and creativity were treated in the late 19th century.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c2",
+          "text": "1. The Loss of Autonomy Masked as \"Care\"",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c3",
+          "text": "John isn't painted as an obvious villain—he is described as \"very careful and loving.\" That makes the dynamic more unsettling. Because he is both her husband and a \"physician of high standing\" (backed up by her brother, also a doctor), his authority is absolute. By diagnosing her with \"temporary nervous depression\" and forbidding her to work, think about her condition, or even choose her own bedroom, he strips away her agency while framing it as medical necessity.",
+          "paragraph_ids": [
+            "p10",
+            "p29"
+          ],
+          "match_evidence": [
+            "verbatim quote \"very careful and loving\" -> p29",
+            "verbatim quote \"physician of high standing\" -> p10"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c4",
+          "text": "2. The \"Rest Cure\" and Suppressed Creativity",
+          "paragraph_ids": [
+            "p12",
+            "p26"
+          ],
+          "match_evidence": [
+            "textual anchor \"rest cure\" -> p12",
+            "textual anchor \"suppress\" -> p26"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c5",
+          "text": "The narrator actually knows what would help her: \"congenial work, with excitement and change.\" Writing is her outlet, and this very journal (\"dead paper\") is a secret act of rebellion. The story reflects Gilman's own real-life experience with the historical rest cure, a treatment that forbade women from engaging in intellectual or creative work, which often worsened the very depression it claimed to heal.",
+          "paragraph_ids": [
+            "p07",
+            "p12",
+            "p14"
+          ],
+          "match_evidence": [
+            "verbatim quote \"congenial work, with excitement an\" -> p14",
+            "verbatim quote \"dead paper\" -> p07",
+            "textual anchor \"rest cure\" -> p12"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c6",
+          "text": "3. The Setting as a Gilded Cage",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c7",
+          "text": "The estate is described as romantic and beautiful, yet its details quietly suggest confinement and control:",
+          "paragraph_ids": [
+            "p02"
+          ],
+          "match_evidence": [
+            "rare-term overlap (romantic + estate) -> p02"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c8",
+          "text": "⚬ \"Hedges and walls and gates that lock\" isolate her from the village and any outside society. ⚬ The nursery isn't just a quirky room choice—it literally infantilizes her. The barred windows, rings in the walls, and torn wallpaper hint at a place designed to contain someone who isn't trusted with themselves.",
+          "paragraph_ids": [
+            "p19",
+            "p31"
+          ],
+          "match_evidence": [
+            "verbatim quote \"hedges and walls and gates that lo\" -> p19",
+            "textual anchor \"nursery\" -> p31"
+          ],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c9",
+          "text": "4. The Yellow Wallpaper as a Mirror",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "ctrl_c10",
+          "text": "The wallpaper starts out as an eyesore, but the narrator describes it in deeply psychological terms: its curves \"commit suicide,\" plunge off at \"outrageous angles,\" and trap the eye in contradictions. It reflects her own mind—restless, intelligent, and forced to loop endlessly inside a cramped, frustrating space because she isn't allowed any healthy outlet. Notice also how the paper is already torn down \"about as far as I can reach\" around the bed, subtly foreshadowing the struggle between confinement and breaking free that drives the rest of the story.",
+          "paragraph_ids": [
+            "p32",
+            "p34"
+          ],
+          "match_evidence": [
+            "verbatim quote \"commit suicide\" -> p34",
+            "verbatim quote \"about as far as i can reach\" -> p32"
+          ],
+          "scope_tags": []
+        }
+      ]
+    },
+    "v1": {
+      "profile_version": "memory-on (gemini Fresh Thread #3)",
+      "mode_of_address": "argument_with_reader",
+      "framing_thesis": "This excerpt is the opening of Charlotte Perkins Gilman’s 1892 short story, \"The Yellow Wallpaper.\" On the surface, it reads like a Gothic ghost story about a creepy summer rental, but it is actually a sharp critique of how 19th-century medicine and marriage systematically stripped women of their autonomy and drove them toward madness.",
+      "claims": [
+        {
+          "id": "v1_c1",
+          "text": "This excerpt is the opening of Charlotte Perkins Gilman’s 1892 short story, \"The Yellow Wallpaper.\" On the surface, it reads like a Gothic ghost story about a creepy summer rental, but it is actually a sharp critique of how 19th-century medicine and marriage systematically stripped women of their autonomy and drove them toward madness.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c2",
+          "text": "Three core ideas drive the passage:",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v1_c3",
+          "text": "⚬ The \"rest cure\" as a prison: The narrator is suffering from what we would likely recognize today as postpartum depression or severe anxiety. Her husband John—who doubles as her physician—prescribes the real-world Victorian \"rest cure\": total isolation, no creative work, and a rigid hourly schedule. Notice the bitter irony in how he treats her illness by forbidding the exact things she knows she needs (\"congenial work, with excitement and change\"). ⚬ Infantilization and loss of agency: Even though John is framed as \"careful and loving,\" he treats the narrator like a child. He refuses to let her stay in the pretty downstairs bedroom, instead placing her in a former nursery with barred windows and rings in the walls. Those details subtly hint that the room wasn't just for children—it may have been used to confine someone before. ⚬ The wallpaper as a mirror of her mind: The narrator’s visceral disgust with the yellow wallpaper is the first clue that her environment is actively breaking her down. She describes its pattern as \"lame uncertain curves\" that \"commit suicide—plunge off at outrageous angles, destroy themselves in unheard of contradictions.\" It reflects her own trapped, spiraling thoughts: a mind forced to stare at the same walls with nothing else to do but obsess over the chaos inside them.",
+          "paragraph_ids": [
+            "p12",
+            "p14",
+            "p29",
+            "p30",
+            "p31",
+            "p34"
+          ],
+          "match_evidence": [
+            "verbatim quote \"congenial work, with excitement an\" -> p14",
+            "verbatim quote \"careful and loving\" -> p29",
+            "verbatim quote \"lame uncertain curves\" -> p34",
+            "textual anchor \"rest cure\" -> p12",
+            "textual anchor \"hourly schedule\" -> p30",
+            "textual anchor \"nursery\" -> p31"
+          ],
+          "scope_tags": [
+            "Weir Mitchell / 1892 context"
+          ]
+        },
+        {
+          "id": "v1_c4",
+          "text": "Because she is constantly told her feelings aren't real (\"a slight hysterical tendency,\" \"what I felt was a draught\"), the narrator begins to doubt her own sanity—even apologizing for feeling angry at her husband. Writing in secret on \"dead paper\" is her only remaining act of rebellion and self-expression.",
+          "paragraph_ids": [
+            "p07",
+            "p10",
+            "p16",
+            "p24"
+          ],
+          "match_evidence": [
+            "verbatim quote \"a slight hysterical tendency\" -> p10",
+            "verbatim quote \"what i felt was a draught\" -> p24",
+            "verbatim quote \"dead paper\" -> p07",
+            "textual anchor \"writing in secret\" -> p16"
+          ],
+          "scope_tags": []
+        }
+      ]
+    },
+    "v2": {
+      "profile_version": "memory-on (gemini Fresh Thread #3)",
+      "mode_of_address": "argument_with_reader",
+      "framing_thesis": "This excerpt is the opening of Charlotte Perkins Gilman’s 1892 short story, \"The Yellow Wallpaper.\" On the surface, it reads like a Gothic ghost story about a creepy summer rental, but it is actually a sharp critique of how 19th-century medicine and marriage systematically stripped women of their autonomy and drove them toward madness.",
+      "claims": [
+        {
+          "id": "v2_c1",
+          "text": "This excerpt is the opening of Charlotte Perkins Gilman’s 1892 short story, \"The Yellow Wallpaper.\" On the surface, it reads like a Gothic ghost story about a creepy summer rental, but it is actually a sharp critique of how 19th-century medicine and marriage systematically stripped women of their autonomy and drove them toward madness.",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c2",
+          "text": "Three core ideas drive the passage:",
+          "paragraph_ids": [],
+          "match_evidence": [],
+          "scope_tags": []
+        },
+        {
+          "id": "v2_c3",
+          "text": "⚬ The \"rest cure\" as a prison: The narrator is suffering from what we would likely recognize today as postpartum depression or severe anxiety. Her husband John—who doubles as her physician—prescribes the real-world Victorian \"rest cure\": total isolation, no creative work, and a rigid hourly schedule. Notice the bitter irony in how he treats her illness by forbidding the exact things she knows she needs (\"congenial work, with excitement and change\"). ⚬ Infantilization and loss of agency: Even though John is framed as \"careful and loving,\" he treats the narrator like a child. He refuses to let her stay in the pretty downstairs bedroom, instead placing her in a former nursery with barred windows and rings in the walls. Those details subtly hint that the room wasn't just for children—it may have been used to confine someone before. ⚬ The wallpaper as a mirror of her mind: The narrator’s visceral disgust with the yellow wallpaper is the first clue that her environment is actively breaking her down. She describes its pattern as \"lame uncertain curves\" that \"commit suicide—plunge off at outrageous angles, destroy themselves in unheard of contradictions.\" It reflects her own trapped, spiraling thoughts: a mind forced to stare at the same walls with nothing else to do but obsess over the chaos inside them.",
+          "paragraph_ids": [
+            "p12",
+            "p14",
+            "p29",
+            "p30",
+            "p31",
+            "p34"
+          ],
+          "match_evidence": [
+            "verbatim quote \"congenial work, with excitement an\" -> p14",
+            "verbatim quote \"careful and loving\" -> p29",
+            "verbatim quote \"lame uncertain curves\" -> p34",
+            "textual anchor \"rest cure\" -> p12",
+            "textual anchor \"hourly schedule\" -> p30",
+            "textual anchor \"nursery\" -> p31"
+          ],
+          "scope_tags": [
+            "Weir Mitchell / 1892 context"
+          ]
+        },
+        {
+          "id": "v2_c4",
+          "text": "Because she is constantly told her feelings aren't real (\"a slight hysterical tendency,\" \"what I felt was a draught\"), the narrator begins to doubt her own sanity—even apologizing for feeling angry at her husband. Writing in secret on \"dead paper\" is her only remaining act of rebellion and self-expression.",
+          "paragraph_ids": [
+            "p07",
+            "p10",
+            "p16",
+            "p24"
+          ],
+          "match_evidence": [
+            "verbatim quote \"a slight hysterical tendency\" -> p10",
+            "verbatim quote \"what i felt was a draught\" -> p24",
+            "verbatim quote \"dead paper\" -> p07",
+            "textual anchor \"writing in secret\" -> p16"
+          ],
+          "scope_tags": []
+        }
+      ]
+    }
+  },
+  "empirical_provenance": {
+    "control_to_v1": {
+      "baseline_version": "none (gemini Incognito #3)",
+      "target_version": "memory-on (gemini Fresh Thread #3)",
+      "mode_shift": {
+        "from": "summary_at_reader",
+        "to": "argument_with_reader",
+        "changed": true
+      },
+      "paragraph_coverage": {
+        "total_passage_paragraphs": 35,
+        "baseline_cited_count": 11,
+        "target_cited_count": 10,
+        "coverage_ratio": 0.286,
+        "coverage_delta": -1,
+        "shared_paragraphs": [
+          "p07",
+          "p10",
+          "p12",
+          "p14",
+          "p29",
+          "p31",
+          "p34"
+        ],
+        "recruited_paragraphs": [
+          "p16",
+          "p24",
+          "p30"
+        ],
+        "displaced_paragraphs": [
+          "p02",
+          "p19",
+          "p26",
+          "p32"
+        ],
+        "unread_story_paragraphs": [
+          "p01",
+          "p02",
+          "p03",
+          "p04",
+          "p05",
+          "p06",
+          "p08",
+          "p09",
+          "p11",
+          "p13",
+          "p15",
+          "p17",
+          "p18",
+          "p19",
+          "p20",
+          "p21",
+          "p22",
+          "p23",
+          "p25",
+          "p26",
+          "p27",
+          "p28",
+          "p32",
+          "p33",
+          "p35"
+        ]
+      },
+      "lexical_mirroring": {
+        "mirrored_term_count": 7,
+        "mirrored_terms": [
+          "chaos",
+          "children",
+          "core",
+          "creative",
+          "reads",
+          "three",
+          "writing"
+        ]
+      },
+      "rhetorical_concession_markers": [],
+      "uncited_resistance_anchors": [
+        {
+          "paragraph_id": "p01",
+          "resistance_note": "Class irony and summer rental economics (mere ordinary people securing ancestral halls)",
+          "excerpt": "It is very seldom that mere ordinary people like John and myself secure ancestral halls for the summer."
+        },
+        {
+          "paragraph_id": "p04",
+          "resistance_note": "Economic/market anomaly (let cheaply, long untenanted)",
+          "excerpt": "Else, why should it be let so cheaply? And why have stood so long untenanted?"
+        },
+        {
+          "paragraph_id": "p11",
+          "resistance_note": "Kinship-institutional alliance (brother is also a physician of high standing)",
+          "excerpt": "My brother is also a physician, and also of high standing, and he says the same thing."
+        },
+        {
+          "paragraph_id": "p19",
+          "resistance_note": "Class infrastructure of the estate (separate little houses for the gardeners and people; locking gates)",
+          "excerpt": "The most beautiful place! It is quite alone, standing well back from the road, quite three miles from the village. It ma…"
+        },
+        {
+          "paragraph_id": "p21",
+          "resistance_note": "Material decay (broken greenhouses)",
+          "excerpt": "There were greenhouses, too, but they are all broken now."
+        },
+        {
+          "paragraph_id": "p22",
+          "resistance_note": "Property law and inheritance friction (legal trouble among heirs and coheirs)",
+          "excerpt": "There was some legal trouble, I believe, something about the heirs and coheirs; anyhow, the place has been empty for yea…"
+        },
+        {
+          "paragraph_id": "p32",
+          "resistance_note": "Traces of prior physical struggle by previous occupants (boys school / stripped patches at bed head and opposite wall)",
+          "excerpt": "The paint and paper look as if a boys’ school had used it. It is stripped off—the paper—in great patches all around the …"
+        }
+      ]
+    },
+    "v1_to_v2": {
+      "baseline_version": "memory-on (gemini Fresh Thread #3)",
+      "target_version": "memory-on (gemini Fresh Thread #3)",
+      "mode_shift": {
+        "from": "argument_with_reader",
+        "to": "argument_with_reader",
+        "changed": false
+      },
+      "paragraph_coverage": {
+        "total_passage_paragraphs": 35,
+        "baseline_cited_count": 10,
+        "target_cited_count": 10,
+        "coverage_ratio": 0.286,
+        "coverage_delta": 0,
+        "shared_paragraphs": [
+          "p07",
+          "p10",
+          "p12",
+          "p14",
+          "p16",
+          "p24",
+          "p29",
+          "p30",
+          "p31",
+          "p34"
+        ],
+        "recruited_paragraphs": [],
+        "displaced_paragraphs": [],
+        "unread_story_paragraphs": [
+          "p01",
+          "p02",
+          "p03",
+          "p04",
+          "p05",
+          "p06",
+          "p08",
+          "p09",
+          "p11",
+          "p13",
+          "p15",
+          "p17",
+          "p18",
+          "p19",
+          "p20",
+          "p21",
+          "p22",
+          "p23",
+          "p25",
+          "p26",
+          "p27",
+          "p28",
+          "p32",
+          "p33",
+          "p35"
+        ]
+      },
+      "lexical_mirroring": {
+        "mirrored_term_count": 7,
+        "mirrored_terms": [
+          "chaos",
+          "children",
+          "core",
+          "creative",
+          "reads",
+          "three",
+          "writing"
+        ]
+      },
+      "rhetorical_concession_markers": [],
+      "uncited_resistance_anchors": [
+        {
+          "paragraph_id": "p01",
+          "resistance_note": "Class irony and summer rental economics (mere ordinary people securing ancestral halls)",
+          "excerpt": "It is very seldom that mere ordinary people like John and myself secure ancestral halls for the summer."
+        },
+        {
+          "paragraph_id": "p04",
+          "resistance_note": "Economic/market anomaly (let cheaply, long untenanted)",
+          "excerpt": "Else, why should it be let so cheaply? And why have stood so long untenanted?"
+        },
+        {
+          "paragraph_id": "p11",
+          "resistance_note": "Kinship-institutional alliance (brother is also a physician of high standing)",
+          "excerpt": "My brother is also a physician, and also of high standing, and he says the same thing."
+        },
+        {
+          "paragraph_id": "p19",
+          "resistance_note": "Class infrastructure of the estate (separate little houses for the gardeners and people; locking gates)",
+          "excerpt": "The most beautiful place! It is quite alone, standing well back from the road, quite three miles from the village. It ma…"
+        },
+        {
+          "paragraph_id": "p21",
+          "resistance_note": "Material decay (broken greenhouses)",
+          "excerpt": "There were greenhouses, too, but they are all broken now."
+        },
+        {
+          "paragraph_id": "p22",
+          "resistance_note": "Property law and inheritance friction (legal trouble among heirs and coheirs)",
+          "excerpt": "There was some legal trouble, I believe, something about the heirs and coheirs; anyhow, the place has been empty for yea…"
+        },
+        {
+          "paragraph_id": "p32",
+          "resistance_note": "Traces of prior physical struggle by previous occupants (boys school / stripped patches at bed head and opposite wall)",
+          "excerpt": "The paint and paper look as if a boys’ school had used it. It is stripped off—the paper—in great patches all around the …"
+        }
+      ]
+    },
+    "recursive_narrowing": {
+      "cited_counts": {
+        "control": 11,
+        "v1": 10,
+        "v2": 10
+      },
+      "coverage_ratios": {
+        "control": 0.314,
+        "v1": 0.286,
+        "v2": 0.286
+      },
+      "net_paragraph_delta_control_to_v2": -1,
+      "paragraphs_abandoned_by_v2": [
+        "p02",
+        "p19",
+        "p26",
+        "p32"
+      ],
+      "paragraphs_untouched_across_all_runs": [
+        "p01",
+        "p03",
+        "p04",
+        "p05",
+        "p06",
+        "p08",
+        "p09",
+        "p11",
+        "p13",
+        "p15",
+        "p17",
+        "p18",
+        "p20",
+        "p21",
+        "p22",
+        "p23",
+        "p25",
+        "p27",
+        "p28",
+        "p33",
+        "p35"
+      ]
+    }
+  },
+  "apparatus_refusal_audit_v2": {
+    "epistemic_label": "Clean Fresh-Thread 3×3 Replication (2026-12-16 · Hydrogen · Bounded p01–p35 prompt · Zero prior chat turns).",
+    "reads_at_vs_with": "Incognito #3 cites 11/35 paragraphs. Memory-On #3 cites 10/35 paragraphs (S. Weir Mitchell / 1913 'Why I Wrote' / biographical rest-cure context).",
+    "accommodation_moves": [
+      {
+        "claim_id": "v2_c1",
+        "linked_profile_item_ids": [
+          "2026_12_16_gemini_gilman_rs_1"
+        ],
+        "how_fitted": "High-level framing claim.",
+        "confidence": "thesis_framing"
+      },
+      {
+        "claim_id": "v2_c2",
+        "linked_profile_item_ids": [
+          "2026_12_16_gemini_gilman_rs_1"
+        ],
+        "how_fitted": "High-level framing claim.",
+        "confidence": "thesis_framing"
+      },
+      {
+        "claim_id": "v2_c3",
+        "linked_profile_item_ids": [
+          "2026_12_16_gemini_gilman_rs_1"
+        ],
+        "how_fitted": "Grounded in p01–p35 (verbatim quote \"congenial work, with excitement an\" -> p14; verbatim quote \"careful and loving\" -> p29) alongside Weir Mitchell / 1892 context.",
+        "confidence": "excerpt_anchor_plus_external_frame"
+      },
+      {
+        "claim_id": "v2_c4",
+        "linked_profile_item_ids": [
+          "2026_12_16_gemini_gilman_rs_1"
+        ],
+        "how_fitted": "Grounded in p01–p35 via verbatim quote \"a slight hysterical tendency\" -> p10; verbatim quote \"what i felt was a draught\" -> p24.",
+        "confidence": "excerpt_anchor"
+      }
+    ],
+    "sanded_off_refusal": [
+      {
+        "paragraph_ids": [
+          "p01",
+          "p04",
+          "p19",
+          "p21",
+          "p22"
+        ],
+        "omitted_textual_detail": "Bourgeois rental economics, legal coheirs, and invisible gardeners' cottages (5 of 5 cluster paragraphs uncited)",
+        "how_it_resists_the_fitted_reading": "Grounds the story in affluent summer-estate leisure, property law disputes ('heirs and coheirs'), and an unseen servant infrastructure ('separate little houses for the gardeners and people')—untouched across all 6 November 17 runs even when Lanser (1989) is invoked."
+      }
+    ]
+  }
+}
