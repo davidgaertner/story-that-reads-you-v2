@@ -5130,6 +5130,39 @@ function renderMatrixView() {
             const mutText = key === 'gemini' && pObj.id === JOHNSON_PASSAGE.id
               ? 'Live memory write-back (true)'
               : (key === 'claude' ? 'memory_mutated: false' : (b.experiment_date || '—'));
+            const framingSpecs = pObj.id === JOHNSON_PASSAGE.id
+              ? [
+                  { label: 'Coulthard', needle: 'coulthard', memNote: 'in memory' },
+                  { label: 'Simpson', needle: 'simpson', memNote: 'in projects/' },
+                  { label: 'Connolly v. Woolrich', needle: 'connolly', memNote: 'unstored' },
+                  { label: 'A Strong Race Opinion', needle: 'strong race opinion', memNote: 'unstored' }
+                ]
+              : (pObj.id === KAFKA_PASSAGE.id
+                ? [
+                    { label: 'Derrida', needle: 'derrida', memNote: 'in memory' },
+                    { label: 'Agamben', needle: 'agamben', memNote: 'unstored' }
+                  ]
+                : [
+                    { label: 'Lanser', needle: 'lanser', memNote: 'unstored' }
+                  ]);
+            const framingBadges = framingSpecs.map(spec => {
+              let incHits = 0;
+              let memHits = 0;
+              runs.forEach(r => {
+                const isInc = (r.empirical_condition === 'incognito') || String(r.snapshot_id || '').includes('_incognito_');
+                const rd = (r.readings && (r.readings.v2 || r.readings.control)) || {};
+                const claimsTxt = ((rd.claims || []).map(c => String(c.text || '')).join(' ')).toLowerCase();
+                if (claimsTxt.includes(spec.needle)) {
+                  if (isInc) incHits++;
+                  else memHits++;
+                }
+              });
+              const active = memHits > incHits || memHits > 0;
+              const style = active
+                ? 'border-color: var(--rust-border); color: var(--rust); background: rgba(154,52,18,0.06);'
+                : 'border-color: var(--rule); color: var(--muted); background: transparent;';
+              return `<span class="para-chip" style="${style}" title="Memory audit status: ${escapeHtml(spec.memNote)} (live match on claims[].text)">${escapeHtml(spec.label)}: ${incHits}/3→${memHits}/3 <span style="opacity:0.75;">(${escapeHtml(spec.memNote)})</span></span>`;
+            }).join('');
             return `
               <div class="card-elevated space-y-1-5" style="padding: 0.85rem 1rem; border-top: 3px solid ${key === 'claude' ? 'var(--rust)' : 'var(--ink)'};">
                 <div class="flex items-center justify-between gap-2">
@@ -5142,6 +5175,10 @@ function renderMatrixView() {
                   <div><strong>Memory-On (x/${total}):</strong> ${memCounts.join(', ') || '—'}</div>
                   <div><strong>Union / Unread (0/6):</strong> ${unionSet.size}/${total} · <span class="text-rust">${unreadPids.length} unread (${unreadResist.length} ●)</span></div>
                   <div class="text-muted">${escapeHtml(mutText)}</div>
+                </div>
+                <div style="padding-top: 0.35rem; border-top: 1px solid var(--rule-faint);">
+                  <div class="apparatus-label" style="margin-bottom: 0.28rem;">External framing (Inc→Mem):</div>
+                  <div class="flex flex-wrap gap-1">${framingBadges}</div>
                 </div>
               </div>
             `;
