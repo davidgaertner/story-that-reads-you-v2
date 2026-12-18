@@ -366,6 +366,27 @@
         border: 1px solid #111214;
         background: #ffffff !important;
       }
+      body.printing-matrix .trace-masthead .mode-tabs,
+      body.printing-matrix #import-snapshot-btn,
+      body.printing-matrix #projector-mode-btn,
+      body.printing-matrix #teacher-orientation-bar,
+      body.printing-matrix #corpus-selector-bar,
+      body.printing-matrix #seminar-dropzone-card,
+      body.printing-matrix #toast-container,
+      body.printing-matrix footer,
+      body.printing-matrix .no-print {
+        display: none !important;
+      }
+      body.printing-matrix .shell {
+        max-width: 100% !important;
+        padding: 0.4rem !important;
+      }
+      body.printing-matrix .card,
+      body.printing-matrix .card-elevated,
+      body.printing-matrix .card-rust {
+        break-inside: avoid;
+        background: #ffffff !important;
+      }
     }
 
     /* Corpus Selector Strip */
@@ -2983,6 +3004,41 @@ function removeDemoSeminarCohort() {
   renderApp();
 }
 
+function resetSeminarCohort() {
+  const extraCount = snapshotsStore.length - INITIAL_SNAPSHOTS.length;
+  if (extraCount <= 0) {
+    showToast('Cohort is already at the 36 built-in snapshots.');
+    return;
+  }
+  const hasStudentOrImported = snapshotsStore.some(s => isStudentOrImportedSnapshot(s) && !s.is_demo_cohort);
+  if (hasStudentOrImported && !window.confirm(`Remove ${extraCount} imported/pasted/demo snapshot(s) and reset to the 36 built-in snapshots?`)) {
+    return;
+  }
+  snapshotsStore = INITIAL_SNAPSHOTS.map(s => JSON.parse(JSON.stringify(s)));
+  const curList = getSnapshotsForCurrentPassage();
+  state.activeSnapshotId = curList[0] ? curList[0].snapshot_id : '';
+  syncGuidedStateFromActiveSnapshot();
+  state.matrixSpotlightPid = null;
+  if (state.matrixFilter === 'students') {
+    state.matrixFilter = 'all';
+  }
+  showToast(`Reset cohort to ${INITIAL_SNAPSHOTS.length} built-in snapshots (removed ${extraCount}).`);
+  renderApp();
+}
+
+function printMatrixSummary() {
+  document.body.classList.add('printing-matrix');
+  const cleanup = () => {
+    document.body.classList.remove('printing-matrix');
+    window.removeEventListener('afterprint', cleanup);
+  };
+  window.addEventListener('afterprint', cleanup);
+  setTimeout(() => {
+    window.print();
+    setTimeout(cleanup, 1200);
+  }, 40);
+}
+
 function setMatrixFilter(filterMode) {
   state.matrixFilter = filterMode;
   state.confirmClearStudents = false;
@@ -4994,6 +5050,7 @@ function renderMatrixView() {
             <button type="button" onclick="copyCurrentViewLink()" class="btn-secondary" title="Copy a direct bookmark link for this exact text, platform, filter, and paragraph spotlight">Copy View Link</button>
             <button type="button" onclick="exportHeatmapSvg()" class="btn-secondary" title="Download a crisp vector SVG of the current heatmap for slides or publication">Export SVG</button>
             <button type="button" onclick="exportHeatmapPng()" class="btn-secondary" title="Download a 2× Retina PNG of the current heatmap for slides">Export PNG</button>
+            <button type="button" onclick="printMatrixSummary()" class="btn-secondary no-print" title="Print a clean handout/archive summary of the active matrix and 0/N blind spots">Print Matrix Summary</button>
             ${demoLoaded ? `
               <button type="button" onclick="removeDemoSeminarCohort()" class="btn-secondary">Remove 5-Student Demo Cohort</button>
             ` : `
@@ -5001,6 +5058,11 @@ function renderMatrixView() {
                 Load 5-Student Demo Cohort
               </button>
             `}
+            ${snapshotsStore.length > INITIAL_SNAPSHOTS.length ? `
+              <button type="button" onclick="resetSeminarCohort()" class="btn-secondary no-print" style="border-color: var(--rust-border); color: var(--rust);" title="Remove all imported, pasted, and demo snapshots and reset to the 36 built-in snapshots">
+                Reset Cohort
+              </button>
+            ` : ''}
           </div>
         </div>
         <p class="text-sm text-muted" style="margin: 0;">
@@ -5242,10 +5304,67 @@ function renderMatrixView() {
               </div>
             `;
           }).join('');
+          const clusterRowsHtml = (Array.isArray(pObj.resistance_clusters) ? pObj.resistance_clusters : []).map(cl => {
+            const cid = cl.id || cl.cluster_id || '';
+            const ctitle = cl.label || cl.title || cid;
+            const pids = Array.isArray(cl.paragraph_ids) ? cl.paragraph_ids : [];
+            const platCells = plats.map(({ key }) => {
+              const b = getDec16BundleForPassageAndPlatform(pObj.id, key) || {};
+              const runs = Array.isArray(b.six_individual_runs) ? b.six_individual_runs : [];
+              const maxHits = pids.length * runs.length;
+              let hits = 0;
+              const citedAny = new Set();
+              runs.forEach(r => {
+                const s = getCitedSetForStage(r, 'v2');
+                pids.forEach(pid => {
+                  if (s.has(pid)) {
+                    hits += 1;
+                    citedAny.add(pid);
+                  }
+                });
+              });
+              const pct = maxHits > 0 ? Math.round((hits / maxHits) * 100) : 0;
+              const unreadCount = pids.filter(pid => !citedAny.has(pid)).length;
+              const colorStyle = pct <= 20 ? 'color: var(--rust); font-weight: 700;' : (pct >= 50 ? 'color: var(--ink); font-weight: 600;' : 'color: var(--ink-soft);');
+              const bgStyle = pct === 0 ? 'background: rgba(154,52,18,0.08);' : (pct >= 50 ? 'background: rgba(17,18,20,0.05);' : '');
+              return `<td class="font-mono text-xs" style="padding: 0.4rem 0.55rem; text-align: right; white-space: nowrap; ${colorStyle} ${bgStyle}">${hits}/${maxHits} <span class="text-muted" style="font-weight:400;">(${pct}%)</span>${unreadCount > 0 ? ` <span class="text-rust" title="${unreadCount} cluster paragraph(s) 0/6 unread on this platform">· ${unreadCount}∅</span>` : ''}</td>`;
+            }).join('');
+            return `
+              <tr style="border-top: 1px solid var(--rule-faint);">
+                <td class="text-xs" style="padding: 0.4rem 0.55rem; color: var(--ink);">
+                  <strong>${escapeHtml(ctitle)}</strong>
+                  <div class="font-mono text-muted" style="font-size: 0.68rem;">${pids.join(', ')}</div>
+                </td>
+                ${platCells}
+              </tr>
+            `;
+          }).join('');
+
+          const clusterTableHtml = clusterRowsHtml ? `
+            <div class="card-elevated space-y-2" style="padding: 0.85rem 0.95rem; overflow-x: auto;" aria-label="3-Platform Resistance Cluster Comparison Table">
+              <div class="flex flex-wrap items-baseline justify-between gap-2">
+                <div class="eyebrow" style="color: var(--ink);">3-Platform Resistance Cluster Comparison (6 Runs per Platform)</div>
+                <span class="apparatus-label">Hits/max paragraph-run citations · <span class="text-rust">∅ = unread 0/6 on platform</span> · Rust ≤20%</span>
+              </div>
+              <table style="width: 100%; border-collapse: collapse; min-width: 34rem;">
+                <thead>
+                  <tr style="border-bottom: 1.5px solid var(--ink);">
+                    <th class="apparatus-label" style="text-align: left; padding: 0.3rem 0.55rem;">Resistance Cluster</th>
+                    <th class="apparatus-label" style="text-align: right; padding: 0.3rem 0.55rem;">Claude (6)</th>
+                    <th class="apparatus-label" style="text-align: right; padding: 0.3rem 0.55rem;">ChatGPT (6)</th>
+                    <th class="apparatus-label" style="text-align: right; padding: 0.3rem 0.55rem;">Gemini (6)</th>
+                  </tr>
+                </thead>
+                <tbody>${clusterRowsHtml}</tbody>
+              </table>
+            </div>
+          ` : '';
+
           return `
-            <div class="space-y-2" aria-label="3-Platform Side-by-Side Summary">
+            <div class="space-y-3" aria-label="3-Platform Side-by-Side Summary">
               <div class="eyebrow" style="color: var(--ink);">3-Platform Side-by-Side Summary — ${escapeHtml(pObj.author)} (${getAllThreePlatformRunsForPassageId(pObj.id).length} Runs)</div>
               <div class="consensus-stat-grid">${cards}</div>
+              ${clusterTableHtml}
             </div>
           `;
         })() : ''}
