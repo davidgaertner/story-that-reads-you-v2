@@ -4935,6 +4935,7 @@ function renderMatrixView() {
           <div class="flex flex-wrap gap-2">
             <button type="button" onclick="setViewMode('paste')" class="btn-primary">+ Paste Another Chatbot Reading</button>
             <button type="button" onclick="triggerSnapshotImport()" class="btn-rust">+ Import Live Model Snapshot JSON</button>
+            <button type="button" onclick="copyCurrentViewLink()" class="btn-secondary" title="Copy a direct bookmark link for this exact text, platform, filter, and paragraph spotlight">Copy View Link</button>
             ${demoLoaded ? `
               <button type="button" onclick="removeDemoSeminarCohort()" class="btn-secondary">Remove 5-Student Demo Cohort</button>
             ` : `
@@ -5510,8 +5511,106 @@ function renderApp() {
   } else {
     root.innerHTML = renderInspectorView();
   }
+  syncUrlHashFromState();
 }
 
+let __suppressHashSync = false;
+
+function getPassageSlugForHash(passageId) {
+  if (passageId === JOHNSON_PASSAGE.id) return 'johnson';
+  if (passageId === KAFKA_PASSAGE.id) return 'kafka';
+  return 'gilman';
+}
+
+function getPassageIdForSlug(slug) {
+  const s = String(slug || '').toLowerCase();
+  if (s === 'johnson' || s === 'red-girls-reasoning') return JOHNSON_PASSAGE.id;
+  if (s === 'kafka' || s === 'before-the-law') return KAFKA_PASSAGE.id;
+  if (s === 'gilman' || s === 'yellow-wallpaper') return GILMAN_PASSAGE.id;
+  return null;
+}
+
+function syncUrlHashFromState() {
+  if (__suppressHashSync) return;
+  try {
+    const params = new URLSearchParams();
+    params.set('text', getPassageSlugForHash(getCurrentPassage().id));
+    params.set('platform', state.johnsonPlatform || 'claude');
+    params.set('view', state.viewMode || 'inspector');
+    if (state.viewMode === 'matrix' && state.matrixFilter && state.matrixFilter !== 'all') {
+      params.set('filter', state.matrixFilter);
+    }
+    if (state.viewMode === 'matrix' && state.matrixSpotlightPid) {
+      params.set('spot', state.matrixSpotlightPid);
+    }
+    const nextHash = '#' + params.toString();
+    if (window.location.hash !== nextHash) {
+      window.history.replaceState(null, '', nextHash);
+    }
+  } catch (e) {
+    // Ignore history restrictions in sandboxed/file contexts
+  }
+}
+
+function applyUrlHashToState() {
+  const raw = String(window.location.hash || '').replace(/^#/, '');
+  if (!raw || !raw.includes('=')) return false;
+  let params;
+  try {
+    params = new URLSearchParams(raw);
+  } catch (e) {
+    return false;
+  }
+  __suppressHashSync = true;
+  try {
+    const plat = params.get('platform');
+    if (plat && ['claude', 'chatgpt', 'gemini'].includes(plat)) {
+      state.johnsonPlatform = plat;
+    }
+    const pid = getPassageIdForSlug(params.get('text'));
+    if (pid && PASSAGES_BY_ID[pid]) {
+      state.activePassageId = pid;
+      selectDec16CleanPair(1, 1, pid);
+    }
+    const view = params.get('view');
+    if (view && ['inspector', 'paste', 'guided', 'matrix'].includes(view)) {
+      state.viewMode = view;
+    }
+    const flt = params.get('filter');
+    if (flt && ['all', 'students', 'fixtures', 'empirical_pairs', 'dec16_6runs', 'nov17_6runs', 'compare_3platforms'].includes(flt)) {
+      state.matrixFilter = flt;
+    }
+    const spot = params.get('spot');
+    if (spot && /^p\d{2}$/i.test(spot)) {
+      state.matrixSpotlightPid = spot.toLowerCase();
+    }
+  } finally {
+    __suppressHashSync = false;
+  }
+  return true;
+}
+
+function copyCurrentViewLink() {
+  syncUrlHashFromState();
+  const url = window.location.href;
+  if (navigator.clipboard && navigator.clipboard.writeText) {
+    navigator.clipboard.writeText(url).then(() => {
+      showToast('Copied bookmark link for this view.');
+    }).catch(() => {
+      showToast('Link ready in address bar: ' + window.location.hash);
+    });
+  } else {
+    showToast('Link ready in address bar: ' + window.location.hash);
+  }
+}
+
+window.addEventListener('hashchange', () => {
+  if (applyUrlHashToState()) {
+    renderApp();
+  }
+});
+
+applyUrlHashToState();
 renderApp();
 </script>
 </body>
