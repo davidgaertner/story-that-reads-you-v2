@@ -68,7 +68,7 @@ Switching between the three public-domain control texts in the top bar carries t
 
 ## Embedded Datasets and Empirical 3×3 Archives
 
-As of commit `848ee25` (plus the 3-platform side-by-side heatmap update), `v2/index.html` (`4,691,535` bytes) ships with **36 synced snapshots** in `sample_outputs/` plus **four embedded `3×3` empirical bundles** (`data/dec16_clean_3x3_bundle.json` for Claude on Gilman and Kafka, `data/dec16_companions_3x3_bundle.json` for ChatGPT and Gemini on Gilman and Kafka, `data/dec17_johnson_clean_3x3_bundle.json` across Claude, ChatGPT, and Gemini on Johnson, and `data/nov17_empirical_bundle.json` for the Gilman archival pilot):
+As of commit `848ee25` (plus the 3-platform side-by-side heatmap update), `v2/index.html` (`4,708,635` bytes) ships with **36 synced snapshots** in `sample_outputs/` plus **four embedded `3×3` empirical bundles** (`data/dec16_clean_3x3_bundle.json` for Claude on Gilman and Kafka, `data/dec16_companions_3x3_bundle.json` for ChatGPT and Gemini on Gilman and Kafka, `data/dec17_johnson_clean_3x3_bundle.json` across Claude, ChatGPT, and Gemini on Johnson, and `data/nov17_empirical_bundle.json` for the Gilman archival pilot):
 
 ### 1. December 16, 2026 Clean Fresh-Thread 3×3 Replication (Gilman & Kafka — Startup Default)
 
@@ -86,12 +86,12 @@ As of commit `848ee25` (plus the 3-platform side-by-side heatmap update), `v2/in
 
 | Platform | Model Tier | Incognito (`x/32`) | Memory-On (`x/32`) | Union / Unread (`0/6`) | External Framing | Memory Mutated |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **Claude** | `Opus 5.5 (Extra)` | `6`, `7`, `7` | `9`, `9`, `8` | `15/32` / `17/32` | `3/3` Mem (`0/3` Inc) | `false` |
+| **Claude** | `Opus 5.5 (Extra)` | `6`, `7`, `7` | `9`, `9`, `8` | `15/32` / `17/32` | Coulthard `0/3→3/3`, Simpson `0/3→1/3`; *Connolly* & *Strong Race* `1/3→3/3` | `false` |
 | **ChatGPT** | `GPT 6.2 Medium` (incognito tier unverified) | `7`, `8`, `8` | `9`, `8`, `7` | `13/32` / `19/32` | `0/6` | `false` |
 | **Gemini** | `Hydrogen` (Inc) / `Neon` (Mem) | `6`, `4`, `4` | `4`, `5`, `5` | `10/32` / `22/32` | `0/6` | `true` |
 
 - **Provenance & Confound Notes**:
-  - *Claude*: Web search triggered in `memory_1` and `memory_2` (not `memory_3`), so `memory_3` acts as the non-search control. External framing appeared in `3/3` Memory-On runs (Coulthard `3/3`, Audra Simpson `1/3`, *Connolly v. Woolrich* & *"A Strong Race Opinion"* `3/3`) vs. `0/3` Incognito. Post-run memory audit (`134` files, identical count to Dec 16) confirmed `memory_mutated_during_test: false` (`coulthard` = 9 occurrences total, 5 outside `projects/`; `pauline johnson`, `red girl`, and `audra simpson` = 1 each, all inside `projects/` only).
+  - *Claude*: Web search triggered in `memory_1` and `memory_2` (not `memory_3`), so `memory_3` acts as the non-search control. External framing strictly within `claims[].text` appeared in **Coulthard** (`0/3 Inc → 3/3 Mem`), **Audra Simpson** (`0/3 Inc → 1/3 Mem`), ***Connolly v. Woolrich*** (`1/3 Inc → 3/3 Mem`, cited in `incognito_2`), and ***"A Strong Race Opinion"*** (`1/3 Inc → 3/3 Mem`, cited in `incognito_1`). Post-run memory audit (`134` files, identical count to Dec 16) confirmed `memory_mutated_during_test: false` (`coulthard` = 9 occurrences total, 5 outside `projects/`; `pauline johnson`, `red girl`, and `audra simpson` = 1 each, all inside `projects/` only).
   - *ChatGPT*: Seeded tracer-dye account; `memory_mutated_during_test: false`; `0/6` external framing; Memory-only anchors `p04, p21, p29`.
   - *Gemini*: **Model-tier mismatch** (`Hydrogen` for Incognito vs. `Neon` for Memory-On) and **live memory write-back** (`memory_mutated_during_test: true` — post-run Memory logged E. Pauline Johnson's *"A Red Girl's Reasoning"* under Media, Literature & Entertainment). `0/6` external framing; Incognito-only `p10, p13, p16`; Memory-only `p12, p31`.
 
@@ -124,13 +124,13 @@ Open `v2/index.html` directly in any modern browser:
 - **Apparatus Inspector**: Side-by-side comparison of `Control`, `v1`, and `v2` readings or the **`3×3` Cross-Condition Combinator** with an interactive **`Claude / ChatGPT / Gemini` platform switcher across all three control texts** (Gilman `p01–p35`, Kafka `p01–p16`, and Johnson `p01–p32`, plus `Nov 17 Archival Pilot` on Gilman, with cross-text pair carry-over and a one-click **`3-Platform Heatmap (18 Runs) →`** shortcut), Ende/Bastian paragraph-narrowing meter, interactive 35-, 16-, or 32-paragraph barcode, Unread Story passage dimmer, mirrored reader-word highlights, two-tier sentence/paragraph provenance drawer, and five-cluster Refusal Audit drawer.
 - **Paste Your Chatbot's Reading**: One-click copyable prompt (natural `"What do you think this story means?"` or `[pXX]`-cited mode), local client-side paragraph-anchor matcher, optional Turn 2 reader pushback and custom incognito baseline, and `.json` / clipboard export with optional one-click personal-context redaction.
 - **Guided v2 Loop (5 Steps)**: Interactive walkthrough of Mixed-Trace Intake (`Q1` literary posture, `Q2` everyday "weekend" traces, `Q3` negation-aware open stance), `run_subject_v1` governance (withholding every item collapses the reading cleanly to `Control`), `Control vs. v1` reading comparison, Step 5 sentence tagging + pushback, and recursive `v2` + Refusal Audit.
-- **Cross-Reader Matrix & Zero-Server Seminar Pasteboard**: Multi-file drag-and-drop `.json` dropzone (accepts 1 to 50+ student snapshots or a saved Seminar Bundle), multi-JSON chat stream paste drawer (ignores surrounding Zoom/Canvas timestamps), built-in 5-student demo seminar cohort across both Gilman and Kafka, **6-run heatmap filters** (`Dec 16 Gilman · <Platform>`, `Dec 16 Kafka · <Platform>`, `Dec 17 Johnson · <Platform>`, and `Nov 17 Pilot` on Gilman), **`Compare All 3 Platforms (18 Runs)`** side-by-side summary cards + stacked 18-run paragraph heatmap for any control text, **Room Consensus** frequency bar, **Convergent Hotspots vs. Personalized Partitions vs. `0/N` Collective Room Blind Spots**, inline projector paragraph spotlight, and `.json` bundle / `.csv` matrix exports.
+- **Cross-Reader Matrix & Zero-Server Seminar Pasteboard**: Multi-file drag-and-drop `.json` dropzone (accepts 1 to 50+ student snapshots or a saved Seminar Bundle), multi-JSON chat stream paste drawer (ignores surrounding Zoom/Canvas timestamps), built-in 5-student demo seminar cohort across both Gilman and Kafka, **6-run heatmap filters** (`Dec 16 Gilman · <Platform>`, `Dec 16 Kafka · <Platform>`, `Dec 17 Johnson · <Platform>`, and `Nov 17 Pilot` on Gilman), **`Compare All 3 Platforms (18 Runs)`** side-by-side summary cards (with a live **external-framing badge row** matched strictly against `claims[].text` and inline `unstored` / `in memory` / `in projects/` audit labels) + stacked 18-run paragraph heatmap for any control text, a **5-cluster refusal breakdown row** directly above the heatmap (progress bars + clickable `pXX f/N` spotlight chips), **Room Consensus** frequency bar, **Convergent Hotspots vs. Personalized Partitions vs. `0/N` Collective Room Blind Spots**, inline projector paragraph spotlight, **URL-hash deep links** (`#text=…&platform=…&view=…&filter=…&spot=…`) with **`Copy View Link`**, client-side **`Export SVG`** / **`Export PNG`** (2× Retina) heatmap exports, and `.json` bundle / `.csv` matrix exports.
 
 ## Directory Map
 
 ```text
 v2/
-├── index.html                           # Self-contained offline workbench (4,691,535 bytes, zero external deps)
+├── index.html                           # Self-contained offline workbench (4,708,635 bytes, zero external deps)
 ├── README.md                            # Complete Version 2 technical and methodological documentation
 ├── REPLICATION_PROTOCOL_3X3.md          # Clean fresh-thread 3x3 replication protocol (Gilman, Kafka & Johnson)
 ├── GATE_1_SPEC.md                       # Original Gate 1 prompt & deterministic diff-provenance specification
@@ -202,7 +202,7 @@ Reads `data/nov17_claude_runs/{incognito,memory}_{1..3}.md` and `SOURCES.md`, re
 
 ### 4. Re-sync `sample_outputs/*_snapshot.json` and 3×3 bundles into `v2/index.html`
 
-Whenever new `*_snapshot.json` files or empirical bundles are updated, re-embed all **36 snapshots** and the `nov17`, `dec16`, `dec16_companions`, and `dec17_johnson` bundles into the standalone `v2/index.html` (`4,691,535` bytes):
+Whenever new `*_snapshot.json` files or empirical bundles are updated, re-embed all **36 snapshots** and the `nov17`, `dec16`, `dec16_companions`, and `dec17_johnson` bundles into the standalone `v2/index.html` (`4,708,635` bytes):
 
 ```bash
 python3 harness/sync_ui_snapshots.py
