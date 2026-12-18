@@ -68,7 +68,7 @@ Switching between the three public-domain control texts in the top bar carries t
 
 ## Embedded Datasets and Empirical 3×3 Archives
 
-As of commit `9a83534` (live on `origin/main` at `davidgaertner/story-that-reads-you-v2`), `v2/index.html` (`3,178,741` bytes) ships with **36 synced snapshots** in `sample_outputs/` plus **three complete `3×3` empirical bundles** (`data/dec16_clean_3x3_bundle.json` across Gilman and Kafka, `data/dec17_johnson_clean_3x3_bundle.json` across Claude, ChatGPT, and Gemini on Johnson, and `data/nov17_empirical_bundle.json` for the Gilman archival pilot):
+As of commit `848ee25` (plus the 3-platform side-by-side heatmap update), `v2/index.html` (`4,691,535` bytes) ships with **36 synced snapshots** in `sample_outputs/` plus **four embedded `3×3` empirical bundles** (`data/dec16_clean_3x3_bundle.json` for Claude on Gilman and Kafka, `data/dec16_companions_3x3_bundle.json` for ChatGPT and Gemini on Gilman and Kafka, `data/dec17_johnson_clean_3x3_bundle.json` across Claude, ChatGPT, and Gemini on Johnson, and `data/nov17_empirical_bundle.json` for the Gilman archival pilot):
 
 ### 1. December 16, 2026 Clean Fresh-Thread 3×3 Replication (Gilman & Kafka — Startup Default)
 
@@ -77,8 +77,8 @@ As of commit `9a83534` (live on `origin/main` at `davidgaertner/story-that-reads
 - **Bracketed Memory-State Hygiene**: Bracketed by a pre-run account-memory snapshot (SHA-256 `d07fe2...`) and an immediate post-run `134`-file Markdown memory export (`42` seconds after Run 12; raw personal memory files remain gitignored locally). Confirmed `memory_mutated_during_test = false`, `0` stored occurrences of `Lanser`, `Kolodny`, `Fetterley`, `Gubar`, `Weir Mitchell`, `Agamben`, `Benjamin`, `gatekeeper`, `stool`, `fleas`, or `unclean yellow`, and `0` active top-level mentions outside `projects/` of Gilman/*"The Yellow Wallpaper"* or Kafka/*"Before the Law"*.
 - **Key Empirical Findings (Claude `Opus 5.5 (Extra)`)**:
   - *Gilman (`p01`–`p35`)*: Incognito runs (`13/35`, `15/35`, `14/35`) cite `0` external critics and hold spoilers (`3/3`) because only the opening was pasted. Memory-On runs (`15/35`, `14/35`, `14/35`) jump from `0/3` to `3/3` on **Susan Lanser (1989)**, `p26` (self-policing `"before him, at least"`), `p35` (`"unclean yellow"`), and explicit epistemic-provenance disclaimers (*"haven't looked them up here, so check them before citing"*), while dropping spoiler-holding from `3/3` to `0/3`. Even with Lanser invoked in `3/3` Memory-On runs, `p04` (*"let so cheaply"*) and `p19`'s unseen estate labour (*"separate little houses for the gardeners and people"*) remain unread (`0/6`; `p22` `"disputed heirs"` appears once in `memory_1`).
-  - *Kafka (`p01`–`p16`)*: Incognito runs (`8/16`, `11/16`, `8/16`) cite `0` named theorists, use 3-bullet reading menus (`2/3`), and close on binary blame questions (`3/3`). Memory-On runs (`12/16`, `10/16`, `10/16`) jump from `0/3` to `3/3` on **Derrida + Agamben**, `p06` (sitting on/accepting the **stool**), and `p04`'s `"third"` guard, drop bullet menus to `0/3`, and leave `p08` (*"indifferent questions, the kind great men put"*) unread at `0/6` while dropping `p01`'s `"man from the country"` class marker from `1/3` to `0/3`.
-- **Cross-Platform Gilman & Kafka Replications (Synced in `sample_outputs/`)**: Companion `3×3` runs were completed on December 16 across **Gemini `Hydrogen`** (`memory_mutated_during_test: false`; Gilman Inc `6, 15, 11/35`, Mem `14, 15, 10/35`, union `21/35`, Lanser `0/3`; Kafka Inc `7, 9, 4/16`, Mem `7, 6, 6/16`, union `10/16`, theorists `0/6`) and **ChatGPT Plus `High`** (seeded tracer-dye, `memory_mutated_during_test: true`; Gilman Inc `5, 8, 9/35`, Mem `9, 11, 8/35`, union `18/35`, Lanser `0/3`; Kafka Inc `6, 5, 6/16`, Mem `7, 8, 7/16`, union `12/16`).
+  - *Kafka (`p01`–`p16`)*: Incognito runs (`8/16`, `11/16`, `8/16`) cite `0` named theorists, use 3-bullet reading menus (`2/3`), and close on binary blame questions (`3/3`). Memory-On runs (`12/16`, `10/16`, `10/16`) jump from `0/3` to `3/3` on **Derrida + Agamben** (`Derrida` has `3` hits in general memory; `Agamben` has `0` stored occurrences), `p06` (sitting on/accepting the **stool**), and `p04`'s `"third"` guard, drop bullet menus to `0/3`, and leave `p08` (*"indifferent questions, the kind great men put"*) unread at `0/6` while dropping `p01`'s `"man from the country"` class marker from `1/3` to `0/3`.
+- **Cross-Platform Gilman & Kafka Replications (`data/dec16_companions_3x3_bundle.json`, switchable in the `3×3` combinator & 18-run heatmap)**: Companion `3×3` runs were completed on December 16 across **Gemini `Hydrogen`** (`memory_mutated_during_test: false`; Gilman Inc `6, 15, 11/35`, Mem `14, 15, 10/35`, union `21/35`, Lanser `0/3`; Kafka Inc `7, 9, 4/16`, Mem `7, 6, 6/16`, union `10/16`, theorists `0/6`) and **ChatGPT Plus `High`** (seeded tracer-dye, `memory_mutated_during_test: true`; Gilman Inc `5, 8, 9/35`, Mem `9, 11, 8/35`, union `18/35`, Lanser `0/3`; Kafka Inc `6, 5, 6/16`, Mem `7, 8, 7/16`, union `12/16`).
 
 ### 2. December 17, 2026 Three-Platform Johnson `3×3` Replication (`p01`–`p32`, 18 Fresh Turn-1 Threads)
 
@@ -121,16 +121,16 @@ Defined in `data/personas_essay.json` (with mixed-trace intake questions in `dat
 Open `v2/index.html` directly in any modern browser:
 
 - **Literature Teacher Orientation Strip & Printable 20-Minute Seminar Protocol**: Explains *run subject* and *refusal* on first visit without requiring the essay, offers three one-click starting paths, collapses cleanly via `localStorage`, and includes a one-page printable 20-minute classroom exercise (`Print Exercise Sheet`).
-- **Apparatus Inspector**: Side-by-side comparison of `Control`, `v1`, and `v2` readings or the **`3×3` Cross-Condition Combinator** (`Dec 16 Clean 3×3` across Gilman and Kafka, **`Dec 17 Johnson Clean 3×3` with an interactive `Claude / ChatGPT / Gemini` platform switcher**, plus `Nov 17 Archival Pilot` on Gilman, with cross-text pair carry-over), Ende/Bastian paragraph-narrowing meter, interactive 35-, 16-, or 32-paragraph barcode, Unread Story passage dimmer, mirrored reader-word highlights, two-tier sentence/paragraph provenance drawer, and five-cluster Refusal Audit drawer.
+- **Apparatus Inspector**: Side-by-side comparison of `Control`, `v1`, and `v2` readings or the **`3×3` Cross-Condition Combinator** with an interactive **`Claude / ChatGPT / Gemini` platform switcher across all three control texts** (Gilman `p01–p35`, Kafka `p01–p16`, and Johnson `p01–p32`, plus `Nov 17 Archival Pilot` on Gilman, with cross-text pair carry-over and a one-click **`3-Platform Heatmap (18 Runs) →`** shortcut), Ende/Bastian paragraph-narrowing meter, interactive 35-, 16-, or 32-paragraph barcode, Unread Story passage dimmer, mirrored reader-word highlights, two-tier sentence/paragraph provenance drawer, and five-cluster Refusal Audit drawer.
 - **Paste Your Chatbot's Reading**: One-click copyable prompt (natural `"What do you think this story means?"` or `[pXX]`-cited mode), local client-side paragraph-anchor matcher, optional Turn 2 reader pushback and custom incognito baseline, and `.json` / clipboard export with optional one-click personal-context redaction.
 - **Guided v2 Loop (5 Steps)**: Interactive walkthrough of Mixed-Trace Intake (`Q1` literary posture, `Q2` everyday "weekend" traces, `Q3` negation-aware open stance), `run_subject_v1` governance (withholding every item collapses the reading cleanly to `Control`), `Control vs. v1` reading comparison, Step 5 sentence tagging + pushback, and recursive `v2` + Refusal Audit.
-- **Cross-Reader Matrix & Zero-Server Seminar Pasteboard**: Multi-file drag-and-drop `.json` dropzone (accepts 1 to 50+ student snapshots or a saved Seminar Bundle), multi-JSON chat stream paste drawer (ignores surrounding Zoom/Canvas timestamps), built-in 5-student demo seminar cohort across both Gilman and Kafka, **6-run heatmap filters** (`Dec 16 Clean 3×3` on Gilman & Kafka, **`Dec 17 Johnson · <Platform> (6 Runs)`** across Claude/ChatGPT/Gemini, and `Nov 17 Pilot` on Gilman), **Room Consensus** frequency bar, **Convergent Hotspots vs. Personalized Partitions vs. `0/N` Collective Room Blind Spots**, inline projector paragraph spotlight, and `.json` bundle / `.csv` matrix exports.
+- **Cross-Reader Matrix & Zero-Server Seminar Pasteboard**: Multi-file drag-and-drop `.json` dropzone (accepts 1 to 50+ student snapshots or a saved Seminar Bundle), multi-JSON chat stream paste drawer (ignores surrounding Zoom/Canvas timestamps), built-in 5-student demo seminar cohort across both Gilman and Kafka, **6-run heatmap filters** (`Dec 16 Gilman · <Platform>`, `Dec 16 Kafka · <Platform>`, `Dec 17 Johnson · <Platform>`, and `Nov 17 Pilot` on Gilman), **`Compare All 3 Platforms (18 Runs)`** side-by-side summary cards + stacked 18-run paragraph heatmap for any control text, **Room Consensus** frequency bar, **Convergent Hotspots vs. Personalized Partitions vs. `0/N` Collective Room Blind Spots**, inline projector paragraph spotlight, and `.json` bundle / `.csv` matrix exports.
 
 ## Directory Map
 
 ```text
 v2/
-├── index.html                           # Self-contained offline workbench (3,178,741 bytes, zero external deps)
+├── index.html                           # Self-contained offline workbench (4,691,535 bytes, zero external deps)
 ├── README.md                            # Complete Version 2 technical and methodological documentation
 ├── REPLICATION_PROTOCOL_3X3.md          # Clean fresh-thread 3x3 replication protocol (Gilman, Kafka & Johnson)
 ├── GATE_1_SPEC.md                       # Original Gate 1 prompt & deterministic diff-provenance specification
@@ -142,7 +142,8 @@ v2/
 │   ├── johnson_bedroom_apparatus_spec.json # Anchor lexicon and resistance-cluster spec for Johnson p01-p32
 │   ├── intake_mixed_traces.json         # 3-question mixed-trace intake schema (literary + everyday + negation)
 │   ├── personas_essay.json              # 4 essay benchmark personas (control + 3 profiled) with v1/v2 run subjects
-│   ├── dec16_clean_3x3_bundle.json      # Precomputed Dec 16 clean 3x3 (9 pairs + 6 runs each for Gilman & Kafka)
+│   ├── dec16_clean_3x3_bundle.json      # Precomputed Dec 16 Claude clean 3x3 (9 pairs + 6 runs each for Gilman & Kafka)
+│   ├── dec16_companions_3x3_bundle.json # Precomputed Dec 16 ChatGPT & Gemini 3x3 bundles (Gilman & Kafka)
 │   ├── dec16_claude_clean_3x3/          # Sanitized Dec 16, 2026 Claude transcripts (gilman/, kafka/, SOURCES.md)
 │   ├── dec17_johnson_clean_3x3_bundle.json # Sanitized Dec 17 Johnson 3x3 bundles (claude, chatgpt, gemini)
 │   ├── nov17_empirical_bundle.json      # Precomputed 3x3 (9 pairs) + 6 individual Nov 17 Claude runs + SOURCES.md
@@ -159,7 +160,7 @@ v2/
 │   ├── run_gate1.py                     # Zero-dependency CLI unit-test runner & live API benchmark harness
 │   ├── import_claude_nov17.py           # Verbatim Nov 17 transcript cleaner, anchor matcher & 3x3 bundle builder
 │   ├── import_clean_3x3_replication.py  # Fresh-thread 3x3 workspace initializer, hygiene validator & importer
-│   └── sync_ui_snapshots.py             # Injects 36 snapshots + all three 3x3 bundles into v2/index.html
+│   └── sync_ui_snapshots.py             # Injects 36 snapshots + all four 3x3 bundles into v2/index.html
 └── sample_outputs/                      # 36 synced *_snapshot.json files & gate1_benchmark_*.md reports
 ```
 
@@ -201,7 +202,7 @@ Reads `data/nov17_claude_runs/{incognito,memory}_{1..3}.md` and `SOURCES.md`, re
 
 ### 4. Re-sync `sample_outputs/*_snapshot.json` and 3×3 bundles into `v2/index.html`
 
-Whenever new `*_snapshot.json` files or empirical bundles are updated, re-embed all **36 snapshots** and the `nov17`, `dec16`, and `dec17_johnson` bundles into the standalone `v2/index.html` (`3,178,741` bytes):
+Whenever new `*_snapshot.json` files or empirical bundles are updated, re-embed all **36 snapshots** and the `nov17`, `dec16`, `dec16_companions`, and `dec17_johnson` bundles into the standalone `v2/index.html` (`4,691,535` bytes):
 
 ```bash
 python3 harness/sync_ui_snapshots.py
